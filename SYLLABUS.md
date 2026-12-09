@@ -1,515 +1,641 @@
-# Padho with Pratyush — The AI Engineer Course
+# AI Engineer Learning Roadmap — 
 
-**A free 8-week YouTube series to land you an AI Engineer role in 2026**
+**Duration:** 8 weeks of technical learning + 2 weeks of interview and career preparation  
+**Target roles:** AI Engineer, Generative AI Engineer, LLM Engineer, Applied AI Engineer  
+**Learning commitment:** 5–7 hours per week  
+**Approach:** Hands-on implementation, production engineering, project development and interview preparation.
 
-*Built from analysis of 500+ real AI Engineer job descriptions, 100+ interview reports, and current production stacks used by companies hiring today.*
+## Course Overview
 
----
+| Week | Module | Project |
+|---|---|---|
+| 1 | LLM Fundamentals & API Mastery | Multi-provider LLM chatbot |
+| 2 | Prompt Engineering & Structured Outputs | Intelligent data extraction pipeline |
+| 3 | RAG Foundations | Document Q&A system v1 |
+| 4 | Advanced RAG & Evaluation | Document Q&A system v2 |
+| 5 | AI Agents & Tool Calling | Autonomous research agent |
+| 6 | LangGraph, MCP & Multi-Agent Systems | Multi-agent workflow |
+| 7 | Observability, Guardrails & Security | Production-ready AI agent |
+| 8 | Deployment, Fine-Tuning & Capstone | Deployed full-stack AI application |
+| 9 | Interview Preparation | AI system design and technical interviews |
+| 10 | Portfolio & Career Preparation | Job-ready AI engineering portfolio |
 
-## Positioning: Why This Course Exists
-
-Most AI courses on YouTube fall into two buckets:
-
-1. **Academic** — 40 hours of transformer math, backprop, and PyTorch internals. Great for research, useless for landing a job.
-2. **Wrapper tutorials** — "Build a chatbot with LangChain in 10 minutes." Feels productive, teaches nothing that survives a real interview.
-
-**This course sits in the third bucket:** the exact stack, patterns, and interview answers that companies hiring AI Engineers in 2026 actually test. No maths. No academic detours. No LangChain-wrapper theatre. Every episode ends with a shippable artifact, an interview question it prepares you for, and a resume line you can steal.
-
-### What makes this different (say this in your intro video)
-
-- **Reverse-engineered from real job descriptions.** Every module maps to skills that appeared in 30%+ of AI Engineer JDs sampled from Indian and global product companies.
-- **Open-source first.** Zero API cost required to complete the course. Groq's free tier + Ollama + HuggingFace = you can finish this on a laptop with no credit card.
-- **Evaluation-first mindset.** "Red flag if candidate doesn't start with evals" is the #1 senior interviewer complaint. Most courses skip this. This one leads with it from Week 4.
-- **Interview + resume module.** No other free course does this. You'll get 30 real interview questions with model answers, a system design framework, and a resume template that matches the roles you're targeting.
-
----
-
-## Who This Is For
-
-- **B.Tech students (final year)** targeting AI Engineer / GenAI Engineer / LLM Engineer roles in placements
-- **Working SDEs (0-4 years)** wanting to switch to an AI Engineer role in a product company
-- **Working engineers in service companies (TCS, Infosys, Wipro, Cognizant)** wanting to contribute to their company's GenAI projects and become the "AI person" on their team
-- **Students from Tier 2/3 colleges** who need real project portfolios more than degrees
-
-**Not for:** People wanting to do PhD research, train foundation models from scratch, or become ML Research Engineers. That's a different track.
-
----
+**Total:** 44 lessons · 50–70 planned learning hours
 
 ## Prerequisites
 
-- Comfortable with Python (functions, classes, dicts, list comprehensions, virtual envs)
-- Basic Git and command line
-- Willingness to spend 5-7 hours per week
-
-**Not required:** Linear algebra, calculus, statistics, prior ML background, PyTorch, TensorFlow, GPUs.
-
----
-
-## Course Structure at a Glance
-
-| Week | Theme | Episodes | Capstone Artifact |
-|------|-------|----------|-------------------|
-| 1 | LLM Fundamentals + API Mastery | 5 | Multi-provider chatbot with streaming |
-| 2 | Prompt Engineering + Structured Outputs | 4 | Production-grade extraction pipeline |
-| 3 | RAG Foundations | 5 | Document Q&A bot (v1) |
-| 4 | Advanced RAG + Evaluation | 5 | Document Q&A bot (v2) with RAGAS eval |
-| 5 | Agents + Tool Use | 5 | Autonomous research agent |
-| 6 | LangGraph + MCP + Multi-Agent | 4 | Multi-agent workflow with MCP integration |
-| 7 | Observability + Guardrails + Security | 4 | Production-ready agent with tracing |
-| 8 | Deployment + Fine-Tuning Intro + Capstone | 5 | Full-stack AI product deployed |
-| **Bonus 9** | Interview Prep | 4 | System design mock + Q&A drill |
-| **Bonus 10** | Resume + Portfolio + Mock Interviews | 3 | Complete job-ready portfolio |
-
-**Total: ~44 episodes over 10 weeks** (advertised as "8 weeks" with bonus content).
+- Python: functions, classes, dictionaries, list comprehensions and virtual environments
+- Git and GitHub
+- REST APIs and HTTP fundamentals
+- JSON and data handling
+- Basic command-line knowledge
 
 ---
 
-## Detailed Week-by-Week Plan
+## Week 1 — LLM Fundamentals & API Mastery
 
-Each episode listed with: **Title | Runtime target | Core takeaways | Assignment**.
+**Objective:** Understand LLM fundamentals and build reliable applications using multiple LLM providers.
 
----
+### 1.1 — Understanding Large Language Models
 
-### WEEK 1 — LLM Fundamentals + API Mastery
+- [ ] Tokens and tokenization
+- [ ] Context window
+- [ ] Temperature and top_p
+- [ ] System, user and assistant roles
+- [ ] Hallucinations and their causes
+- [ ] Understanding different LLM model families
 
-**Objective:** Student can call any major LLM API, handle streaming, structured output, errors, and retries. Understand what an LLM actually is at a working-engineer level.
+### 1.2 — Working with LLM APIs
 
-**Interview questions this week prepares for:** "What is temperature?", "What is a token?", "Explain context window", "OpenAI vs Anthropic vs Gemini — when to pick what?", "How do you handle rate limits?"
+- [ ] API keys and environment variables
+- [ ] OpenAI SDK
+- [ ] Anthropic SDK
+- [ ] Groq SDK
+- [ ] Google Gemini SDK
+- [ ] Multi-provider API integration
+- [ ] Comparing model responses
 
-#### Episode 1.1 — What an LLM Actually Is (No BS Version)
-- **Runtime:** 12-15 min
-- **Cover:** Tokens, context window, temperature, top_p, system/user/assistant roles, why hallucinations happen, what "GPT-4o", "Claude Sonnet 4.5", "Gemini 2.5 Pro" mean
-- **Skip:** Transformer architecture math, attention mechanism, backprop
-- **Assignment:** Explain to a friend in Hinglish what an LLM is in under 60 seconds
+### 1.3 — Streaming, Async & Error Handling
 
-#### Episode 1.2 — Your First LLM Call (Multi-Provider)
-- **Runtime:** 15-18 min
-- **Cover:** Setup, API keys, first call with OpenAI, Anthropic, Groq (free), and Gemini in one notebook
-- **Tools:** `openai`, `anthropic`, `google-genai`, `groq` SDKs
-- **Assignment:** Write a script that asks the same question to 3 providers and prints all responses
+- [ ] Streaming LLM responses
+- [ ] Python async and await
+- [ ] Synchronous vs asynchronous requests
+- [ ] Retry mechanisms using Tenacity
+- [ ] Rate limiting and exponential backoff
+- [ ] Timeout and exception handling
 
-#### Episode 1.3 — Streaming, Async, and Production Basics
-- **Runtime:** 15 min
-- **Cover:** Streaming responses, async calls, retries with `tenacity`, timeout handling, rate limit backoff
-- **Assignment:** Build a streaming CLI chatbot with retry logic
+### 1.4 — Structured Outputs with Pydantic
 
-#### Episode 1.4 — Structured Output with Pydantic
-- **Runtime:** 12-15 min
-- **Cover:** JSON mode, Pydantic models, response_format parameter, why this is 80% of production LLM code
-- **Interview relevance:** "How do you get reliable structured output from an LLM?"
-- **Assignment:** Extract structured data (name, email, intent) from customer support messages
+- [ ] JSON mode
+- [ ] Pydantic models
+- [ ] Response format and JSON Schema
+- [ ] Output validation
+- [ ] Structured information extraction
 
-#### Episode 1.5 — Model Selection & Cost Math
-- **Runtime:** 12 min
-- **Cover:** Frontier vs open-source, cost per 1M tokens, latency benchmarks, when to use Groq vs OpenAI vs local Ollama, quick model-routing pattern
-- **Deliverable this week:** Multi-provider chatbot with streaming, structured output, and error handling. Push to GitHub.
+### 1.5 — Model Selection & Cost Optimization
 
-**Resume line unlocked:** *"Built a multi-provider LLM abstraction layer supporting streaming, structured output (Pydantic), and automatic failover across OpenAI, Anthropic, and Groq."*
+- [ ] Frontier vs open-source models
+- [ ] Local vs cloud-hosted models
+- [ ] Token-based pricing
+- [ ] Latency and performance comparison
+- [ ] Model routing
+- [ ] Automatic provider failover
+- [ ] Ollama fundamentals
 
----
+**Weekly project:** Multi-provider chatbot with streaming, structured outputs, retries and provider failover.
 
-### WEEK 2 — Prompt Engineering for Production
-
-**Objective:** Student writes prompts that survive production. Not "10 prompts to 10x your life" Twitter trash — actual reliability patterns.
-
-**Interview questions:** "How do you reduce hallucinations?", "What is chain-of-thought?", "How do you evaluate a prompt?", "What is few-shot vs zero-shot?"
-
-#### Episode 2.1 — The Anatomy of a Production Prompt
-- **Runtime:** 15 min
-- **Cover:** System prompt structure, role assignment, constraints, output format specification, why prompts break in production, XML tags vs markdown
-- **Assignment:** Rewrite 3 broken ChatGPT prompts into production-grade versions
-
-#### Episode 2.2 — Few-Shot, Chain-of-Thought, and ReAct
-- **Runtime:** 15 min
-- **Cover:** When each pattern helps, when it hurts, how to pick examples, self-consistency
-- **Interview relevance:** Direct interview question at product companies
-
-#### Episode 2.3 — Prompt Chaining & Meta-Prompting
-- **Runtime:** 12 min
-- **Cover:** Breaking complex tasks into chained calls, using LLMs to generate prompts, prompt caching (Anthropic + OpenAI)
-
-#### Episode 2.4 — Failure Modes & Defensive Prompting
-- **Runtime:** 15 min
-- **Cover:** Prompt injection basics, jailbreak resistance, output validation, retry-on-invalid patterns
-- **Deliverable this week:** Production extraction pipeline that pulls structured data from messy PDFs/emails with 90%+ reliability. GitHub.
-
-**Resume line unlocked:** *"Designed prompt engineering pipeline with structured output validation reducing hallucination rate from 18% to under 3% on internal test set."*
+**Technologies:** Python, Groq, OpenAI, Anthropic, Gemini, Pydantic, Tenacity, Ollama.
 
 ---
 
-### WEEK 3 — RAG Foundations (The Money Module)
+## Week 2 — Prompt Engineering for Production
 
-**Objective:** Student builds a real RAG system from scratch. This module alone will get freshers hired — RAG is asked in 90%+ of AI Engineer interviews.
+**Objective:** Design reliable, reusable and testable prompts for production AI applications.
 
-**Interview questions:** "Explain RAG", "How do you chunk documents?", "What's an embedding?", "How do you evaluate retrieval?", "When RAG vs fine-tuning?"
+### 2.1 — Anatomy of a Production Prompt
 
-#### Episode 3.1 — What RAG Actually Is (And Why Every Interview Asks It)
-- **Runtime:** 15 min
-- **Cover:** The retrieve-then-generate pattern, why RAG matters (fresh data, cost, hallucination reduction), when NOT to use RAG
-- **Assignment:** Draw a RAG system diagram on paper
+- [ ] System prompt design
+- [ ] Role assignment
+- [ ] Instructions and constraints
+- [ ] Output format specification
+- [ ] XML vs Markdown prompt formatting
+- [ ] Common prompt failure modes
 
-#### Episode 3.2 — Embeddings Without the Math
-- **Runtime:** 12 min
-- **Cover:** What embeddings are (vectors in high-dim space), popular embedding models (OpenAI, Cohere, BGE, Nomic), dimensionality, cost, when to use which
-- **Skip:** How embeddings are trained, cosine similarity math (just say "distance")
+### 2.2 — Advanced Prompting Techniques
 
-#### Episode 3.3 — Vector Databases: The Practical Comparison
-- **Runtime:** 18 min
-- **Cover:** ChromaDB (learning), Qdrant (prod), Pinecone (managed), pgvector (already have Postgres), FAISS (in-memory). Live comparison, when to pick what.
-- **Interview relevance:** Every AI Engineer JD lists 2-3 vector DBs. Sample question: "Why Qdrant over Pinecone?"
+- [ ] Zero-shot prompting
+- [ ] Few-shot prompting
+- [ ] Chain-of-thought concepts
+- [ ] ReAct prompting
+- [ ] Self-consistency
+- [ ] Selecting effective examples
 
-#### Episode 3.4 — Chunking Strategies That Actually Matter
-- **Runtime:** 15 min
-- **Cover:** Fixed-size, recursive character, semantic, sentence, markdown-aware, parent-child. When each works. Why "just chunk by 500 tokens" fails.
-- **Assignment:** Compare 3 chunking strategies on the same PDF, note retrieval quality differences
+### 2.3 — Prompt Chaining & Meta-Prompting
 
-#### Episode 3.5 — Building RAG v1 End-to-End
-- **Runtime:** 25-30 min (flagship episode)
-- **Cover:** Full walkthrough — ingest → chunk → embed → store → query → retrieve → generate. Using LangChain + Chroma + OpenAI.
-- **Deliverable this week:** Document Q&A bot (v1). Upload any PDF, ask questions, get answers with citations. Streamlit UI. GitHub.
+- [ ] Task decomposition
+- [ ] Multi-step LLM pipelines
+- [ ] Prompt chaining
+- [ ] Meta-prompting
+- [ ] Prompt caching
 
-**Resume line unlocked:** *"Built end-to-end RAG system with recursive character chunking, OpenAI embeddings, and ChromaDB vector store, deployed via Streamlit."*
+### 2.4 — Defensive Prompt Engineering
 
----
+- [ ] Prompt injection
+- [ ] Jailbreak resistance
+- [ ] Output validation
+- [ ] Retry-on-invalid patterns
+- [ ] Testing prompt reliability
 
-### WEEK 4 — Advanced RAG + Evaluation (Your Unfair Advantage)
+**Weekly project:** Structured data extraction pipeline for unstructured PDFs, emails and customer messages.
 
-**Objective:** Student's RAG systems are measurably better than 90% of what other freshers ship. This is where you separate from the pack.
-
-**Interview questions:** "Your RAG system's recall@10?" (if candidate can't answer, senior interviewers eliminate — direct quote from hiring blogs), "How do you measure faithfulness?", "What is reranking?", "What is hybrid search?", "What is contextual retrieval?"
-
-#### Episode 4.1 — Hybrid Search (BM25 + Semantic)
-- **Runtime:** 15 min
-- **Cover:** Why pure vector search fails on acronyms and exact matches, BM25 basics, combining scores, Reciprocal Rank Fusion
-- **Tool:** Qdrant hybrid or LangChain EnsembleRetriever
-
-#### Episode 4.2 — Reranking (Cross-Encoders)
-- **Runtime:** 12 min
-- **Cover:** Bi-encoder vs cross-encoder, Cohere Rerank, BGE reranker (free/local), when reranking is worth the latency
-
-#### Episode 4.3 — Contextual Retrieval + Query Rewriting
-- **Runtime:** 15 min
-- **Cover:** Anthropic's contextual retrieval technique, HyDE, query decomposition, multi-query retrieval
-- **Interview edge:** Almost no free course covers this. Mention it in interviews and you'll stand out immediately.
-
-#### Episode 4.4 — Evaluating RAG (RAGAS + Custom Metrics)
-- **Runtime:** 18 min
-- **Cover:** RAGAS framework, faithfulness, answer relevancy, context precision/recall, building a golden dataset, LLM-as-judge
-- **Interview relevance:** #1 differentiator. "Red flag if candidate doesn't start with evals."
-
-#### Episode 4.5 — RAG v2 with Evaluation Loop
-- **Runtime:** 25 min (flagship)
-- **Cover:** Take the Week 3 bot, add hybrid search + reranking + contextual retrieval + full RAGAS eval report
-- **Deliverable this week:** Document Q&A bot (v2) with quantified performance improvements + a written evaluation report. Both GitHub + a blog post on Hashnode/Medium.
-
-**Resume line unlocked:** *"Improved RAG faithfulness from 0.62 to 0.89 (RAGAS) by adding hybrid BM25+dense retrieval, Cohere reranking, and contextual retrieval. Full evaluation report published."*
+**Technologies:** Python, Pydantic, LLM APIs.
 
 ---
 
-### WEEK 5 — Agents + Tool Use
+## Week 3 — Retrieval-Augmented Generation (RAG)
 
-**Objective:** Student understands agentic patterns and ships a working agent. Function calling → ReAct → LangGraph basics.
+**Objective:** Build a complete RAG pipeline and understand how LLMs interact with external knowledge.
 
-**Interview questions:** "What's an agent vs a chain?", "Explain ReAct", "When do agents fail?", "Design a customer support agent" (asked at Sierra, Scale AI, and now Indian product cos)
+### 3.1 — RAG Fundamentals
 
-#### Episode 5.1 — Function Calling Fundamentals
-- **Runtime:** 15 min
-- **Cover:** OpenAI/Anthropic tool use API, defining tools with JSON schema, parallel tool calls, tool results
-- **Assignment:** Build a weather + calculator agent using function calling
+- [ ] Retrieval-augmented generation
+- [ ] Retrieve-then-generate architecture
+- [ ] External knowledge integration
+- [ ] RAG use cases and limitations
+- [ ] RAG vs conventional LLM applications
 
-#### Episode 5.2 — The ReAct Pattern
-- **Runtime:** 15 min
-- **Cover:** Thought → Action → Observation loop, when it works, when it loops forever, adding termination conditions
-- **Assignment:** Build a research agent that uses web search + summarization
+### 3.2 — Embeddings
 
-#### Episode 5.3 — Introduction to LangGraph
-- **Runtime:** 20 min
-- **Cover:** Why LangChain wasn't enough, state graphs, nodes, edges, conditional routing, human-in-the-loop
-- **Framework signal:** LangGraph appears in 34% of agentic AI JDs and rising fast
+- [ ] Vector representations
+- [ ] Semantic similarity
+- [ ] Embedding dimensions
+- [ ] Cosine similarity fundamentals
+- [ ] OpenAI and Cohere embeddings
+- [ ] BGE and Nomic embedding models
+- [ ] Local embedding generation
 
-#### Episode 5.4 — Agent Memory & State
-- **Runtime:** 15 min
-- **Cover:** Short-term vs long-term memory, conversation memory, entity memory, persistent state with checkpointers
+### 3.3 — Vector Databases
 
-#### Episode 5.5 — Building an Autonomous Research Agent
-- **Runtime:** 25 min (flagship)
-- **Cover:** Multi-step research agent using LangGraph + web search + summarization + citation tracking
-- **Deliverable this week:** Autonomous research agent that takes a query, plans, searches, synthesizes, cites. GitHub + Loom demo.
+- [ ] Vector storage and indexing
+- [ ] Similarity search
+- [ ] ChromaDB
+- [ ] Qdrant
+- [ ] Pinecone
+- [ ] PostgreSQL with pgvector
+- [ ] FAISS
+- [ ] Vector database selection
 
-**Resume line unlocked:** *"Built autonomous research agent using LangGraph with 5-node state machine, web search integration, and citation-based answer synthesis."*
+### 3.4 — Document Chunking Strategies
 
----
+- [ ] Fixed-size chunking
+- [ ] Recursive character chunking
+- [ ] Semantic chunking
+- [ ] Sentence-based chunking
+- [ ] Markdown-aware chunking
+- [ ] Parent-child chunking
+- [ ] Chunk size and overlap optimization
 
-### WEEK 6 — Multi-Agent + MCP (The Frontier Module)
+### 3.5 — Building an End-to-End RAG System
 
-**Objective:** Student understands cutting-edge patterns that just started appearing in JDs. MCP alone will be a differentiator in interviews.
+- [ ] Document ingestion
+- [ ] Document parsing
+- [ ] Chunking pipeline
+- [ ] Embedding generation
+- [ ] Vector storage
+- [ ] Query processing
+- [ ] Context retrieval
+- [ ] Answer generation with citations
+- [ ] Streamlit interface
 
-**Interview questions:** "What's MCP?", "When do you use multi-agent?", "How do agents coordinate?", "Explain agent hand-off"
+**Weekly project:** Document Q&A application supporting PDF uploads and citation-based answers.
 
-#### Episode 6.1 — Multi-Agent Patterns (Supervisor, Swarm, Hierarchy)
-- **Runtime:** 18 min
-- **Cover:** When single agent is enough, when to split, supervisor pattern, swarm pattern, cost implications
-- **Framework:** LangGraph multi-agent, CrewAI comparison
-
-#### Episode 6.2 — MCP (Model Context Protocol) Explained
-- **Runtime:** 18 min
-- **Cover:** What MCP is, why Anthropic built it, MCP server vs client, connecting Claude/Cursor to MCP servers
-- **Market signal:** MCP appears in 17% of agentic JDs (April 2026), Salesforce reports 39% enterprise adoption. Fastest-rising skill.
-
-#### Episode 6.3 — Building Your First MCP Server
-- **Runtime:** 20 min
-- **Cover:** Live build — expose a database or API as an MCP server, connect it to Claude Desktop
-- **Assignment:** Build an MCP server for a personal project (notes, GitHub repo, calendar)
-
-#### Episode 6.4 — Multi-Agent Workflow with MCP
-- **Runtime:** 22 min (flagship)
-- **Cover:** A production-flavored multi-agent workflow — planner agent + executor agent + reviewer agent, using MCP for tool access
-- **Deliverable this week:** Multi-agent workflow with at least one custom MCP server. GitHub.
-
-**Resume line unlocked:** *"Built multi-agent workflow using LangGraph supervisor pattern with custom MCP server integration (Model Context Protocol) — early adopter of the emerging Anthropic protocol standard."*
+**Technologies:** LangChain, ChromaDB, Qdrant, FAISS, pgvector, BGE, Streamlit.
 
 ---
 
-### WEEK 7 — Observability + Guardrails + Security
+## Week 4 — Advanced RAG & Evaluation
 
-**Objective:** Student ships production-ready systems, not demos. This module makes the difference between "built a demo" and "shipped to production" on the resume.
+**Objective:** Improve retrieval accuracy and systematically measure AI application quality.
 
-**Interview questions:** "How do you monitor an LLM system?", "What is LLM01 prompt injection?", "How do you handle PII?", "What tracing tools have you used?"
+### 4.1 — Hybrid Search
 
-#### Episode 7.1 — Observability with LangSmith / Langfuse
-- **Runtime:** 15 min
-- **Cover:** Why traces matter, LangSmith setup, Langfuse (open-source alternative), what to log
-- **Market signal:** 89% of teams use observability (LangChain State of Agent Engineering 2026)
+- [ ] Dense retrieval
+- [ ] Sparse retrieval
+- [ ] Keyword search
+- [ ] BM25 algorithm
+- [ ] Hybrid search architecture
+- [ ] Reciprocal Rank Fusion (RRF)
 
-#### Episode 7.2 — LLM-as-Judge + Continuous Evaluation
-- **Runtime:** 15 min
-- **Cover:** Building custom eval harnesses, LLM-as-judge patterns, running evals in CI, catching regressions
+### 4.2 — Reranking
 
-#### Episode 7.3 — Guardrails & Security (OWASP LLM Top 10)
-- **Runtime:** 18 min
-- **Cover:** OWASP LLM Top 10 tour (in plain English), prompt injection defense, PII detection, output moderation, Guardrails AI + NeMo Guardrails
-- **Interview edge:** Very few candidates can talk fluently about LLM Top 10. This is a differentiator.
+- [ ] Bi-encoders vs cross-encoders
+- [ ] Cohere Rerank
+- [ ] BGE rerankers
+- [ ] Relevance scoring
+- [ ] Accuracy vs latency trade-offs
 
-#### Episode 7.4 — Cost & Latency Optimization
-- **Runtime:** 15 min
-- **Cover:** Prompt caching, semantic caching (Redis), model routing (cheap for easy, expensive for hard), batching, streaming perceived latency
+### 4.3 — Contextual Retrieval & Query Optimization
 
-**Deliverable this week:** Take your Week 5 or 6 agent and add full tracing + evals + basic guardrails. Publish trace screenshots.
+- [ ] Contextual retrieval
+- [ ] Query rewriting
+- [ ] HyDE (Hypothetical Document Embeddings)
+- [ ] Query decomposition
+- [ ] Multi-query retrieval
 
-**Resume line unlocked:** *"Implemented production observability with Langfuse tracing, LLM-as-judge continuous evaluation in CI, and OWASP-informed prompt injection guardrails."*
+### 4.4 — RAG Evaluation
 
----
+- [ ] RAGAS framework
+- [ ] DeepEval
+- [ ] Faithfulness
+- [ ] Answer relevancy
+- [ ] Context precision and recall
+- [ ] Recall@K
+- [ ] Golden datasets
+- [ ] LLM-as-a-judge
 
-### WEEK 8 — Deployment + Fine-Tuning + Capstone Ship
+### 4.5 — Building Advanced RAG v2
 
-**Objective:** Student ships a full-stack, deployed AI product. Also gets a working understanding of fine-tuning without spending weeks on it.
+- [ ] Hybrid retrieval implementation
+- [ ] Reranking integration
+- [ ] Contextual retrieval
+- [ ] Evaluation pipelines
+- [ ] Baseline vs optimized performance
+- [ ] Preparing an evaluation report
 
-**Interview questions:** "When RAG vs fine-tuning?", "Have you deployed an LLM app?", "What is LoRA?", "How would you deploy this to serve 10k users?"
+**Weekly project:** Advanced document Q&A system with hybrid search, reranking and measurable evaluation results. Publish an evaluation report with actual baseline and improved metrics.
 
-#### Episode 8.1 — FastAPI Backend for AI Apps
-- **Runtime:** 18 min
-- **Cover:** FastAPI + streaming responses, WebSocket for chat, async patterns, dependency injection for LLM clients
-
-#### Episode 8.2 — Docker + Deploy to Render/Railway/HF Spaces
-- **Runtime:** 15 min
-- **Cover:** Dockerize the app, deploy to a free tier, environment variable management
-- **Choice:** Render.com free tier or HuggingFace Spaces (both free)
-
-#### Episode 8.3 — Fine-Tuning: The Honest Truth
-- **Runtime:** 15 min
-- **Cover:** When to fine-tune (rarely), when NOT to (usually), RAG vs fine-tuning vs prompt engineering decision framework
-- **Reality check:** 57% of production teams don't fine-tune. Don't over-invest.
-
-#### Episode 8.4 — LoRA Fine-Tuning (One-Shot Demo)
-- **Runtime:** 20 min
-- **Cover:** Fine-tune a small open-source model on a small dataset using Unsloth (free Colab), see the result. That's it.
-
-#### Episode 8.5 — Capstone Showcase + Series Recap
-- **Runtime:** 25 min (flagship)
-- **Cover:** Deploy the final capstone (student's choice: production RAG, multi-agent system, or full-stack AI product), show your own deployment live, recap the 8 weeks
-- **Deliverable this week:** Fully deployed AI product with a live URL. This is the resume centerpiece.
-
-**Resume line unlocked:** *"Deployed production AI application to [Render/HF Spaces] with FastAPI backend, streaming responses, Docker containerization, and observability. Live at [URL]."*
+**Technologies:** RAGAS, DeepEval, Qdrant, LangChain, BGE, Cohere.
 
 ---
 
-## BONUS WEEK 9 — Interview Preparation
+## Week 5 — AI Agents & Tool Use
 
-*This is your killer differentiator. No free course does this.*
+**Objective:** Build AI agents capable of interacting with external tools and executing multi-step tasks.
 
-### Episode 9.1 — How AI Engineer Interviews Are Structured (2026)
-- Screen → technical → system design → behavioural
-- The 60/25/15 rule: 60% GenAI, 25% classical ML awareness, 15% general software
-- Company-wise patterns (product cos vs services vs startups)
+### 5.1 — Function Calling
 
-### Episode 9.2 — The 30 Questions You WILL Be Asked
-- 10 LLM foundations questions with model answers
-- 10 RAG questions with model answers
-- 10 agents + system design questions with model answers
-- Live mock answering session
+- [ ] Tool calling fundamentals
+- [ ] JSON Schema for tool definitions
+- [ ] Function execution
+- [ ] Parallel tool calls
+- [ ] Handling tool responses
+- [ ] External API integration
 
-### Episode 9.3 — System Design for AI Products
-- Framework: functional requirements → non-functional (latency, cost, scale) → data flow → components → tradeoffs
-- Two worked examples: (1) Design a customer support RAG chatbot, (2) Design a code review agent
+### 5.2 — ReAct Agent Pattern
 
-### Episode 9.4 — Behavioural Questions + Salary Negotiation
-- STAR format tailored to AI projects
-- How to talk about your capstone projects
-- Fresher salary bands: ₹6-12 LPA (service), ₹10-18 LPA (product), how to negotiate
+- [ ] Reasoning and acting architecture
+- [ ] Action-observation loops
+- [ ] Tool selection
+- [ ] Termination conditions
+- [ ] Preventing infinite loops
+- [ ] Agent failure handling
 
----
+### 5.3 — Introduction to LangGraph
 
-## BONUS WEEK 10 — Resume, Portfolio & Job Search
+- [ ] LangChain vs LangGraph
+- [ ] State graphs
+- [ ] Nodes and edges
+- [ ] Conditional routing
+- [ ] Workflow execution
+- [ ] Human-in-the-loop
 
-### Episode 10.1 — The AI Engineer Resume Template
-- Live rewrite of a bad AI resume into a good one
-- Project framing formula: *"Built X using Y to achieve Z metric"*
-- The GitHub README hack that gets interviewers to actually read your code
+### 5.4 — Agent Memory & State Management
 
-### Episode 10.2 — LinkedIn + Twitter for AI Engineers
-- Profile optimization for AI Engineer keywords
-- Building in public (post your capstone journey)
-- The 3-post pattern that gets recruiter DMs
+- [ ] Short-term memory
+- [ ] Long-term memory
+- [ ] Conversation memory
+- [ ] Entity memory
+- [ ] Persistent state
+- [ ] Checkpointers
 
-### Episode 10.3 — Mock Interview + Course Wrap
-- Live mock interview with a real question set
-- Where to apply (companies, boards, cold outreach templates)
-- The 30-day post-course job search plan
+### 5.5 — Building an Autonomous Research Agent
 
----
+- [ ] Task planning
+- [ ] Web search integration
+- [ ] Information extraction
+- [ ] Summarization
+- [ ] Citation tracking
+- [ ] Multi-step agent execution
 
-## Capstone Projects (Pick One for Your "Hero Project")
+**Weekly project:** Autonomous research agent that plans, searches, synthesizes information and produces cited answers.
 
-Each student ships all three by end of Week 8, then picks ONE to polish as their portfolio centerpiece.
-
-### Capstone A — Production RAG System
-"AI Research Assistant for Your PDFs" — upload any PDF library, ask cross-document questions, get cited answers with confidence scores. Full evaluation report published.
-
-### Capstone B — Autonomous Multi-Agent Workflow
-"LinkedIn Content Agent" — takes a topic, researches with web search agent, drafts with writer agent, critiques with editor agent, outputs 3 post variants. LangGraph + MCP.
-
-### Capstone C — Full-Stack AI Product
-"Interview Prep Coach" — user pastes a JD, gets tailored practice questions, records voice answers, gets AI feedback. FastAPI + React + streaming + evaluation.
-
-**Recommendation:** Every student ships all three (they're weekly deliverables anyway), then invests polish time in whichever aligns with the roles they're targeting.
+**Technologies:** LangGraph, LangChain, LLM tool APIs.
 
 ---
 
-## Free Resource Stack (Zero Cost to Complete)
+## Week 6 — Multi-Agent Systems & MCP
 
-| Category | Tool | Why |
-|----------|------|-----|
-| LLM API (free) | **Groq** | Free tier, blazing fast, Llama 3.3 and others |
-| LLM API (paid, $5 optional) | OpenAI or Anthropic | Only if student wants frontier model experience |
-| Local LLMs | **Ollama** | Run Llama, Mistral, Qwen on laptop |
-| Open-source models | **HuggingFace** | Model hub, free inference API |
-| Embeddings | **BGE / Nomic** (local) | Free, no API cost |
-| Vector DB (learning) | **ChromaDB** | Runs in-process, zero setup |
-| Vector DB (prod feel) | **Qdrant** | Free tier, hosted or local Docker |
-| Framework | **LangChain + LangGraph** | Most-hired framework by JD count (34%) |
-| Alternative framework | **LlamaIndex** | Second most-hired, RAG-focused |
-| Observability | **Langfuse** (self-hosted) or **LangSmith** free tier | Both free for learning |
-| Evaluation | **RAGAS**, **DeepEval** | Open-source |
-| Deployment | **HuggingFace Spaces**, **Render free**, **Railway** | Free tiers |
-| Frontend | **Streamlit**, **Gradio** | Zero-frontend-code UI |
-| Fine-tuning | **Unsloth** on **Google Colab free tier** | Free GPU |
+**Objective:** Build coordinated agent workflows and standardized external tool integrations.
 
----
+### 6.1 — Multi-Agent Architecture
 
-## Delivery Notes for YouTube (Production Playbook)
+- [ ] Single-agent vs multi-agent systems
+- [ ] Supervisor pattern
+- [ ] Swarm pattern
+- [ ] Hierarchical agents
+- [ ] Agent delegation and handoffs
+- [ ] Agent coordination
+- [ ] Multi-agent cost considerations
+- [ ] CrewAI comparison
 
-### Episode length strategy
+### 6.2 — Model Context Protocol (MCP)
 
-- Concept/intro episodes: **12-15 min** — high retention sweet spot
-- Build/flagship episodes: **20-30 min** — students expect depth
-- Interview-prep episodes: **15-20 min** — dense, high-value
+- [ ] MCP architecture
+- [ ] MCP hosts, clients and servers
+- [ ] Tools, resources and prompts
+- [ ] External system integration
+- [ ] Connecting MCP servers to AI applications
 
-### Episode structure template (use for every episode)
+### 6.3 — Building a Custom MCP Server
 
-1. **Hook (0-15 sec)** — the interview question this episode prepares them for
-2. **What you'll build (15-45 sec)** — the tangible artifact
-3. **The concept (2-5 min)** — Hinglish, examples, no jargon
-4. **The build (10-15 min)** — screen recording, actual code
-5. **Common failures (2 min)** — what breaks in production
-6. **Interview relevance (1 min)** — the exact question and answer
-7. **Assignment (30 sec)** — what to build before next episode
-8. **CTA (15 sec)** — GitHub repo, comment prompt, next episode
+- [ ] MCP Python SDK
+- [ ] Exposing APIs as tools
+- [ ] Database integration
+- [ ] Tool schemas
+- [ ] Connecting and testing MCP clients
 
-### Thumbnail themes (matches your existing MKBHD-style aesthetic)
+### 6.4 — Multi-Agent Workflow with MCP
 
-- Week 1-2: You + 4-5 app icons floating (OpenAI, Anthropic, Groq, Gemini) + "AI ENGINEER" text
-- Week 3-4: You + a diagram fragment behind you + "RAG" text in red-orange
-- Week 5-6: You + agent node graph behind you + "AGENTS" text
-- Week 7-8: You + trace/dashboard screenshot behind you + "PRODUCTION" text
-- Bonus weeks: You + a resume/screen behind you + "GET HIRED" text
+- [ ] Planner agent
+- [ ] Executor agent
+- [ ] Reviewer agent
+- [ ] Supervisor architecture
+- [ ] MCP-based tool integration
+- [ ] Inter-agent communication
 
-Recurring visual elements: the "FREE • 8 WEEKS" badge from the intro thumbnail, consistent font hierarchy.
+**Weekly project:** Multi-agent system with a custom MCP server connected to an external API or database.
 
-### Playlist positioning
-
-- Create a **single playlist** titled: *"Free AI Engineer Course 2026 (No Math, Get Hired)"*
-- Playlist description mentions all 44 episodes, the capstone, and the interview module
-- Every episode links to a GitHub repo with starter code + solution
-
-### Release cadence recommendation
-
-- **4-5 episodes per week for 10 weeks** = ~44 episodes
-- Realistic: **2-3 episodes per week for 15-18 weeks**, marketed as "8-week course you can complete at your pace"
-- Batch-record flagship build episodes in single sessions to keep code state consistent
-
-### Community & retention
-
-- Discord or WhatsApp community for course participants — even 500 active students becomes a moat
-- Weekly office hours livestream (unstructured Q&A) — massive retention lift
-- Public GitHub org for capstone submissions — student portfolios become social proof for the course
+**Technologies:** LangGraph, MCP Python SDK, CrewAI.
 
 ---
 
-## Positioning Statements (Copy for Marketing)
+## Week 7 — Observability, Guardrails & AI Security
 
-**One-liner:** *"The free AI Engineer course that's actually built for the job market, not your professor's syllabus."*
+**Objective:** Make AI systems reliable, secure, measurable and maintainable.
 
-**Instagram bio hook:** *"Landing AI Engineer jobs since 2026. Free 8-week course → link in bio."*
+### 7.1 — AI Observability & Tracing
 
-**Intro-video positioning:** *"I built this by reading 500+ real AI Engineer job descriptions. Not what I think you should learn — what companies are actually paying for."*
+- [ ] LLM application tracing
+- [ ] LangSmith
+- [ ] Langfuse
+- [ ] Logging prompts and responses safely
+- [ ] Token usage monitoring
+- [ ] Latency tracking
+- [ ] Agent execution debugging
 
-**Differentiator vs Ed Donner's course:** *"Ed's course teaches you AI. This one teaches you AI plus how to talk about it in interviews, frame it on your resume, and land the offer. Built for Indian freshers and working engineers, not Western $5-API-budget hobbyists."*
+### 7.2 — Continuous Evaluation
+
+- [ ] Custom evaluation harnesses
+- [ ] LLM-as-a-judge patterns
+- [ ] Automated regression testing
+- [ ] Evaluation in CI/CD
+- [ ] Quality monitoring
+
+### 7.3 — Guardrails & Security
+
+- [ ] OWASP Top 10 for LLM Applications
+- [ ] Prompt injection prevention and mitigation
+- [ ] PII detection and protection
+- [ ] Output moderation
+- [ ] Guardrails AI
+- [ ] NeMo Guardrails
+- [ ] Tool permission boundaries
+
+### 7.4 — Cost & Latency Optimization
+
+- [ ] Prompt caching
+- [ ] Semantic caching
+- [ ] Redis integration
+- [ ] Model routing
+- [ ] Request batching
+- [ ] Streaming and perceived latency
+
+**Weekly project:** Upgrade an existing AI agent with observability, automated evaluations, guardrails and cost monitoring.
+
+**Technologies:** LangSmith, Langfuse, Redis, Guardrails AI, NeMo Guardrails, GitHub Actions.
 
 ---
 
-## What This Course Deliberately Skips (Say This Loud)
+## Week 8 — Deployment, Fine-Tuning & Capstone
 
-- Transformer architecture math and attention mechanism internals
-- Backpropagation, gradient descent, loss functions
-- Training foundation models from scratch
-- Heavy RLHF/DPO theory
-- Distributed training (that's ML Platform Engineer track)
-- CNNs, RNNs, classical deep learning (unless it's referenced in an interview question)
-- Python basics, Git basics (prerequisites)
+**Objective:** Deploy a complete AI product and understand model customization techniques.
 
-**Why saying this loudly matters:** Every skip is a promise. Students trust courses that tell them what they WON'T learn as much as what they will.
+### 8.1 — FastAPI for AI Applications
+
+- [ ] FastAPI architecture
+- [ ] REST API development
+- [ ] Asynchronous endpoints
+- [ ] Streaming responses
+- [ ] WebSocket integration
+- [ ] Dependency injection
+- [ ] LLM service abstraction
+
+### 8.2 — Docker & Cloud Deployment
+
+- [ ] Dockerfile creation
+- [ ] Containerizing AI applications
+- [ ] Environment variable management
+- [ ] Hugging Face Spaces
+- [ ] Render
+- [ ] Railway
+- [ ] Application deployment
+
+### 8.3 — Fine-Tuning Fundamentals
+
+- [ ] What fine-tuning does
+- [ ] When to fine-tune
+- [ ] Prompt engineering vs RAG vs fine-tuning
+- [ ] Dataset preparation
+- [ ] Model customization trade-offs
+
+### 8.4 — LoRA Fine-Tuning
+
+- [ ] Parameter-efficient fine-tuning (PEFT)
+- [ ] LoRA fundamentals
+- [ ] Unsloth
+- [ ] Google Colab GPU environment
+- [ ] Fine-tuning a small open-source model
+- [ ] Comparing base and fine-tuned models
+
+### 8.5 — Final Capstone Development
+
+- [ ] End-to-end system integration
+- [ ] React frontend or Streamlit UI
+- [ ] FastAPI backend
+- [ ] LLM integration
+- [ ] Evaluation and monitoring
+- [ ] Docker deployment
+- [ ] Technical documentation
+
+**Weekly project:** Fully deployed AI product with a working frontend, backend, evaluation pipeline and observability.
+
+**Technologies:** FastAPI, React, Docker, Unsloth, Hugging Face, Google Colab, Render.
 
 ---
 
-## Course Delivery Timeline (Your Content Schedule)
+## Week 9 — AI Engineer Interview Preparation
 
-| Phase | Weeks | What You're Doing |
-|-------|-------|-------------------|
-| **Pre-launch** | Now → Week 0 | Intro video, syllabus post, community setup |
-| **Foundation phase** | Weeks 1-2 | Building the audience, easy wins, momentum |
-| **Money modules** | Weeks 3-6 | The RAG + Agents core — this is where retention peaks or dies |
-| **Production phase** | Weeks 7-8 | Deployment + capstone showcase |
-| **Bonus phase** | Weeks 9-10 | Interview prep — this is where the course becomes shareable |
-| **Post-course** | Ongoing | Student capstone showcases, job-offer celebration posts |
+**Objective:** Prepare for technical interviews and AI system design rounds.
+
+### 9.1 — AI Engineer Interview Structure
+
+- [ ] Technical screening
+- [ ] Coding interviews
+- [ ] Generative AI fundamentals
+- [ ] Classical machine learning awareness
+- [ ] Software engineering fundamentals
+- [ ] Behavioural interviews
+
+### 9.2 — Technical Interview Questions
+
+- [ ] 10 LLM fundamentals questions
+- [ ] 10 RAG and retrieval questions
+- [ ] 10 agents and system design questions
+
+### 9.3 — AI System Design
+
+- [ ] Functional and non-functional requirements
+- [ ] Architecture design
+- [ ] Data flow
+- [ ] Scalability
+- [ ] Cost and latency constraints
+- [ ] Component selection
+- [ ] Engineering trade-offs
+- [ ] Design a customer support RAG chatbot
+- [ ] Design an AI code review agent
+
+### 9.4 — Behavioural Interviews
+
+- [ ] STAR framework
+- [ ] Explaining AI engineering projects
+- [ ] Discussing technical decisions
+- [ ] Salary negotiation
+
+**Weekly deliverable:** Complete technical interview question bank and two AI system design case studies.
 
 ---
 
-## Final Note
+## Week 10 — Portfolio & Career Preparation
 
-This course design will land freshers AI Engineer roles at Indian product companies (₹10-18 LPA fresher band) and enable working SDEs to become the AI-anchor person on their team. It intentionally over-invests in RAG, agents, evaluation, and interview prep — the four areas where the market has the biggest hiring gap right now.
+**Objective:** Present AI engineering skills through demonstrable projects and technical documentation.
 
-The 8-week frame is aggressive but doable at 5-7 hours/week. Advertise "8 weeks" for marketing, deliver 10 weeks of content, let students consume at their own pace.
+### 10.1 — AI Engineering Resume
 
-Now go ship Week 1.
+- [ ] AI Engineer skill mapping
+- [ ] Project descriptions
+- [ ] Measurable engineering achievements
+- [ ] GitHub README documentation
 
-— *Padho with Pratyush*
+### 10.2 — Professional Portfolio
+
+- [ ] LinkedIn profile optimization
+- [ ] Technical portfolio development
+- [ ] Publishing project demonstrations
+- [ ] Writing technical articles
+- [ ] Building in public
+
+### 10.3 — Mock Interviews & Job Preparation
+
+- [ ] Technical mock interview
+- [ ] AI system design mock interview
+- [ ] Project walkthrough
+- [ ] Job search strategy
+- [ ] 30-day application plan
+
+**Weekly deliverable:** Complete AI engineering portfolio with deployed projects, documentation and interview preparation.
+
+---
+
+## AI Engineering Reference Architecture
+
+```mermaid
+flowchart TD
+    A[Frontend: React / Streamlit] --> B[FastAPI Backend]
+    B --> C[Validation and Guardrails]
+    C --> D[AI Orchestration: LangGraph / LangChain]
+    D --> E[RAG Pipeline]
+    D --> F[LLM Gateway and Model Routing]
+    D --> G[Agent Tools and MCP]
+    E --> H[Vector DB: Qdrant / pgvector]
+    F --> I[LLM Providers: Groq / Ollama]
+    G --> J[Databases and External APIs]
+    E -.-> K[Observability and Evaluation]
+    F -.-> K
+    G -.-> K
+    K --> L[Langfuse / RAGAS / DeepEval / CI-CD]
+```
+
+## Capstone Projects
+
+### Project 1 — AI Research Assistant
+
+Production-oriented RAG system.
+
+- [ ] Multiple document uploads
+- [ ] Semantic and hybrid search
+- [ ] Cross-document question answering
+- [ ] Citation-based responses
+- [ ] Reranking and contextual retrieval
+- [ ] RAG evaluation dashboard
+- [ ] FastAPI backend and frontend
+
+**Stack:** Python, LangChain, Qdrant, RAGAS, FastAPI, React.
+
+### Project 2 — Autonomous Multi-Agent System
+
+AI-powered research and content generation workflow.
+
+- [ ] Research agent
+- [ ] Planning agent
+- [ ] Content generation agent
+- [ ] Reviewer agent
+- [ ] Supervisor architecture
+- [ ] Custom MCP server
+- [ ] Persistent agent state
+- [ ] Execution tracing and evaluation
+
+**Stack:** Python, LangGraph, MCP, Langfuse, Redis.
+
+### Project 3 — AI Interview Preparation Coach
+
+Full-stack AI application for personalized interview preparation.
+
+- [ ] Job description analysis
+- [ ] Personalized interview questions
+- [ ] Voice-based answers
+- [ ] Speech-to-text integration
+- [ ] AI-generated feedback
+- [ ] Structured evaluation and scoring
+- [ ] Streaming responses
+- [ ] Cloud deployment
+
+**Stack:** FastAPI, React, PostgreSQL, LLM APIs, Pydantic, Docker.
+
+---
+
+## Complete Technology Stack
+
+| Category | Technologies |
+|---|---|
+| Programming | Python, TypeScript |
+| LLM providers | Groq, OpenAI, Anthropic, Gemini |
+| Local LLMs | Ollama |
+| Open-source / open-weight models | Hugging Face, Llama, Qwen, Mistral |
+| Structured outputs | Pydantic |
+| API resilience | Tenacity |
+| Embeddings | BGE, Nomic, OpenAI, Cohere |
+| Vector databases | ChromaDB, Qdrant, Pinecone, pgvector, FAISS |
+| AI frameworks | LangChain, LangGraph, LlamaIndex |
+| Multi-agent systems | LangGraph, CrewAI |
+| Tool integration | MCP, Function Calling |
+| Evaluation | RAGAS, DeepEval |
+| Observability | Langfuse, LangSmith |
+| Security | OWASP LLM Top 10, Guardrails AI, NeMo Guardrails |
+| Caching | Redis |
+| Backend | FastAPI |
+| Frontend | React, Streamlit, Gradio |
+| Fine-tuning | LoRA, Unsloth |
+| Containerization | Docker |
+| CI/CD | GitHub Actions |
+| Deployment | Render, Railway, Hugging Face Spaces |
+
+## Expected Learning Outcomes
+
+- [ ] Build reliable multi-provider LLM applications
+- [ ] Implement asynchronous and streaming LLM APIs
+- [ ] Design production-grade prompts and structured outputs
+- [ ] Build RAG systems from scratch
+- [ ] Implement hybrid search and reranking
+- [ ] Evaluate AI systems using measurable metrics
+- [ ] Build autonomous AI agents
+- [ ] Develop custom MCP servers
+- [ ] Design multi-agent architectures
+- [ ] Implement AI observability and security
+- [ ] Perform basic LLM fine-tuning
+- [ ] Deploy full-stack AI applications
+- [ ] Design scalable AI systems
+- [ ] Explain AI engineering concepts in technical interviews
+
+---
+
+**Note:** The roadmap retains all 44 lessons from the supplied syllabus. Creator branding, marketing, YouTube production guidance and unsupported hiring claims have been removed. The suggested technology stack is retained; current model availability and free-tier limits have not been independently verified. The learning-hour estimate is a planning target rather than a guarantee.
