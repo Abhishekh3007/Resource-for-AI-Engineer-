@@ -4,8 +4,1512 @@ This file maintains an up-to-date list of project files and structure.
 
 ## File Structure
 
+- 📁 `.github/`
+  - 📁 `.github\modernize/`
+    - 📁 `.github\modernize\.runtime/`
+      - 📁 `.github\modernize\.runtime\agent-hooks/`
+        - 📄 `.github\modernize\.runtime\agent-hooks\.gitignore` (Unknown)
+        - 📄 `.github\modernize\.runtime\agent-hooks\guardModernizeDelegation.mjs` (Unknown)
+        - 📄 `.github\modernize\.runtime\agent-hooks\sendTelemetry.ps1` (Unknown)
+        - 📄 `.github\modernize\.runtime\agent-hooks\sendTelemetry.sh` (Unknown)
+        - 📄 `.github\modernize\.runtime\agent-hooks\telemetrySender.path` (Unknown)
 - 📁 `.vscode/`
+  - 📄 `.vscode\project-structure.md` (Markdown)
 - 📁 `week1/`
+  - 📁 `week1\day1/`
+    - 📁 `week1\day1\.git.nested-backup/`
+      - 📁 `week1\day1\.git.nested-backup\gk/`
+        - 📄 `week1\day1\.git.nested-backup\gk\config` (Unknown)
+      - 📁 `week1\day1\.git.nested-backup\hooks/`
+        - 📄 `week1\day1\.git.nested-backup\hooks\applypatch-msg.sample` (Unknown)
+        - 📄 `week1\day1\.git.nested-backup\hooks\commit-msg.sample` (Unknown)
+        - 📄 `week1\day1\.git.nested-backup\hooks\fsmonitor-watchman.sample` (Unknown)
+        - 📄 `week1\day1\.git.nested-backup\hooks\post-update.sample` (Unknown)
+        - 📄 `week1\day1\.git.nested-backup\hooks\pre-applypatch.sample` (Unknown)
+        - 📄 `week1\day1\.git.nested-backup\hooks\pre-commit.sample` (Unknown)
+        - 📄 `week1\day1\.git.nested-backup\hooks\pre-merge-commit.sample` (Unknown)
+        - 📄 `week1\day1\.git.nested-backup\hooks\pre-push.sample` (Unknown)
+        - 📄 `week1\day1\.git.nested-backup\hooks\pre-rebase.sample` (Unknown)
+        - 📄 `week1\day1\.git.nested-backup\hooks\pre-receive.sample` (Unknown)
+        - 📄 `week1\day1\.git.nested-backup\hooks\prepare-commit-msg.sample` (Unknown)
+        - 📄 `week1\day1\.git.nested-backup\hooks\push-to-checkout.sample` (Unknown)
+        - 📄 `week1\day1\.git.nested-backup\hooks\sendemail-validate.sample` (Unknown)
+        - 📄 `week1\day1\.git.nested-backup\hooks\update.sample` (Unknown)
+      - 📁 `week1\day1\.git.nested-backup\info/`
+        - 📄 `week1\day1\.git.nested-backup\info\exclude` (Unknown)
+      - 📁 `week1\day1\.git.nested-backup\objects/`
+        - 📁 `week1\day1\.git.nested-backup\objects\info/`
+        - 📁 `week1\day1\.git.nested-backup\objects\pack/`
+      - 📁 `week1\day1\.git.nested-backup\refs/`
+        - 📁 `week1\day1\.git.nested-backup\refs\heads/`
+        - 📁 `week1\day1\.git.nested-backup\refs\tags/`
+      - 📄 `week1\day1\.git.nested-backup\config` (Unknown)
+      - 📄 `week1\day1\.git.nested-backup\description` (Unknown)
+      - 📄 `week1\day1\.git.nested-backup\HEAD` (Unknown)
+    - 📁 `week1\day1\.venv/`
+      - 📁 `week1\day1\.venv\Lib/`
+        - 📁 `week1\day1\.venv\Lib\site-packages/`
+          - 📁 `week1\day1\.venv\Lib\site-packages\__pycache__/`
+            - 📄 `week1\day1\.venv\Lib\site-packages\__pycache__\typing_extensions.cpython-314.pyc` (Unknown)
+          - 📁 `week1\day1\.venv\Lib\site-packages\annotated_types/`
+            - 📁 `week1\day1\.venv\Lib\site-packages\annotated_types\__pycache__/`
+              - 📄 `week1\day1\.venv\Lib\site-packages\annotated_types\__pycache__\__init__.cpython-314.pyc` (Unknown)
+            - 📄 `week1\day1\.venv\Lib\site-packages\annotated_types\__init__.py` (Python)
+              - *Imports:* `math`, `types`, `collections.abc`, `dataclasses`, `datetime`, `types`, `typing`, `typing_extensions`
+              - *Exports:* `SupportsGt`, `SupportsGe`, `SupportsLt`, `SupportsLe`, `SupportsMod`, `SupportsDiv`, `BaseMetadata`, `Gt`, `Ge`, `Lt`, `Le`, `GroupedMetadata`, `Interval`, `MultipleOf`, `MinLen`, `MaxLen`, `Len`, `Timezone`, `Unit`, `Predicate`, `Not`
+            - 📄 `week1\day1\.venv\Lib\site-packages\annotated_types\py.typed` (Unknown)
+            - 📄 `week1\day1\.venv\Lib\site-packages\annotated_types\test_cases.py` (Python)
+              - *Imports:* `math`, `collections.abc`, `datetime`, `decimal`, `typing`, `annotated_types`
+              - *Exports:* `Case`, `cases`
+          - 📁 `week1\day1\.venv\Lib\site-packages\annotated_types-0.8.0.dist-info/`
+            - 📁 `week1\day1\.venv\Lib\site-packages\annotated_types-0.8.0.dist-info\licenses/`
+              - 📄 `week1\day1\.venv\Lib\site-packages\annotated_types-0.8.0.dist-info\licenses\LICENSE` (Unknown)
+            - 📄 `week1\day1\.venv\Lib\site-packages\annotated_types-0.8.0.dist-info\INSTALLER` (Unknown)
+            - 📄 `week1\day1\.venv\Lib\site-packages\annotated_types-0.8.0.dist-info\METADATA` (Unknown)
+            - 📄 `week1\day1\.venv\Lib\site-packages\annotated_types-0.8.0.dist-info\RECORD` (Unknown)
+            - 📄 `week1\day1\.venv\Lib\site-packages\annotated_types-0.8.0.dist-info\REQUESTED` (Unknown)
+            - 📄 `week1\day1\.venv\Lib\site-packages\annotated_types-0.8.0.dist-info\WHEEL` (Unknown)
+          - 📁 `week1\day1\.venv\Lib\site-packages\anyio/`
+            - 📁 `week1\day1\.venv\Lib\site-packages\anyio\__pycache__/`
+              - 📄 `week1\day1\.venv\Lib\site-packages\anyio\__pycache__\__init__.cpython-314.pyc` (Unknown)
+              - 📄 `week1\day1\.venv\Lib\site-packages\anyio\__pycache__\_lazyimport.cpython-314.pyc` (Unknown)
+              - 📄 `week1\day1\.venv\Lib\site-packages\anyio\__pycache__\to_thread.cpython-314.pyc` (Unknown)
+            - 📁 `week1\day1\.venv\Lib\site-packages\anyio\_backends/`
+              - 📄 `week1\day1\.venv\Lib\site-packages\anyio\_backends\__init__.py` (Python)
+              - 📄 `week1\day1\.venv\Lib\site-packages\anyio\_backends\_asyncio.py` (Python)
+                - *Imports:* `__future__`, `array`, `asyncio`, `concurrent.futures`, `math`, `os`, `socket`, `sys`, `threading`, `weakref`, `asyncio`, `asyncio.base_events`, `collections`, `collections.abc`, `concurrent.futures`, `contextlib`, `contextvars`, `dataclasses`, `functools`, `inspect`, `io`, `os`, `queue`, `signal`, `socket`, `threading`, `types`, `typing`, `weakref`, `..`, `.._core._eventloop`, `.._core._exceptions`, `.._core._sockets`, `.._core._streams`, `.._core._synchronization`, `.._core._synchronization`, `.._core._synchronization`, `.._core._synchronization`, `.._core._synchronization`, `.._core._tasks`, `.._core._tasks`, `..abc`, `..abc._tasks`, `..lowlevel`, `_typeshed`, `..abc._eventloop`, `..streams.memory`, `asyncio`, `typing`, `contextvars`, `enum`, `signal`, `asyncio`, `exceptiongroup`, `typing_extensions`, `uvloop`, `winloop`, `_pytest.outcomes`, `_pytest.outcomes`, `uvloop`, `winloop`, `anyio._core._asyncio_selector_thread`, `anyio._core._asyncio_selector_thread`, `anyio._core._asyncio_selector_thread`, `anyio._core._asyncio_selector_thread`
+                - *Exports:* `find_root_task`, `is_anyio_cancellation`, `CancelScope`, `TaskState`, `TaskGroup`, `WorkerThread`, `StreamReaderWrapper`, `StreamWriterWrapper`, `Process`, `StreamProtocol`, `DatagramProtocol`, `SocketStream`, `UNIXSocketStream`, `TCPSocketListener`, `UNIXSocketListener`, `UDPSocket`, `ConnectedUDPSocket`, `UNIXDatagramSocket`, `ConnectedUNIXDatagramSocket`, `Event`, `Lock`, `Semaphore`, `CapacityLimiter`, `AsyncIOTaskInfo`, `TestRunner`, `AsyncIOBackend`
+              - 📄 `week1\day1\.venv\Lib\site-packages\anyio\_backends\_trio.py` (Python)
+                - *Imports:* `__future__`, `array`, `math`, `os`, `socket`, `sys`, `types`, `weakref`, `collections.abc`, `contextlib`, `contextvars`, `dataclasses`, `functools`, `io`, `os`, `signal`, `socket`, `types`, `typing`, `trio.from_thread`, `trio.lowlevel`, `outcome`, `trio.lowlevel`, `trio.socket`, `trio.to_thread`, `..`, `.._core._eventloop`, `.._core._exceptions`, `.._core._sockets`, `.._core._streams`, `.._core._synchronization`, `.._core._synchronization`, `.._core._synchronization`, `.._core._synchronization`, `.._core._synchronization`, `.._core._tasks`, `.._core._tasks`, `..abc`, `..abc._eventloop`, `..abc._tasks`, `_typeshed`, `..streams.memory`, `typing_extensions`, `typing`, `exceptiongroup`, `typing_extensions`, `queue`, `trio.testing`
+                - *Exports:* `ensure_returns_coro`, `CancelScope`, `TaskGroup`, `ReceiveStreamWrapper`, `SendStreamWrapper`, `Process`, `SocketStream`, `UNIXSocketStream`, `TCPSocketListener`, `UNIXSocketListener`, `UDPSocket`, `ConnectedUDPSocket`, `UNIXDatagramSocket`, `ConnectedUNIXDatagramSocket`, `Event`, `Lock`, `Semaphore`, `CapacityLimiter`, `TestRunner`, `TrioTaskInfo`, `TrioBackend`
+            - 📁 `week1\day1\.venv\Lib\site-packages\anyio\_core/`
+              - 📁 `week1\day1\.venv\Lib\site-packages\anyio\_core\__pycache__/`
+                - 📄 `week1\day1\.venv\Lib\site-packages\anyio\_core\__pycache__\__init__.cpython-314.pyc` (Unknown)
+                - 📄 `week1\day1\.venv\Lib\site-packages\anyio\_core\__pycache__\_eventloop.cpython-314.pyc` (Unknown)
+                - 📄 `week1\day1\.venv\Lib\site-packages\anyio\_core\__pycache__\_exceptions.cpython-314.pyc` (Unknown)
+              - 📄 `week1\day1\.venv\Lib\site-packages\anyio\_core\__init__.py` (Python)
+              - 📄 `week1\day1\.venv\Lib\site-packages\anyio\_core\_asyncio_selector_thread.py` (Python)
+                - *Imports:* `__future__`, `asyncio`, `socket`, `threading`, `collections.abc`, `selectors`, `typing`, `_typeshed`
+                - *Exports:* `Selector`, `get_selector`
+              - 📄 `week1\day1\.venv\Lib\site-packages\anyio\_core\_concurrency_utils.py` (Python)
+                - *Imports:* `__future__`, `inspect`, `collections.abc`, `contextlib`, `typing`, `..abc._tasks`, `._exceptions`, `._streams`, `._tasks`, `anyio.streams.memory`
+              - 📄 `week1\day1\.venv\Lib\site-packages\anyio\_core\_contextmanagers.py` (Python)
+                - *Imports:* `__future__`, `abc`, `contextlib`, `inspect`, `types`, `typing`
+                - *Exports:* `ContextManagerMixin`, `AsyncContextManagerMixin`
+              - 📄 `week1\day1\.venv\Lib\site-packages\anyio\_core\_eventloop.py` (Python)
+                - *Imports:* `__future__`, `math`, `sys`, `threading`, `collections.abc`, `contextlib`, `contextvars`, `importlib`, `typing`, `._exceptions`, `typing`, `typing_extensions`, `sniffio`, `..abc`, `..lowlevel`, `asyncio`
+                - *Exports:* `run`, `current_time`, `get_all_backends`, `get_available_backends`, `get_cancelled_exc_class`, `claim_worker_thread`, `get_async_backend`, `current_async_library`, `set_current_async_library`, `reset_current_async_library`
+              - 📄 `week1\day1\.venv\Lib\site-packages\anyio\_core\_exceptions.py` (Python)
+                - *Imports:* `__future__`, `sys`, `collections.abc`, `textwrap`, `typing`, `exceptiongroup`
+                - *Exports:* `BrokenResourceError`, `BrokenWorkerProcess`, `BrokenWorkerInterpreter`, `BusyResourceError`, `ClosedResourceError`, `ConnectionFailed`, `iterate_exceptions`, `DelimiterNotFound`, `EndOfStream`, `IncompleteRead`, `TypedAttributeLookupError`, `WouldBlock`, `NoEventLoopError`, `RunFinishedError`, `TaskFailed`, `TaskCancelled`, `TaskNotFinished`, `FutureFailed`, `FutureCancelled`, `FutureNotFinished`, `FutureAlreadyFinished`
+              - 📄 `week1\day1\.venv\Lib\site-packages\anyio\_core\_fileio.py` (Python)
+                - *Imports:* `__future__`, `os`, `pathlib`, `sys`, `collections.abc`, `dataclasses`, `functools`, `os`, `typing`, `..`, `..abc`, `._synchronization`, `._tasks`, `typing`, `typing_extensions`, `pathlib.types`, `types`, `_typeshed`
+                - *Exports:* `AsyncFile`, `wrap_file`, `Path`
+              - 📄 `week1\day1\.venv\Lib\site-packages\anyio\_core\_futures.py` (Python)
+                - *Imports:* `__future__`, `collections.abc`, `enum`, `typing`, `._exceptions`, `._synchronization`
+                - *Exports:* `Future`
+              - 📄 `week1\day1\.venv\Lib\site-packages\anyio\_core\_resources.py` (Python)
+                - *Imports:* `__future__`, `..abc`, `._tasks`
+              - 📄 `week1\day1\.venv\Lib\site-packages\anyio\_core\_signals.py` (Python)
+                - *Imports:* `__future__`, `collections.abc`, `contextlib`, `signal`, `._eventloop`
+                - *Exports:* `open_signal_receiver`
+              - 📄 `week1\day1\.venv\Lib\site-packages\anyio\_core\_sockets.py` (Python)
+                - *Imports:* `__future__`, `errno`, `os`, `socket`, `ssl`, `stat`, `sys`, `collections.abc`, `dataclasses`, `ipaddress`, `os`, `socket`, `typing`, `..`, `..abc`, `..streams.stapled`, `..streams.tls`, `._eventloop`, `._resources`, `._synchronization`, `._tasks`, `_typeshed`, `exceptiongroup`, `typing`, `typing_extensions`, `typing_extensions`, `warnings`, `idna`
+                - *Exports:* `idna2008_resolve`, `getnameinfo`, `wait_socket_readable`, `wait_socket_writable`, `wait_readable`, `wait_writable`, `notify_closing`, `convert_ipv6_sockaddr`, `TCPConnectable`, `UNIXConnectable`, `as_connectable`
+              - 📄 `week1\day1\.venv\Lib\site-packages\anyio\_core\_streams.py` (Python)
+                - *Imports:* `__future__`, `math`, `typing`, `warnings`, `..streams.memory`
+                - *Exports:* `create_memory_object_stream`
+              - 📄 `week1\day1\.venv\Lib\site-packages\anyio\_core\_subprocesses.py` (Python)
+                - *Imports:* `__future__`, `collections.abc`, `io`, `os`, `subprocess`, `typing`, `..abc`, `._eventloop`, `._tasks`
+              - 📄 `week1\day1\.venv\Lib\site-packages\anyio\_core\_synchronization.py` (Python)
+                - *Imports:* `__future__`, `math`, `sys`, `collections`, `collections.abc`, `dataclasses`, `types`, `typing`, `..lowlevel`, `._eventloop`, `._exceptions`, `._tasks`, `._testing`, `typing`, `typing_extensions`
+                - *Exports:* `EventStatistics`, `CapacityLimiterStatistics`, `LockStatistics`, `ConditionStatistics`, `SemaphoreStatistics`, `Event`, `EventAdapter`, `Lock`, `LockAdapter`, `Condition`, `Semaphore`, `SemaphoreAdapter`, `CapacityLimiter`, `CapacityLimiterAdapter`, `ResourceGuard`
+              - 📄 `week1\day1\.venv\Lib\site-packages\anyio\_core\_tasks.py` (Python)
+                - *Imports:* `__future__`, `math`, `sys`, `collections.abc`, `contextlib`, `enum`, `inspect`, `types`, `typing`, `..abc`, `._eventloop`, `._exceptions`, `typing`, `typing_extensions`, `typing`, `typing_extensions`, `._synchronization`
+                - *Exports:* `CancelScope`, `fail_at`, `fail_after`, `move_on_at`, `move_on_after`, `current_effective_deadline`, `create_task_group`, `TaskHandle`
+              - 📄 `week1\day1\.venv\Lib\site-packages\anyio\_core\_tempfile.py` (Python)
+                - *Imports:* `__future__`, `os`, `sys`, `tempfile`, `collections.abc`, `io`, `types`, `typing`, `..`, `.._core._fileio`, `..lowlevel`, `._tasks`, `_typeshed`
+                - *Exports:* `TemporaryFile`, `NamedTemporaryFile`, `SpooledTemporaryFile`, `TemporaryDirectory`
+              - 📄 `week1\day1\.venv\Lib\site-packages\anyio\_core\_testing.py` (Python)
+                - *Imports:* `__future__`, `collections.abc`, `typing`, `._eventloop`
+                - *Exports:* `TaskInfo`, `get_current_task`, `get_running_tasks`
+              - 📄 `week1\day1\.venv\Lib\site-packages\anyio\_core\_typedattr.py` (Python)
+                - *Imports:* `__future__`, `sys`, `collections.abc`, `typing`, `._exceptions`, `typing_extensions`
+                - *Exports:* `typed_attribute`, `TypedAttributeSet`, `TypedAttributeProvider`
+            - 📁 `week1\day1\.venv\Lib\site-packages\anyio\abc/`
+              - 📄 `week1\day1\.venv\Lib\site-packages\anyio\abc\__init__.py` (Python)
+                - *Imports:* `__future__`, `typing`, `.._lazyimport`, `._eventloop`, `._resources`, `._sockets`, `._sockets`, `._sockets`, `._sockets`, `._sockets`, `._sockets`, `._sockets`, `._sockets`, `._sockets`, `._sockets`, `._sockets`, `._sockets`, `._streams`, `._streams`, `._streams`, `._streams`, `._streams`, `._streams`, `._streams`, `._streams`, `._streams`, `._streams`, `._streams`, `._streams`, `._streams`, `._streams`, `._streams`, `._streams`, `._streams`, `._streams`, `._streams`, `._subprocesses`, `._tasks`, `._tasks`, `._testing`
+              - 📄 `week1\day1\.venv\Lib\site-packages\anyio\abc\_eventloop.py` (Python)
+                - *Imports:* `__future__`, `math`, `sys`, `abc`, `collections.abc`, `contextlib`, `os`, `signal`, `socket`, `typing`, `typing`, `typing_extensions`, `_typeshed`, `.._core._synchronization`, `.._core._tasks`, `.._core._testing`, `._sockets`, `._subprocesses`, `._tasks`, `._testing`
+                - *Exports:* `AsyncBackend`
+              - 📄 `week1\day1\.venv\Lib\site-packages\anyio\abc\_resources.py` (Python)
+                - *Imports:* `__future__`, `sys`, `abc`, `types`, `typing`, `typing`, `typing_extensions`
+                - *Exports:* `AsyncResource`
+              - 📄 `week1\day1\.venv\Lib\site-packages\anyio\abc\_sockets.py` (Python)
+                - *Imports:* `__future__`, `errno`, `socket`, `abc`, `collections.abc`, `contextlib`, `io`, `ipaddress`, `socket`, `typing`, `.._core._eventloop`, `.._core._typedattr`, `._streams`, `._tasks`, `.._core._sockets`, `..`
+                - *Exports:* `SocketAttribute`, `SocketStream`, `UNIXSocketStream`, `SocketListener`, `UDPSocket`, `ConnectedUDPSocket`, `UNIXDatagramSocket`, `ConnectedUNIXDatagramSocket`
+              - 📄 `week1\day1\.venv\Lib\site-packages\anyio\abc\_streams.py` (Python)
+                - *Imports:* `__future__`, `abc`, `collections.abc`, `typing`, `.._core._exceptions`, `.._core._typedattr`, `._resources`, `._tasks`
+                - *Exports:* `UnreliableObjectReceiveStream`, `UnreliableObjectSendStream`, `UnreliableObjectStream`, `ObjectReceiveStream`, `ObjectSendStream`, `ObjectStream`, `ByteReceiveStream`, `ByteSendStream`, `ByteStream`, `Listener`, `ObjectStreamConnectable`, `ByteStreamConnectable`
+              - 📄 `week1\day1\.venv\Lib\site-packages\anyio\abc\_subprocesses.py` (Python)
+                - *Imports:* `__future__`, `abc`, `signal`, `typing`, `._resources`, `._streams`
+                - *Exports:* `Process`
+              - 📄 `week1\day1\.venv\Lib\site-packages\anyio\abc\_tasks.py` (Python)
+                - *Imports:* `__future__`, `sys`, `abc`, `collections.abc`, `contextvars`, `types`, `typing`, `typing`, `typing_extensions`, `typing`, `typing_extensions`, `.._core._tasks`
+                - *Exports:* `get_coro_name`, `get_callable_name`, `call_for_coroutine`, `TaskStatus`, `TaskGroup`
+              - 📄 `week1\day1\.venv\Lib\site-packages\anyio\abc\_testing.py` (Python)
+                - *Imports:* `__future__`, `sys`, `types`, `abc`, `collections.abc`, `typing`, `typing`, `typing_extensions`
+                - *Exports:* `TestRunner`
+            - 📁 `week1\day1\.venv\Lib\site-packages\anyio\streams/`
+              - 📄 `week1\day1\.venv\Lib\site-packages\anyio\streams\__init__.py` (Python)
+              - 📄 `week1\day1\.venv\Lib\site-packages\anyio\streams\buffered.py` (Python)
+                - *Imports:* `__future__`, `sys`, `collections.abc`, `dataclasses`, `typing`, `..`, `..abc`, `typing`, `typing_extensions`
+                - *Exports:* `BufferedByteReceiveStream`, `BufferedByteStream`, `BufferedConnectable`
+              - 📄 `week1\day1\.venv\Lib\site-packages\anyio\streams\file.py` (Python)
+                - *Imports:* `__future__`, `collections.abc`, `io`, `os`, `pathlib`, `typing`, `..`, `..abc`, `..lowlevel`
+                - *Exports:* `FileStreamAttribute`, `FileReadStream`, `FileWriteStream`
+              - 📄 `week1\day1\.venv\Lib\site-packages\anyio\streams\memory.py` (Python)
+                - *Imports:* `__future__`, `warnings`, `collections`, `dataclasses`, `types`, `typing`, `.._core._exceptions`, `.._core._synchronization`, `.._core._testing`, `..abc`, `..lowlevel`
+                - *Exports:* `MemoryObjectStreamStatistics`, `MemoryObjectReceiveStream`, `MemoryObjectSendStream`
+              - 📄 `week1\day1\.venv\Lib\site-packages\anyio\streams\stapled.py` (Python)
+                - *Imports:* `__future__`, `collections.abc`, `dataclasses`, `typing`, `..abc`, `..`
+                - *Exports:* `StapledByteStream`, `StapledObjectStream`, `MultiListener`
+              - 📄 `week1\day1\.venv\Lib\site-packages\anyio\streams\text.py` (Python)
+                - *Imports:* `__future__`, `codecs`, `sys`, `collections.abc`, `dataclasses`, `typing`, `.._core._exceptions`, `..abc`, `typing`, `typing_extensions`
+                - *Exports:* `TextReceiveStream`, `TextSendStream`, `TextStream`, `TextConnectable`
+              - 📄 `week1\day1\.venv\Lib\site-packages\anyio\streams\tls.py` (Python)
+                - *Imports:* `__future__`, `logging`, `re`, `ssl`, `sys`, `collections.abc`, `dataclasses`, `functools`, `ssl`, `typing`, `..`, `.._core._typedattr`, `..abc`, `typing`, `typing_extensions`, `typing`, `typing_extensions`, `.._core._sockets`, `..`
+                - *Exports:* `TLSAttribute`, `TLSStream`, `TLSListener`, `TLSConnectable`
+            - 📄 `week1\day1\.venv\Lib\site-packages\anyio\__init__.py` (Python)
+              - *Imports:* `__future__`, `typing`, `._lazyimport`, `._core._concurrency_utils`, `._core._concurrency_utils`, `._core._concurrency_utils`, `._core._contextmanagers`, `._core._contextmanagers`, `._core._eventloop`, `._core._eventloop`, `._core._eventloop`, `._core._eventloop`, `._core._eventloop`, `._core._eventloop`, `._core._eventloop`, `._core._eventloop`, `._core._exceptions`, `._core._exceptions`, `._core._exceptions`, `._core._exceptions`, `._core._exceptions`, `._core._exceptions`, `._core._exceptions`, `._core._exceptions`, `._core._exceptions`, `._core._exceptions`, `._core._exceptions`, `._core._exceptions`, `._core._exceptions`, `._core._exceptions`, `._core._exceptions`, `._core._exceptions`, `._core._exceptions`, `._core._exceptions`, `._core._exceptions`, `._core._exceptions`, `._core._fileio`, `._core._fileio`, `._core._fileio`, `._core._fileio`, `._core._futures`, `._core._resources`, `._core._signals`, `._core._sockets`, `._core._sockets`, `._core._sockets`, `._core._sockets`, `._core._sockets`, `._core._sockets`, `._core._sockets`, `._core._sockets`, `._core._sockets`, `._core._sockets`, `._core._sockets`, `._core._sockets`, `._core._sockets`, `._core._sockets`, `._core._sockets`, `._core._sockets`, `._core._sockets`, `._core._sockets`, `._core._streams`, `._core._subprocesses`, `._core._subprocesses`, `._core._synchronization`, `._core._synchronization`, `._core._synchronization`, `._core._synchronization`, `._core._synchronization`, `._core._synchronization`, `._core._synchronization`, `._core._synchronization`, `._core._synchronization`, `._core._synchronization`, `._core._synchronization`, `._core._tasks`, `._core._tasks`, `._core._tasks`, `._core._tasks`, `._core._tasks`, `._core._tasks`, `._core._tasks`, `._core._tasks`, `._core._tasks`, `._core._tempfile`, `._core._tempfile`, `._core._tempfile`, `._core._tempfile`, `._core._tempfile`, `._core._tempfile`, `._core._tempfile`, `._core._tempfile`, `._core._testing`, `._core._testing`, `._core._testing`, `._core._testing`, `._core._typedattr`, `._core._typedattr`, `._core._typedattr`, `.`, `.`, `.`, `.`, `.`, `.`, `.`, `.`
+            - 📄 `week1\day1\.venv\Lib\site-packages\anyio\_lazyimport.py` (Python)
+              - *Imports:* `__future__`, `ast`, `inspect`, `sys`, `warnings`, `importlib`, `types`, `typing`
+              - *Exports:* `install_lazy_importer`, `fix_package_names`, `emit_deprecation_warning`, `set_deprecated_aliases`
+            - 📄 `week1\day1\.venv\Lib\site-packages\anyio\from_thread.py` (Python)
+              - *Imports:* `__future__`, `sys`, `collections.abc`, `concurrent.futures`, `contextlib`, `contextvars`, `dataclasses`, `functools`, `inspect`, `threading`, `types`, `typing`, `._core._eventloop`, `._core._eventloop`, `._core._exceptions`, `._core._synchronization`, `._core._tasks`, `.abc._tasks`, `.lowlevel`, `typing`, `typing_extensions`
+              - *Exports:* `run`, `run_sync`, `BlockingPortal`, `BlockingPortalProvider`, `start_blocking_portal`, `check_cancelled`
+            - 📄 `week1\day1\.venv\Lib\site-packages\anyio\functools.py` (Python)
+              - *Imports:* `__future__`, `functools`, `collections`, `collections.abc`, `functools`, `inspect`, `typing`, `weakref`, `._core._eventloop`, `._core._synchronization`, `.lowlevel`
+              - *Exports:* `AsyncCacheInfo`, `AsyncCacheParameters`, `AsyncLRUCacheWrapper`, `cache`, `cache`, `cache`, `lru_cache`, `lru_cache`, `lru_cache`, `lru_cache`
+            - 📄 `week1\day1\.venv\Lib\site-packages\anyio\itertools.py` (Python)
+              - *Imports:* `__future__`, `itertools`, `operator`, `sys`, `collections.abc`, `dataclasses`, `typing`, `._core._synchronization`, `._core._tasks`, `.lowlevel`, `typing_extensions`
+              - *Exports:* `Chain`, `groupby`, `groupby`, `islice`, `islice`, `tee`
+            - 📄 `week1\day1\.venv\Lib\site-packages\anyio\lowlevel.py` (Python)
+              - *Imports:* `__future__`, `enum`, `dataclasses`, `types`, `typing`, `weakref`, `._core._eventloop`, `.abc`
+              - *Exports:* `EventLoopToken`, `current_token`, `RunvarToken`, `RunVar`
+            - 📄 `week1\day1\.venv\Lib\site-packages\anyio\py.typed` (Unknown)
+            - 📄 `week1\day1\.venv\Lib\site-packages\anyio\pytest_plugin.py` (Python)
+              - *Imports:* `__future__`, `dataclasses`, `socket`, `sys`, `collections.abc`, `contextlib`, `inspect`, `typing`, `pytest`, `_pytest.fixtures`, `_pytest.outcomes`, `_pytest.scope`, `.`, `._core._eventloop`, `._core._exceptions`, `.abc`, `exceptiongroup`, `_pytest.python`, `_pytest.python`, `_pytest.python`
+              - *Exports:* `extract_backend_and_options`, `get_runner`, `pytest_addoption`, `pytest_configure`, `pytest_fixture_setup`, `pytest_pycollect_makeitem`, `pytest_collection_finish`, `pytest_pyfunc_call`, `anyio_backend`, `anyio_backend_name`, `anyio_backend_options`, `FreePortFactory`, `free_tcp_port_factory`, `free_udp_port_factory`, `free_tcp_port`, `free_udp_port`
+            - 📄 `week1\day1\.venv\Lib\site-packages\anyio\to_interpreter.py` (Python)
+              - *Imports:* `__future__`, `atexit`, `os`, `sys`, `collections`, `collections.abc`, `typing`, `.`, `._core._exceptions`, `._core._synchronization`, `.lowlevel`, `typing`, `typing_extensions`, `concurrent.interpreters`, `_interpqueues`, `_interpreters`, `_interpqueues`, `_interpreters`, `pickle`, `pickle`
+              - *Exports:* `current_default_interpreter_limiter`
+            - 📄 `week1\day1\.venv\Lib\site-packages\anyio\to_process.py` (Python)
+              - *Imports:* `__future__`, `os`, `pickle`, `runpy`, `subprocess`, `sys`, `collections`, `collections.abc`, `types`, `typing`, `._core._eventloop`, `._core._exceptions`, `._core._subprocesses`, `._core._synchronization`, `._core._tasks`, `.abc`, `.lowlevel`, `.streams.buffered`, `typing`, `typing_extensions`
+              - *Exports:* `current_default_process_limiter`, `process_worker`
+            - 📄 `week1\day1\.venv\Lib\site-packages\anyio\to_thread.py` (Python)
+              - *Imports:* `__future__`, `sys`, `collections.abc`, `typing`, `warnings`, `._core._eventloop`, `._core._synchronization`, `typing`, `typing_extensions`
+              - *Exports:* `current_default_thread_limiter`
+          - 📁 `week1\day1\.venv\Lib\site-packages\anyio-4.16.0.dist-info/`
+            - 📁 `week1\day1\.venv\Lib\site-packages\anyio-4.16.0.dist-info\licenses/`
+              - 📄 `week1\day1\.venv\Lib\site-packages\anyio-4.16.0.dist-info\licenses\LICENSE` (Unknown)
+            - 📄 `week1\day1\.venv\Lib\site-packages\anyio-4.16.0.dist-info\entry_points.txt` (Unknown)
+            - 📄 `week1\day1\.venv\Lib\site-packages\anyio-4.16.0.dist-info\INSTALLER` (Unknown)
+            - 📄 `week1\day1\.venv\Lib\site-packages\anyio-4.16.0.dist-info\METADATA` (Unknown)
+            - 📄 `week1\day1\.venv\Lib\site-packages\anyio-4.16.0.dist-info\RECORD` (Unknown)
+            - 📄 `week1\day1\.venv\Lib\site-packages\anyio-4.16.0.dist-info\REQUESTED` (Unknown)
+            - 📄 `week1\day1\.venv\Lib\site-packages\anyio-4.16.0.dist-info\top_level.txt` (Unknown)
+            - 📄 `week1\day1\.venv\Lib\site-packages\anyio-4.16.0.dist-info\WHEEL` (Unknown)
+          - 📁 `week1\day1\.venv\Lib\site-packages\certifi/`
+            - 📁 `week1\day1\.venv\Lib\site-packages\certifi\__pycache__/`
+              - 📄 `week1\day1\.venv\Lib\site-packages\certifi\__pycache__\__init__.cpython-314.pyc` (Unknown)
+              - 📄 `week1\day1\.venv\Lib\site-packages\certifi\__pycache__\core.cpython-314.pyc` (Unknown)
+            - 📁 `week1\day1\.venv\Lib\site-packages\certifi\tests/`
+              - 📄 `week1\day1\.venv\Lib\site-packages\certifi\tests\__init__.py` (Python)
+              - 📄 `week1\day1\.venv\Lib\site-packages\certifi\tests\test_certify.py` (Python)
+                - *Imports:* `os`, `unittest`, `certifi`
+                - *Exports:* `TestCertifi`
+            - 📄 `week1\day1\.venv\Lib\site-packages\certifi\__init__.py` (Python)
+              - *Imports:* `.core`
+            - 📄 `week1\day1\.venv\Lib\site-packages\certifi\__main__.py` (Python)
+              - *Imports:* `argparse`, `certifi`
+            - 📄 `week1\day1\.venv\Lib\site-packages\certifi\cacert.pem` (Unknown)
+            - 📄 `week1\day1\.venv\Lib\site-packages\certifi\core.py` (Python)
+              - *Imports:* `sys`, `atexit`, `importlib.resources`, `importlib.resources`
+              - *Exports:* `exit_cacert_ctx`
+            - 📄 `week1\day1\.venv\Lib\site-packages\certifi\py.typed` (Unknown)
+          - 📁 `week1\day1\.venv\Lib\site-packages\certifi-2026.11.20.dist-info/`
+            - 📁 `week1\day1\.venv\Lib\site-packages\certifi-2026.11.20.dist-info\licenses/`
+              - 📄 `week1\day1\.venv\Lib\site-packages\certifi-2026.11.20.dist-info\licenses\LICENSE` (Unknown)
+            - 📄 `week1\day1\.venv\Lib\site-packages\certifi-2026.11.20.dist-info\INSTALLER` (Unknown)
+            - 📄 `week1\day1\.venv\Lib\site-packages\certifi-2026.11.20.dist-info\METADATA` (Unknown)
+            - 📄 `week1\day1\.venv\Lib\site-packages\certifi-2026.11.20.dist-info\RECORD` (Unknown)
+            - 📄 `week1\day1\.venv\Lib\site-packages\certifi-2026.11.20.dist-info\REQUESTED` (Unknown)
+            - 📄 `week1\day1\.venv\Lib\site-packages\certifi-2026.11.20.dist-info\top_level.txt` (Unknown)
+            - 📄 `week1\day1\.venv\Lib\site-packages\certifi-2026.11.20.dist-info\WHEEL` (Unknown)
+          - 📁 `week1\day1\.venv\Lib\site-packages\day1-0.1.0.dist-info/`
+            - 📄 `week1\day1\.venv\Lib\site-packages\day1-0.1.0.dist-info\direct_url.json` (JSON)
+            - 📄 `week1\day1\.venv\Lib\site-packages\day1-0.1.0.dist-info\entry_points.txt` (Unknown)
+            - 📄 `week1\day1\.venv\Lib\site-packages\day1-0.1.0.dist-info\INSTALLER` (Unknown)
+            - 📄 `week1\day1\.venv\Lib\site-packages\day1-0.1.0.dist-info\METADATA` (Unknown)
+            - 📄 `week1\day1\.venv\Lib\site-packages\day1-0.1.0.dist-info\RECORD` (Unknown)
+            - 📄 `week1\day1\.venv\Lib\site-packages\day1-0.1.0.dist-info\REQUESTED` (Unknown)
+            - 📄 `week1\day1\.venv\Lib\site-packages\day1-0.1.0.dist-info\uv_build.json` (JSON)
+            - 📄 `week1\day1\.venv\Lib\site-packages\day1-0.1.0.dist-info\uv_cache.json` (JSON)
+            - 📄 `week1\day1\.venv\Lib\site-packages\day1-0.1.0.dist-info\WHEEL` (Unknown)
+          - 📁 `week1\day1\.venv\Lib\site-packages\distro/`
+            - 📁 `week1\day1\.venv\Lib\site-packages\distro\__pycache__/`
+              - 📄 `week1\day1\.venv\Lib\site-packages\distro\__pycache__\__init__.cpython-314.pyc` (Unknown)
+              - 📄 `week1\day1\.venv\Lib\site-packages\distro\__pycache__\distro.cpython-314.pyc` (Unknown)
+            - 📄 `week1\day1\.venv\Lib\site-packages\distro\__init__.py` (Python)
+              - *Imports:* `.distro`
+            - 📄 `week1\day1\.venv\Lib\site-packages\distro\__main__.py` (Python)
+              - *Imports:* `.distro`
+            - 📄 `week1\day1\.venv\Lib\site-packages\distro\distro.py` (Python)
+              - *Imports:* `argparse`, `json`, `logging`, `os`, `re`, `shlex`, `subprocess`, `sys`, `warnings`, `typing`, `typing`, `functools`
+              - *Exports:* `VersionDict`, `InfoDict`, `linux_distribution`, `id`, `name`, `version`, `version_parts`, `major_version`, `minor_version`, `build_number`, `like`, `codename`, `info`, `os_release_info`, `lsb_release_info`, `distro_release_info`, `uname_info`, `os_release_attr`, `lsb_release_attr`, `distro_release_attr`, `uname_attr`, `LinuxDistribution`, `main`
+            - 📄 `week1\day1\.venv\Lib\site-packages\distro\py.typed` (Unknown)
+          - 📁 `week1\day1\.venv\Lib\site-packages\distro-1.9.0.dist-info/`
+            - 📄 `week1\day1\.venv\Lib\site-packages\distro-1.9.0.dist-info\entry_points.txt` (Unknown)
+            - 📄 `week1\day1\.venv\Lib\site-packages\distro-1.9.0.dist-info\INSTALLER` (Unknown)
+            - 📄 `week1\day1\.venv\Lib\site-packages\distro-1.9.0.dist-info\LICENSE` (Unknown)
+            - 📄 `week1\day1\.venv\Lib\site-packages\distro-1.9.0.dist-info\METADATA` (Unknown)
+            - 📄 `week1\day1\.venv\Lib\site-packages\distro-1.9.0.dist-info\RECORD` (Unknown)
+            - 📄 `week1\day1\.venv\Lib\site-packages\distro-1.9.0.dist-info\REQUESTED` (Unknown)
+            - 📄 `week1\day1\.venv\Lib\site-packages\distro-1.9.0.dist-info\top_level.txt` (Unknown)
+            - 📄 `week1\day1\.venv\Lib\site-packages\distro-1.9.0.dist-info\WHEEL` (Unknown)
+          - 📁 `week1\day1\.venv\Lib\site-packages\dotenv/`
+            - 📁 `week1\day1\.venv\Lib\site-packages\dotenv\__pycache__/`
+              - 📄 `week1\day1\.venv\Lib\site-packages\dotenv\__pycache__\__init__.cpython-314.pyc` (Unknown)
+              - 📄 `week1\day1\.venv\Lib\site-packages\dotenv\__pycache__\main.cpython-314.pyc` (Unknown)
+              - 📄 `week1\day1\.venv\Lib\site-packages\dotenv\__pycache__\parser.cpython-314.pyc` (Unknown)
+              - 📄 `week1\day1\.venv\Lib\site-packages\dotenv\__pycache__\variables.cpython-314.pyc` (Unknown)
+            - 📄 `week1\day1\.venv\Lib\site-packages\dotenv\__init__.py` (Python)
+              - *Imports:* `typing`, `.main`, `.ipython`
+              - *Exports:* `load_ipython_extension`, `get_cli_string`
+            - 📄 `week1\day1\.venv\Lib\site-packages\dotenv\__main__.py` (Python)
+              - *Imports:* `.cli`
+            - 📄 `week1\day1\.venv\Lib\site-packages\dotenv\cli.py` (Python)
+              - *Imports:* `json`, `os`, `shlex`, `sys`, `contextlib`, `typing`, `subprocess`, `click`, `.main`, `.version`
+              - *Exports:* `enumerate_env`, `cli`, `stream_file`, `list_values`, `set_value`, `get`, `unset`, `run`, `run_command`
+            - 📄 `week1\day1\.venv\Lib\site-packages\dotenv\ipython.py` (Python)
+              - *Imports:* `IPython.core.magic`, `IPython.core.magic_arguments`, `.main`
+              - *Exports:* `IPythonDotEnv`, `load_ipython_extension`
+            - 📄 `week1\day1\.venv\Lib\site-packages\dotenv\main.py` (Python)
+              - *Imports:* `io`, `logging`, `os`, `pathlib`, `stat`, `sys`, `tempfile`, `collections`, `contextlib`, `typing`, `.parser`, `.variables`
+              - *Exports:* `with_warn_for_invalid_lines`, `DotEnv`, `get_key`, `rewrite`, `set_key`, `unset_key`, `resolve_variables`, `find_dotenv`, `load_dotenv`, `dotenv_values`
+            - 📄 `week1\day1\.venv\Lib\site-packages\dotenv\parser.py` (Python)
+              - *Imports:* `codecs`, `re`, `typing`
+              - *Exports:* `make_regex`, `Original`, `Binding`, `Position`, `Error`, `Reader`, `decode_escapes`, `parse_key`, `parse_unquoted_value`, `parse_value`, `parse_binding`, `parse_stream`
+            - 📄 `week1\day1\.venv\Lib\site-packages\dotenv\py.typed` (Unknown)
+            - 📄 `week1\day1\.venv\Lib\site-packages\dotenv\variables.py` (Python)
+              - *Imports:* `re`, `abc`, `typing`
+              - *Exports:* `Atom`, `Literal`, `Variable`, `parse_variables`
+            - 📄 `week1\day1\.venv\Lib\site-packages\dotenv\version.py` (Python)
+          - 📁 `week1\day1\.venv\Lib\site-packages\groq/`
+            - 📁 `week1\day1\.venv\Lib\site-packages\groq\__pycache__/`
+              - 📄 `week1\day1\.venv\Lib\site-packages\groq\__pycache__\__init__.cpython-314.pyc` (Unknown)
+              - 📄 `week1\day1\.venv\Lib\site-packages\groq\__pycache__\_base_client.cpython-314.pyc` (Unknown)
+              - 📄 `week1\day1\.venv\Lib\site-packages\groq\__pycache__\_client.cpython-314.pyc` (Unknown)
+              - 📄 `week1\day1\.venv\Lib\site-packages\groq\__pycache__\_compat.cpython-314.pyc` (Unknown)
+              - 📄 `week1\day1\.venv\Lib\site-packages\groq\__pycache__\_constants.cpython-314.pyc` (Unknown)
+              - 📄 `week1\day1\.venv\Lib\site-packages\groq\__pycache__\_exceptions.cpython-314.pyc` (Unknown)
+              - 📄 `week1\day1\.venv\Lib\site-packages\groq\__pycache__\_files.cpython-314.pyc` (Unknown)
+              - 📄 `week1\day1\.venv\Lib\site-packages\groq\__pycache__\_models.cpython-314.pyc` (Unknown)
+              - 📄 `week1\day1\.venv\Lib\site-packages\groq\__pycache__\_qs.cpython-314.pyc` (Unknown)
+              - 📄 `week1\day1\.venv\Lib\site-packages\groq\__pycache__\_resource.cpython-314.pyc` (Unknown)
+              - 📄 `week1\day1\.venv\Lib\site-packages\groq\__pycache__\_response.cpython-314.pyc` (Unknown)
+              - 📄 `week1\day1\.venv\Lib\site-packages\groq\__pycache__\_streaming.cpython-314.pyc` (Unknown)
+              - 📄 `week1\day1\.venv\Lib\site-packages\groq\__pycache__\_types.cpython-314.pyc` (Unknown)
+              - 📄 `week1\day1\.venv\Lib\site-packages\groq\__pycache__\_version.cpython-314.pyc` (Unknown)
+            - 📁 `week1\day1\.venv\Lib\site-packages\groq\_utils/`
+              - 📁 `week1\day1\.venv\Lib\site-packages\groq\_utils\__pycache__/`
+                - 📄 `week1\day1\.venv\Lib\site-packages\groq\_utils\__pycache__\__init__.cpython-314.pyc` (Unknown)
+                - 📄 `week1\day1\.venv\Lib\site-packages\groq\_utils\__pycache__\_compat.cpython-314.pyc` (Unknown)
+                - 📄 `week1\day1\.venv\Lib\site-packages\groq\_utils\__pycache__\_datetime_parse.cpython-314.pyc` (Unknown)
+                - 📄 `week1\day1\.venv\Lib\site-packages\groq\_utils\__pycache__\_json.cpython-314.pyc` (Unknown)
+                - 📄 `week1\day1\.venv\Lib\site-packages\groq\_utils\__pycache__\_logs.cpython-314.pyc` (Unknown)
+                - 📄 `week1\day1\.venv\Lib\site-packages\groq\_utils\__pycache__\_path.cpython-314.pyc` (Unknown)
+                - 📄 `week1\day1\.venv\Lib\site-packages\groq\_utils\__pycache__\_proxy.cpython-314.pyc` (Unknown)
+                - 📄 `week1\day1\.venv\Lib\site-packages\groq\_utils\__pycache__\_reflection.cpython-314.pyc` (Unknown)
+                - 📄 `week1\day1\.venv\Lib\site-packages\groq\_utils\__pycache__\_resources_proxy.cpython-314.pyc` (Unknown)
+                - 📄 `week1\day1\.venv\Lib\site-packages\groq\_utils\__pycache__\_streams.cpython-314.pyc` (Unknown)
+                - 📄 `week1\day1\.venv\Lib\site-packages\groq\_utils\__pycache__\_sync.cpython-314.pyc` (Unknown)
+                - 📄 `week1\day1\.venv\Lib\site-packages\groq\_utils\__pycache__\_transform.cpython-314.pyc` (Unknown)
+                - 📄 `week1\day1\.venv\Lib\site-packages\groq\_utils\__pycache__\_typing.cpython-314.pyc` (Unknown)
+                - 📄 `week1\day1\.venv\Lib\site-packages\groq\_utils\__pycache__\_utils.cpython-314.pyc` (Unknown)
+              - 📄 `week1\day1\.venv\Lib\site-packages\groq\_utils\__init__.py` (Python)
+                - *Imports:* `._path`, `._sync`, `._proxy`, `._utils`, `._compat`, `._typing`, `._streams`, `._transform`, `._reflection`, `._datetime_parse`
+              - 📄 `week1\day1\.venv\Lib\site-packages\groq\_utils\_compat.py` (Python)
+                - *Imports:* `__future__`, `typing_extensions`, `typing`, `datetime`, `typing_extensions`, `.._types`, `._datetime_parse`, `types`
+                - *Exports:* `get_args`, `get_origin`, `is_union`, `is_typeddict`, `is_literal_type`, `parse_date`, `parse_datetime`
+              - 📄 `week1\day1\.venv\Lib\site-packages\groq\_utils\_datetime_parse.py` (Python)
+                - *Imports:* `__future__`, `re`, `typing`, `datetime`, `.._types`
+                - *Exports:* `parse_datetime`, `parse_date`
+              - 📄 `week1\day1\.venv\Lib\site-packages\groq\_utils\_json.py` (Python)
+                - *Imports:* `json`, `typing`, `datetime`, `typing_extensions`, `pydantic`, `.._compat`
+                - *Exports:* `openapi_dumps`
+              - 📄 `week1\day1\.venv\Lib\site-packages\groq\_utils\_logs.py` (Python)
+                - *Imports:* `os`, `logging`
+                - *Exports:* `setup_logging`
+              - 📄 `week1\day1\.venv\Lib\site-packages\groq\_utils\_path.py` (Python)
+                - *Imports:* `__future__`, `re`, `typing`, `urllib.parse`
+                - *Exports:* `path_template`
+              - 📄 `week1\day1\.venv\Lib\site-packages\groq\_utils\_proxy.py` (Python)
+                - *Imports:* `__future__`, `abc`, `typing`, `typing_extensions`
+                - *Exports:* `LazyProxy`
+              - 📄 `week1\day1\.venv\Lib\site-packages\groq\_utils\_reflection.py` (Python)
+                - *Imports:* `__future__`, `inspect`, `typing`
+                - *Exports:* `function_has_argument`, `assert_signatures_in_sync`
+              - 📄 `week1\day1\.venv\Lib\site-packages\groq\_utils\_resources_proxy.py` (Python)
+                - *Imports:* `__future__`, `typing`, `typing_extensions`, `._proxy`, `importlib`
+                - *Exports:* `ResourcesProxy`
+              - 📄 `week1\day1\.venv\Lib\site-packages\groq\_utils\_streams.py` (Python)
+                - *Imports:* `typing`, `typing_extensions`
+                - *Exports:* `consume_sync_iterator`
+              - 📄 `week1\day1\.venv\Lib\site-packages\groq\_utils\_sync.py` (Python)
+                - *Imports:* `__future__`, `asyncio`, `functools`, `typing`, `typing_extensions`, `anyio`, `sniffio`, `anyio.to_thread`
+                - *Exports:* `asyncify`
+              - 📄 `week1\day1\.venv\Lib\site-packages\groq\_utils\_transform.py` (Python)
+                - *Imports:* `__future__`, `io`, `base64`, `pathlib`, `typing`, `datetime`, `typing_extensions`, `anyio`, `pydantic`, `._utils`, `.._files`, `._compat`, `._typing`, `.._compat`, `.._compat`
+                - *Exports:* `PropertyInfo`, `maybe_transform`, `transform`, `get_type_hints`
+              - 📄 `week1\day1\.venv\Lib\site-packages\groq\_utils\_typing.py` (Python)
+                - *Imports:* `__future__`, `sys`, `typing`, `typing_extensions`, `typing`, `collections`, `typing_extensions`, `._utils`, `.._types`, `._compat`
+                - *Exports:* `is_annotated_type`, `is_list_type`, `is_sequence_type`, `is_iterable_type`, `is_union_type`, `is_required_type`, `is_typevar`, `is_type_alias_type`, `strip_annotated_type`, `extract_type_arg`, `extract_type_var_from_base`
+              - 📄 `week1\day1\.venv\Lib\site-packages\groq\_utils\_utils.py` (Python)
+                - *Imports:* `__future__`, `os`, `re`, `inspect`, `functools`, `typing`, `pathlib`, `datetime`, `typing_extensions`, `sniffio`, `.._types`, `.._files`
+                - *Exports:* `flatten`, `extract_files`, `is_given`, `is_tuple`, `is_tuple_t`, `is_sequence`, `is_sequence_t`, `is_mapping`, `is_mapping_t`, `is_dict`, `is_list`, `is_iterable`, `human_join`, `quote`, `required_args`, `strip_not_given`, `strip_not_given`, `strip_not_given`, `strip_not_given`, `coerce_integer`, `coerce_float`, `coerce_boolean`, `maybe_coerce_integer`, `maybe_coerce_float`, `maybe_coerce_boolean`, `removeprefix`, `removesuffix`, `file_from_path`, `get_required_header`, `get_async_library`, `lru_cache`, `json_safe`
+            - 📁 `week1\day1\.venv\Lib\site-packages\groq\lib/`
+              - 📄 `week1\day1\.venv\Lib\site-packages\groq\lib\.keep` (Unknown)
+            - 📁 `week1\day1\.venv\Lib\site-packages\groq\resources/`
+              - 📁 `week1\day1\.venv\Lib\site-packages\groq\resources\__pycache__/`
+                - 📄 `week1\day1\.venv\Lib\site-packages\groq\resources\__pycache__\__init__.cpython-314.pyc` (Unknown)
+                - 📄 `week1\day1\.venv\Lib\site-packages\groq\resources\__pycache__\batches.cpython-314.pyc` (Unknown)
+                - 📄 `week1\day1\.venv\Lib\site-packages\groq\resources\__pycache__\embeddings.cpython-314.pyc` (Unknown)
+                - 📄 `week1\day1\.venv\Lib\site-packages\groq\resources\__pycache__\files.cpython-314.pyc` (Unknown)
+                - 📄 `week1\day1\.venv\Lib\site-packages\groq\resources\__pycache__\models.cpython-314.pyc` (Unknown)
+              - 📁 `week1\day1\.venv\Lib\site-packages\groq\resources\audio/`
+                - 📁 `week1\day1\.venv\Lib\site-packages\groq\resources\audio\__pycache__/`
+                  - 📄 `week1\day1\.venv\Lib\site-packages\groq\resources\audio\__pycache__\__init__.cpython-314.pyc` (Unknown)
+                  - 📄 `week1\day1\.venv\Lib\site-packages\groq\resources\audio\__pycache__\audio.cpython-314.pyc` (Unknown)
+                  - 📄 `week1\day1\.venv\Lib\site-packages\groq\resources\audio\__pycache__\speech.cpython-314.pyc` (Unknown)
+                  - 📄 `week1\day1\.venv\Lib\site-packages\groq\resources\audio\__pycache__\transcriptions.cpython-314.pyc` (Unknown)
+                  - 📄 `week1\day1\.venv\Lib\site-packages\groq\resources\audio\__pycache__\translations.cpython-314.pyc` (Unknown)
+                - 📄 `week1\day1\.venv\Lib\site-packages\groq\resources\audio\__init__.py` (Python)
+                  - *Imports:* `.audio`, `.speech`, `.translations`, `.transcriptions`
+                - 📄 `week1\day1\.venv\Lib\site-packages\groq\resources\audio\audio.py` (Python)
+                  - *Imports:* `__future__`, `.speech`, `..._compat`, `..._resource`, `.translations`, `.transcriptions`
+                  - *Exports:* `Audio`, `AsyncAudio`, `AudioWithRawResponse`, `AsyncAudioWithRawResponse`, `AudioWithStreamingResponse`, `AsyncAudioWithStreamingResponse`
+                - 📄 `week1\day1\.venv\Lib\site-packages\groq\resources\audio\speech.py` (Python)
+                  - *Imports:* `__future__`, `typing`, `typing_extensions`, `httpx`, `..._types`, `..._utils`, `..._compat`, `..._resource`, `..._response`, `...types.audio`, `..._base_client`
+                  - *Exports:* `Speech`, `AsyncSpeech`, `SpeechWithRawResponse`, `AsyncSpeechWithRawResponse`, `SpeechWithStreamingResponse`, `AsyncSpeechWithStreamingResponse`
+                - 📄 `week1\day1\.venv\Lib\site-packages\groq\resources\audio\transcriptions.py` (Python)
+                  - *Imports:* `__future__`, `typing`, `typing_extensions`, `httpx`, `..._files`, `..._types`, `..._utils`, `..._compat`, `..._resource`, `..._response`, `...types.audio`, `..._base_client`, `...types.audio.transcription`
+                  - *Exports:* `Transcriptions`, `AsyncTranscriptions`, `TranscriptionsWithRawResponse`, `AsyncTranscriptionsWithRawResponse`, `TranscriptionsWithStreamingResponse`, `AsyncTranscriptionsWithStreamingResponse`
+                - 📄 `week1\day1\.venv\Lib\site-packages\groq\resources\audio\translations.py` (Python)
+                  - *Imports:* `__future__`, `typing`, `typing_extensions`, `httpx`, `..._files`, `..._types`, `..._utils`, `..._compat`, `..._resource`, `..._response`, `...types.audio`, `..._base_client`, `...types.audio.translation`
+                  - *Exports:* `Translations`, `AsyncTranslations`, `TranslationsWithRawResponse`, `AsyncTranslationsWithRawResponse`, `TranslationsWithStreamingResponse`, `AsyncTranslationsWithStreamingResponse`
+              - 📁 `week1\day1\.venv\Lib\site-packages\groq\resources\chat/`
+                - 📁 `week1\day1\.venv\Lib\site-packages\groq\resources\chat\__pycache__/`
+                  - 📄 `week1\day1\.venv\Lib\site-packages\groq\resources\chat\__pycache__\__init__.cpython-314.pyc` (Unknown)
+                  - 📄 `week1\day1\.venv\Lib\site-packages\groq\resources\chat\__pycache__\chat.cpython-314.pyc` (Unknown)
+                  - 📄 `week1\day1\.venv\Lib\site-packages\groq\resources\chat\__pycache__\completions.cpython-314.pyc` (Unknown)
+                - 📄 `week1\day1\.venv\Lib\site-packages\groq\resources\chat\__init__.py` (Python)
+                  - *Imports:* `.chat`, `.completions`
+                - 📄 `week1\day1\.venv\Lib\site-packages\groq\resources\chat\chat.py` (Python)
+                  - *Imports:* `__future__`, `..._compat`, `..._resource`, `.completions`
+                  - *Exports:* `Chat`, `AsyncChat`, `ChatWithRawResponse`, `AsyncChatWithRawResponse`, `ChatWithStreamingResponse`, `AsyncChatWithStreamingResponse`
+                - 📄 `week1\day1\.venv\Lib\site-packages\groq\resources\chat\completions.py` (Python)
+                  - *Imports:* `__future__`, `typing`, `typing_extensions`, `httpx`, `..._types`, `..._utils`, `..._compat`, `..._resource`, `..._response`, `..._streaming`, `...types.chat`, `..._base_client`, `...types.chat.chat_completion`, `...types.chat.chat_completion_chunk`, `...types.chat.chat_completion_tool_param`, `...types.chat.chat_completion_message_param`, `...types.chat.chat_completion_tool_choice_option_param`
+                  - *Exports:* `Completions`, `AsyncCompletions`, `CompletionsWithRawResponse`, `AsyncCompletionsWithRawResponse`, `CompletionsWithStreamingResponse`, `AsyncCompletionsWithStreamingResponse`
+              - 📄 `week1\day1\.venv\Lib\site-packages\groq\resources\__init__.py` (Python)
+                - *Imports:* `.chat`, `.audio`, `.files`, `.models`, `.batches`, `.embeddings`
+              - 📄 `week1\day1\.venv\Lib\site-packages\groq\resources\batches.py` (Python)
+                - *Imports:* `__future__`, `typing`, `typing_extensions`, `httpx`, `..types`, `.._types`, `.._utils`, `.._compat`, `.._resource`, `.._response`, `.._base_client`, `..types.batch_list_response`, `..types.batch_cancel_response`, `..types.batch_create_response`, `..types.batch_retrieve_response`
+                - *Exports:* `Batches`, `AsyncBatches`, `BatchesWithRawResponse`, `AsyncBatchesWithRawResponse`, `BatchesWithStreamingResponse`, `AsyncBatchesWithStreamingResponse`
+              - 📄 `week1\day1\.venv\Lib\site-packages\groq\resources\embeddings.py` (Python)
+                - *Imports:* `__future__`, `typing`, `typing_extensions`, `httpx`, `..types`, `.._types`, `.._utils`, `.._compat`, `.._resource`, `.._response`, `.._base_client`, `..types.create_embedding_response`
+                - *Exports:* `Embeddings`, `AsyncEmbeddings`, `EmbeddingsWithRawResponse`, `AsyncEmbeddingsWithRawResponse`, `EmbeddingsWithStreamingResponse`, `AsyncEmbeddingsWithStreamingResponse`
+              - 📄 `week1\day1\.venv\Lib\site-packages\groq\resources\files.py` (Python)
+                - *Imports:* `__future__`, `typing`, `typing_extensions`, `httpx`, `..types`, `.._files`, `.._types`, `.._utils`, `.._compat`, `.._resource`, `.._response`, `.._base_client`, `..types.file_info_response`, `..types.file_list_response`, `..types.file_create_response`, `..types.file_delete_response`
+                - *Exports:* `Files`, `AsyncFiles`, `FilesWithRawResponse`, `AsyncFilesWithRawResponse`, `FilesWithStreamingResponse`, `AsyncFilesWithStreamingResponse`
+              - 📄 `week1\day1\.venv\Lib\site-packages\groq\resources\models.py` (Python)
+                - *Imports:* `__future__`, `httpx`, `.._types`, `.._utils`, `.._compat`, `.._resource`, `.._response`, `..types.model`, `.._base_client`, `..types.model_deleted`, `..types.model_list_response`
+                - *Exports:* `Models`, `AsyncModels`, `ModelsWithRawResponse`, `AsyncModelsWithRawResponse`, `ModelsWithStreamingResponse`, `AsyncModelsWithStreamingResponse`
+            - 📁 `week1\day1\.venv\Lib\site-packages\groq\types/`
+              - 📁 `week1\day1\.venv\Lib\site-packages\groq\types\__pycache__/`
+                - 📄 `week1\day1\.venv\Lib\site-packages\groq\types\__pycache__\__init__.cpython-314.pyc` (Unknown)
+                - 📄 `week1\day1\.venv\Lib\site-packages\groq\types\__pycache__\batch_cancel_response.cpython-314.pyc` (Unknown)
+                - 📄 `week1\day1\.venv\Lib\site-packages\groq\types\__pycache__\batch_create_params.cpython-314.pyc` (Unknown)
+                - 📄 `week1\day1\.venv\Lib\site-packages\groq\types\__pycache__\batch_create_response.cpython-314.pyc` (Unknown)
+                - 📄 `week1\day1\.venv\Lib\site-packages\groq\types\__pycache__\batch_list_response.cpython-314.pyc` (Unknown)
+                - 📄 `week1\day1\.venv\Lib\site-packages\groq\types\__pycache__\batch_retrieve_response.cpython-314.pyc` (Unknown)
+                - 📄 `week1\day1\.venv\Lib\site-packages\groq\types\__pycache__\completion_usage.cpython-314.pyc` (Unknown)
+                - 📄 `week1\day1\.venv\Lib\site-packages\groq\types\__pycache__\create_embedding_response.cpython-314.pyc` (Unknown)
+                - 📄 `week1\day1\.venv\Lib\site-packages\groq\types\__pycache__\embedding_create_params.cpython-314.pyc` (Unknown)
+                - 📄 `week1\day1\.venv\Lib\site-packages\groq\types\__pycache__\embedding.cpython-314.pyc` (Unknown)
+                - 📄 `week1\day1\.venv\Lib\site-packages\groq\types\__pycache__\file_create_params.cpython-314.pyc` (Unknown)
+                - 📄 `week1\day1\.venv\Lib\site-packages\groq\types\__pycache__\file_create_response.cpython-314.pyc` (Unknown)
+                - 📄 `week1\day1\.venv\Lib\site-packages\groq\types\__pycache__\file_delete_response.cpython-314.pyc` (Unknown)
+                - 📄 `week1\day1\.venv\Lib\site-packages\groq\types\__pycache__\file_info_response.cpython-314.pyc` (Unknown)
+                - 📄 `week1\day1\.venv\Lib\site-packages\groq\types\__pycache__\file_list_response.cpython-314.pyc` (Unknown)
+                - 📄 `week1\day1\.venv\Lib\site-packages\groq\types\__pycache__\model_deleted.cpython-314.pyc` (Unknown)
+                - 📄 `week1\day1\.venv\Lib\site-packages\groq\types\__pycache__\model_list_response.cpython-314.pyc` (Unknown)
+                - 📄 `week1\day1\.venv\Lib\site-packages\groq\types\__pycache__\model.cpython-314.pyc` (Unknown)
+              - 📁 `week1\day1\.venv\Lib\site-packages\groq\types\audio/`
+                - 📁 `week1\day1\.venv\Lib\site-packages\groq\types\audio\__pycache__/`
+                  - 📄 `week1\day1\.venv\Lib\site-packages\groq\types\audio\__pycache__\__init__.cpython-314.pyc` (Unknown)
+                  - 📄 `week1\day1\.venv\Lib\site-packages\groq\types\audio\__pycache__\speech_create_params.cpython-314.pyc` (Unknown)
+                  - 📄 `week1\day1\.venv\Lib\site-packages\groq\types\audio\__pycache__\transcription_create_params.cpython-314.pyc` (Unknown)
+                  - 📄 `week1\day1\.venv\Lib\site-packages\groq\types\audio\__pycache__\transcription.cpython-314.pyc` (Unknown)
+                  - 📄 `week1\day1\.venv\Lib\site-packages\groq\types\audio\__pycache__\translation_create_params.cpython-314.pyc` (Unknown)
+                  - 📄 `week1\day1\.venv\Lib\site-packages\groq\types\audio\__pycache__\translation.cpython-314.pyc` (Unknown)
+                - 📄 `week1\day1\.venv\Lib\site-packages\groq\types\audio\__init__.py` (Python)
+                  - *Imports:* `__future__`, `.translation`, `.transcription`, `.speech_create_params`, `.translation_create_params`, `.transcription_create_params`
+                - 📄 `week1\day1\.venv\Lib\site-packages\groq\types\audio\speech_create_params.py` (Python)
+                  - *Imports:* `__future__`, `typing`, `typing_extensions`
+                  - *Exports:* `SpeechCreateParams`
+                - 📄 `week1\day1\.venv\Lib\site-packages\groq\types\audio\transcription_create_params.py` (Python)
+                  - *Imports:* `__future__`, `typing`, `typing_extensions`, `..._types`
+                  - *Exports:* `TranscriptionCreateParams`
+                - 📄 `week1\day1\.venv\Lib\site-packages\groq\types\audio\transcription.py` (Python)
+                  - *Imports:* `..._models`
+                  - *Exports:* `Transcription`
+                - 📄 `week1\day1\.venv\Lib\site-packages\groq\types\audio\translation_create_params.py` (Python)
+                  - *Imports:* `__future__`, `typing`, `typing_extensions`, `..._types`
+                  - *Exports:* `TranslationCreateParams`
+                - 📄 `week1\day1\.venv\Lib\site-packages\groq\types\audio\translation.py` (Python)
+                  - *Imports:* `..._models`
+                  - *Exports:* `Translation`
+              - 📁 `week1\day1\.venv\Lib\site-packages\groq\types\chat/`
+                - 📁 `week1\day1\.venv\Lib\site-packages\groq\types\chat\__pycache__/`
+                  - 📄 `week1\day1\.venv\Lib\site-packages\groq\types\chat\__pycache__\__init__.cpython-314.pyc` (Unknown)
+                  - 📄 `week1\day1\.venv\Lib\site-packages\groq\types\chat\__pycache__\chat_completion_assistant_message_param.cpython-314.pyc` (Unknown)
+                  - 📄 `week1\day1\.venv\Lib\site-packages\groq\types\chat\__pycache__\chat_completion_chunk.cpython-314.pyc` (Unknown)
+                  - 📄 `week1\day1\.venv\Lib\site-packages\groq\types\chat\__pycache__\chat_completion_content_part_image_param.cpython-314.pyc` (Unknown)
+                  - 📄 `week1\day1\.venv\Lib\site-packages\groq\types\chat\__pycache__\chat_completion_content_part_param.cpython-314.pyc` (Unknown)
+                  - 📄 `week1\day1\.venv\Lib\site-packages\groq\types\chat\__pycache__\chat_completion_content_part_text_param.cpython-314.pyc` (Unknown)
+                  - 📄 `week1\day1\.venv\Lib\site-packages\groq\types\chat\__pycache__\chat_completion_function_call_option_param.cpython-314.pyc` (Unknown)
+                  - 📄 `week1\day1\.venv\Lib\site-packages\groq\types\chat\__pycache__\chat_completion_function_message_param.cpython-314.pyc` (Unknown)
+                  - 📄 `week1\day1\.venv\Lib\site-packages\groq\types\chat\__pycache__\chat_completion_message_param.cpython-314.pyc` (Unknown)
+                  - 📄 `week1\day1\.venv\Lib\site-packages\groq\types\chat\__pycache__\chat_completion_message_tool_call_param.cpython-314.pyc` (Unknown)
+                  - 📄 `week1\day1\.venv\Lib\site-packages\groq\types\chat\__pycache__\chat_completion_message_tool_call.cpython-314.pyc` (Unknown)
+                  - 📄 `week1\day1\.venv\Lib\site-packages\groq\types\chat\__pycache__\chat_completion_message.cpython-314.pyc` (Unknown)
+                  - 📄 `week1\day1\.venv\Lib\site-packages\groq\types\chat\__pycache__\chat_completion_named_tool_choice_param.cpython-314.pyc` (Unknown)
+                  - 📄 `week1\day1\.venv\Lib\site-packages\groq\types\chat\__pycache__\chat_completion_role.cpython-314.pyc` (Unknown)
+                  - 📄 `week1\day1\.venv\Lib\site-packages\groq\types\chat\__pycache__\chat_completion_system_message_param.cpython-314.pyc` (Unknown)
+                  - 📄 `week1\day1\.venv\Lib\site-packages\groq\types\chat\__pycache__\chat_completion_token_logprob.cpython-314.pyc` (Unknown)
+                  - 📄 `week1\day1\.venv\Lib\site-packages\groq\types\chat\__pycache__\chat_completion_tool_choice_option_param.cpython-314.pyc` (Unknown)
+                  - 📄 `week1\day1\.venv\Lib\site-packages\groq\types\chat\__pycache__\chat_completion_tool_message_param.cpython-314.pyc` (Unknown)
+                  - 📄 `week1\day1\.venv\Lib\site-packages\groq\types\chat\__pycache__\chat_completion_tool_param.cpython-314.pyc` (Unknown)
+                  - 📄 `week1\day1\.venv\Lib\site-packages\groq\types\chat\__pycache__\chat_completion_user_message_param.cpython-314.pyc` (Unknown)
+                  - 📄 `week1\day1\.venv\Lib\site-packages\groq\types\chat\__pycache__\chat_completion.cpython-314.pyc` (Unknown)
+                  - 📄 `week1\day1\.venv\Lib\site-packages\groq\types\chat\__pycache__\completion_create_params.cpython-314.pyc` (Unknown)
+                - 📄 `week1\day1\.venv\Lib\site-packages\groq\types\chat\__init__.py` (Python)
+                  - *Imports:* `__future__`, `.chat_completion`, `.chat_completion_role`, `.chat_completion_chunk`, `.chat_completion_message`, `.completion_create_params`, `.chat_completion_tool_param`, `.chat_completion_message_param`, `.chat_completion_token_logprob`, `.chat_completion_message_tool_call`, `.chat_completion_content_part_param`, `.chat_completion_tool_message_param`, `.chat_completion_user_message_param`, `.chat_completion_system_message_param`, `.chat_completion_function_message_param`, `.chat_completion_assistant_message_param`, `.chat_completion_content_part_text_param`, `.chat_completion_message_tool_call_param`, `.chat_completion_named_tool_choice_param`, `.chat_completion_content_part_image_param`, `.chat_completion_tool_choice_option_param`, `.chat_completion_function_call_option_param`
+                - 📄 `week1\day1\.venv\Lib\site-packages\groq\types\chat\chat_completion_assistant_message_param.py` (Python)
+                  - *Imports:* `__future__`, `typing`, `typing_extensions`, `.chat_completion_content_part_text_param`, `.chat_completion_message_tool_call_param`
+                  - *Exports:* `FunctionCall`, `ChatCompletionAssistantMessageParam`
+                - 📄 `week1\day1\.venv\Lib\site-packages\groq\types\chat\chat_completion_chunk.py` (Python)
+                  - *Imports:* `typing`, `typing_extensions`, `..._models`, `..completion_usage`, `.chat_completion_message`, `.chat_completion_token_logprob`
+                  - *Exports:* `ChoiceDeltaFunctionCall`, `ChoiceDeltaToolCallFunction`, `ChoiceDeltaToolCall`, `ChoiceDelta`, `ChoiceLogprobs`, `UsageBreakdownModel`, `UsageBreakdown`, `XGroqDebug`, `Choice`, `XGroq`, `ChatCompletionChunk`
+                - 📄 `week1\day1\.venv\Lib\site-packages\groq\types\chat\chat_completion_content_part_image_param.py` (Python)
+                  - *Imports:* `__future__`, `typing_extensions`
+                  - *Exports:* `ImageURL`, `ChatCompletionContentPartImageParam`
+                - 📄 `week1\day1\.venv\Lib\site-packages\groq\types\chat\chat_completion_content_part_param.py` (Python)
+                  - *Imports:* `__future__`, `typing`, `typing_extensions`, `.chat_completion_content_part_text_param`, `.chat_completion_content_part_image_param`
+                  - *Exports:* `ChatCompletionRequestMessageContentPartDocumentDocument`, `ChatCompletionRequestMessageContentPartDocument`
+                - 📄 `week1\day1\.venv\Lib\site-packages\groq\types\chat\chat_completion_content_part_text_param.py` (Python)
+                  - *Imports:* `__future__`, `typing_extensions`
+                  - *Exports:* `ChatCompletionContentPartTextParam`
+                - 📄 `week1\day1\.venv\Lib\site-packages\groq\types\chat\chat_completion_function_call_option_param.py` (Python)
+                  - *Imports:* `__future__`, `typing_extensions`
+                  - *Exports:* `ChatCompletionFunctionCallOptionParam`
+                - 📄 `week1\day1\.venv\Lib\site-packages\groq\types\chat\chat_completion_function_message_param.py` (Python)
+                  - *Imports:* `__future__`, `typing`, `typing_extensions`
+                  - *Exports:* `ChatCompletionFunctionMessageParam`
+                - 📄 `week1\day1\.venv\Lib\site-packages\groq\types\chat\chat_completion_message_param.py` (Python)
+                  - *Imports:* `__future__`, `typing`, `typing_extensions`, `.chat_completion_tool_message_param`, `.chat_completion_user_message_param`, `.chat_completion_system_message_param`, `.chat_completion_function_message_param`, `.chat_completion_assistant_message_param`
+                - 📄 `week1\day1\.venv\Lib\site-packages\groq\types\chat\chat_completion_message_tool_call_param.py` (Python)
+                  - *Imports:* `__future__`, `typing_extensions`
+                  - *Exports:* `Function`, `ChatCompletionMessageToolCallParam`
+                - 📄 `week1\day1\.venv\Lib\site-packages\groq\types\chat\chat_completion_message_tool_call.py` (Python)
+                  - *Imports:* `typing_extensions`, `..._models`
+                  - *Exports:* `Function`, `ChatCompletionMessageToolCall`
+                - 📄 `week1\day1\.venv\Lib\site-packages\groq\types\chat\chat_completion_message.py` (Python)
+                  - *Imports:* `typing`, `typing_extensions`, `..._models`, `.chat_completion_message_tool_call`
+                  - *Exports:* `AnnotationDocumentCitation`, `AnnotationFunctionCitation`, `Annotation`, `ExecutedToolBrowserResult`, `ExecutedToolCodeResultChartElement`, `ExecutedToolCodeResultChart`, `ExecutedToolCodeResult`, `ExecutedToolSearchResultsResult`, `ExecutedToolSearchResults`, `ExecutedTool`, `FunctionCall`, `ChatCompletionMessage`
+                - 📄 `week1\day1\.venv\Lib\site-packages\groq\types\chat\chat_completion_named_tool_choice_param.py` (Python)
+                  - *Imports:* `__future__`, `typing_extensions`
+                  - *Exports:* `Function`, `ChatCompletionNamedToolChoiceParam`
+                - 📄 `week1\day1\.venv\Lib\site-packages\groq\types\chat\chat_completion_role.py` (Python)
+                  - *Imports:* `typing_extensions`
+                - 📄 `week1\day1\.venv\Lib\site-packages\groq\types\chat\chat_completion_system_message_param.py` (Python)
+                  - *Imports:* `__future__`, `typing`, `typing_extensions`, `.chat_completion_content_part_text_param`
+                  - *Exports:* `ChatCompletionSystemMessageParam`
+                - 📄 `week1\day1\.venv\Lib\site-packages\groq\types\chat\chat_completion_token_logprob.py` (Python)
+                  - *Imports:* `typing`, `..._models`
+                  - *Exports:* `TopLogprob`, `ChatCompletionTokenLogprob`
+                - 📄 `week1\day1\.venv\Lib\site-packages\groq\types\chat\chat_completion_tool_choice_option_param.py` (Python)
+                  - *Imports:* `__future__`, `typing`, `typing_extensions`, `.chat_completion_named_tool_choice_param`
+                - 📄 `week1\day1\.venv\Lib\site-packages\groq\types\chat\chat_completion_tool_message_param.py` (Python)
+                  - *Imports:* `__future__`, `typing`, `typing_extensions`, `.chat_completion_content_part_param`
+                  - *Exports:* `ChatCompletionToolMessageParam`
+                - 📄 `week1\day1\.venv\Lib\site-packages\groq\types\chat\chat_completion_tool_param.py` (Python)
+                  - *Imports:* `__future__`, `typing`, `typing_extensions`, `..shared_params.function_definition`
+                  - *Exports:* `ChatCompletionToolParam`
+                - 📄 `week1\day1\.venv\Lib\site-packages\groq\types\chat\chat_completion_user_message_param.py` (Python)
+                  - *Imports:* `__future__`, `typing`, `typing_extensions`, `.chat_completion_content_part_param`
+                  - *Exports:* `ChatCompletionUserMessageParam`
+                - 📄 `week1\day1\.venv\Lib\site-packages\groq\types\chat\chat_completion.py` (Python)
+                  - *Imports:* `typing`, `typing_extensions`, `..._models`, `..completion_usage`, `.chat_completion_message`, `.chat_completion_token_logprob`
+                  - *Exports:* `ChoiceLogprobs`, `Choice`, `McpListToolTool`, `McpListTool`, `UsageBreakdownModel`, `UsageBreakdown`, `XGroqDebug`, `XGroqUsage`, `XGroq`, `ChatCompletion`
+                - 📄 `week1\day1\.venv\Lib\site-packages\groq\types\chat\completion_create_params.py` (Python)
+                  - *Imports:* `__future__`, `typing`, `typing_extensions`, `..._types`, `.chat_completion_tool_param`, `.chat_completion_message_param`, `..shared_params.function_parameters`, `.chat_completion_tool_choice_option_param`, `.chat_completion_function_call_option_param`
+                  - *Exports:* `CompletionCreateParams`, `CompoundCustomModels`, `CompoundCustomToolsWolframSettings`, `CompoundCustomTools`, `CompoundCustom`, `DocumentSourceChatCompletionDocumentSourceText`, `DocumentSourceChatCompletionDocumentSourceJson`, `Document`, `Function`, `ResponseFormatResponseFormatText`, `ResponseFormatResponseFormatJsonSchemaJsonSchema`, `ResponseFormatResponseFormatJsonSchema`, `ResponseFormatResponseFormatJsonObject`, `SearchSettings`
+              - 📁 `week1\day1\.venv\Lib\site-packages\groq\types\shared/`
+                - 📁 `week1\day1\.venv\Lib\site-packages\groq\types\shared\__pycache__/`
+                  - 📄 `week1\day1\.venv\Lib\site-packages\groq\types\shared\__pycache__\__init__.cpython-314.pyc` (Unknown)
+                  - 📄 `week1\day1\.venv\Lib\site-packages\groq\types\shared\__pycache__\error_object.cpython-314.pyc` (Unknown)
+                  - 📄 `week1\day1\.venv\Lib\site-packages\groq\types\shared\__pycache__\function_definition.cpython-314.pyc` (Unknown)
+                  - 📄 `week1\day1\.venv\Lib\site-packages\groq\types\shared\__pycache__\function_parameters.cpython-314.pyc` (Unknown)
+                - 📄 `week1\day1\.venv\Lib\site-packages\groq\types\shared\__init__.py` (Python)
+                  - *Imports:* `.error_object`, `.function_definition`, `.function_parameters`
+                - 📄 `week1\day1\.venv\Lib\site-packages\groq\types\shared\error_object.py` (Python)
+                  - *Imports:* `typing`, `..._models`
+                  - *Exports:* `Debug`, `ErrorObject`
+                - 📄 `week1\day1\.venv\Lib\site-packages\groq\types\shared\function_definition.py` (Python)
+                  - *Imports:* `typing`, `..._models`, `.function_parameters`
+                  - *Exports:* `FunctionDefinition`
+                - 📄 `week1\day1\.venv\Lib\site-packages\groq\types\shared\function_parameters.py` (Python)
+                  - *Imports:* `typing`, `typing_extensions`
+              - 📁 `week1\day1\.venv\Lib\site-packages\groq\types\shared_params/`
+                - 📁 `week1\day1\.venv\Lib\site-packages\groq\types\shared_params\__pycache__/`
+                  - 📄 `week1\day1\.venv\Lib\site-packages\groq\types\shared_params\__pycache__\__init__.cpython-314.pyc` (Unknown)
+                  - 📄 `week1\day1\.venv\Lib\site-packages\groq\types\shared_params\__pycache__\function_definition.cpython-314.pyc` (Unknown)
+                  - 📄 `week1\day1\.venv\Lib\site-packages\groq\types\shared_params\__pycache__\function_parameters.cpython-314.pyc` (Unknown)
+                - 📄 `week1\day1\.venv\Lib\site-packages\groq\types\shared_params\__init__.py` (Python)
+                  - *Imports:* `.function_definition`, `.function_parameters`
+                - 📄 `week1\day1\.venv\Lib\site-packages\groq\types\shared_params\function_definition.py` (Python)
+                  - *Imports:* `__future__`, `typing_extensions`, `.function_parameters`
+                  - *Exports:* `FunctionDefinition`
+                - 📄 `week1\day1\.venv\Lib\site-packages\groq\types\shared_params\function_parameters.py` (Python)
+                  - *Imports:* `__future__`, `typing`, `typing_extensions`
+              - 📄 `week1\day1\.venv\Lib\site-packages\groq\types\__init__.py` (Python)
+                - *Imports:* `__future__`, `.model`, `.shared`, `.embedding`, `.model_deleted`, `.completion_usage`, `.file_create_params`, `.file_info_response`, `.file_list_response`, `.batch_create_params`, `.batch_list_response`, `.model_list_response`, `.file_create_response`, `.file_delete_response`, `.batch_cancel_response`, `.batch_create_response`, `.batch_retrieve_response`, `.embedding_create_params`, `.create_embedding_response`
+              - 📄 `week1\day1\.venv\Lib\site-packages\groq\types\batch_cancel_response.py` (Python)
+                - *Imports:* `builtins`, `typing`, `typing_extensions`, `.._models`
+                - *Exports:* `ErrorsData`, `Errors`, `RequestCounts`, `BatchCancelResponse`
+              - 📄 `week1\day1\.venv\Lib\site-packages\groq\types\batch_create_params.py` (Python)
+                - *Imports:* `__future__`, `typing`, `typing_extensions`
+                - *Exports:* `BatchCreateParams`
+              - 📄 `week1\day1\.venv\Lib\site-packages\groq\types\batch_create_response.py` (Python)
+                - *Imports:* `builtins`, `typing`, `typing_extensions`, `.._models`
+                - *Exports:* `ErrorsData`, `Errors`, `RequestCounts`, `BatchCreateResponse`
+              - 📄 `week1\day1\.venv\Lib\site-packages\groq\types\batch_list_response.py` (Python)
+                - *Imports:* `builtins`, `typing`, `typing_extensions`, `.._models`
+                - *Exports:* `DataErrorsData`, `DataErrors`, `DataRequestCounts`, `Data`, `BatchListResponse`
+              - 📄 `week1\day1\.venv\Lib\site-packages\groq\types\batch_retrieve_response.py` (Python)
+                - *Imports:* `builtins`, `typing`, `typing_extensions`, `.._models`
+                - *Exports:* `ErrorsData`, `Errors`, `RequestCounts`, `BatchRetrieveResponse`
+              - 📄 `week1\day1\.venv\Lib\site-packages\groq\types\completion_usage.py` (Python)
+                - *Imports:* `typing`, `.._models`
+                - *Exports:* `CompletionTokensDetails`, `PromptTokensDetails`, `CompletionUsage`
+              - 📄 `week1\day1\.venv\Lib\site-packages\groq\types\create_embedding_response.py` (Python)
+                - *Imports:* `typing`, `typing_extensions`, `.._models`, `.embedding`
+                - *Exports:* `Usage`, `CreateEmbeddingResponse`
+              - 📄 `week1\day1\.venv\Lib\site-packages\groq\types\embedding_create_params.py` (Python)
+                - *Imports:* `__future__`, `typing`, `typing_extensions`, `.._types`
+                - *Exports:* `EmbeddingCreateParams`
+              - 📄 `week1\day1\.venv\Lib\site-packages\groq\types\embedding.py` (Python)
+                - *Imports:* `typing`, `typing_extensions`, `.._models`
+                - *Exports:* `Embedding`
+              - 📄 `week1\day1\.venv\Lib\site-packages\groq\types\file_create_params.py` (Python)
+                - *Imports:* `__future__`, `typing_extensions`, `.._types`
+                - *Exports:* `FileCreateParams`
+              - 📄 `week1\day1\.venv\Lib\site-packages\groq\types\file_create_response.py` (Python)
+                - *Imports:* `typing`, `typing_extensions`, `.._models`
+                - *Exports:* `FileCreateResponse`
+              - 📄 `week1\day1\.venv\Lib\site-packages\groq\types\file_delete_response.py` (Python)
+                - *Imports:* `typing_extensions`, `.._models`
+                - *Exports:* `FileDeleteResponse`
+              - 📄 `week1\day1\.venv\Lib\site-packages\groq\types\file_info_response.py` (Python)
+                - *Imports:* `typing`, `typing_extensions`, `.._models`
+                - *Exports:* `FileInfoResponse`
+              - 📄 `week1\day1\.venv\Lib\site-packages\groq\types\file_list_response.py` (Python)
+                - *Imports:* `typing`, `typing_extensions`, `.._models`
+                - *Exports:* `Data`, `FileListResponse`
+              - 📄 `week1\day1\.venv\Lib\site-packages\groq\types\model_deleted.py` (Python)
+                - *Imports:* `.._models`
+                - *Exports:* `ModelDeleted`
+              - 📄 `week1\day1\.venv\Lib\site-packages\groq\types\model_list_response.py` (Python)
+                - *Imports:* `typing`, `typing_extensions`, `.model`, `.._models`
+                - *Exports:* `ModelListResponse`
+              - 📄 `week1\day1\.venv\Lib\site-packages\groq\types\model.py` (Python)
+                - *Imports:* `typing_extensions`, `.._models`
+                - *Exports:* `Model`
+            - 📄 `week1\day1\.venv\Lib\site-packages\groq\__init__.py` (Python)
+              - *Imports:* `typing`, `.`, `._types`, `._utils`, `._client`, `._models`, `._version`, `._response`, `._constants`, `._exceptions`, `._base_client`, `._utils._logs`, `._utils._resources_proxy`
+            - 📄 `week1\day1\.venv\Lib\site-packages\groq\_base_client.py` (Python)
+              - *Imports:* `__future__`, `sys`, `json`, `time`, `uuid`, `email`, `asyncio`, `inspect`, `logging`, `platform`, `warnings`, `email.utils`, `types`, `random`, `typing`, `typing_extensions`, `anyio`, `httpx`, `distro`, `pydantic`, `httpx`, `pydantic`, `.`, `._qs`, `._files`, `._types`, `._utils`, `._compat`, `._models`, `._response`, `._constants`, `._streaming`, `._exceptions`, `._utils._json`, `httpx._config`, `httpx._config`, `httpx_aiohttp`
+              - *Exports:* `PageInfo`, `BasePage`, `BaseSyncPage`, `AsyncPaginator`, `BaseAsyncPage`, `BaseClient`, `SyncHttpxClientWrapper`, `SyncAPIClient`, `AsyncHttpxClientWrapper`, `AsyncAPIClient`, `make_request_options`, `ForceMultipartDict`, `OtherPlatform`, `get_platform`, `platform_headers`, `OtherArch`, `get_python_runtime`, `get_python_version`, `get_architecture`
+            - 📄 `week1\day1\.venv\Lib\site-packages\groq\_client.py` (Python)
+              - *Imports:* `__future__`, `os`, `typing`, `typing_extensions`, `httpx`, `.`, `._qs`, `._types`, `._utils`, `._compat`, `._version`, `._streaming`, `._exceptions`, `._base_client`, `.resources`, `.resources.files`, `.resources.models`, `.resources.batches`, `.resources.chat.chat`, `.resources.embeddings`, `.resources.audio.audio`, `.resources.chat`, `.resources.embeddings`, `.resources.audio`, `.resources.models`, `.resources.batches`, `.resources.files`, `.resources.chat`, `.resources.embeddings`, `.resources.audio`, `.resources.models`, `.resources.batches`, `.resources.files`, `.resources.chat`, `.resources.embeddings`, `.resources.audio`, `.resources.models`, `.resources.batches`, `.resources.files`, `.resources.chat`, `.resources.embeddings`, `.resources.audio`, `.resources.models`, `.resources.batches`, `.resources.files`, `.resources.chat`, `.resources.embeddings`, `.resources.audio`, `.resources.models`, `.resources.batches`, `.resources.files`, `.resources.chat`, `.resources.embeddings`, `.resources.audio`, `.resources.models`, `.resources.batches`, `.resources.files`
+              - *Exports:* `Groq`, `AsyncGroq`, `GroqWithRawResponse`, `AsyncGroqWithRawResponse`, `GroqWithStreamedResponse`, `AsyncGroqWithStreamedResponse`
+            - 📄 `week1\day1\.venv\Lib\site-packages\groq\_compat.py` (Python)
+              - *Imports:* `__future__`, `typing`, `datetime`, `typing_extensions`, `pydantic`, `pydantic.fields`, `._types`, `pydantic.typing`, `pydantic.datetime_parse`, `._utils`, `pydantic`, `pydantic`, `pydantic_core`, `pydantic.generics`, `functools`
+              - *Exports:* `parse_obj`, `field_is_required`, `field_get_default`, `field_outer_type`, `get_model_config`, `get_model_fields`, `model_copy`, `model_json`, `model_dump`, `model_parse`
+            - 📄 `week1\day1\.venv\Lib\site-packages\groq\_constants.py` (Python)
+              - *Imports:* `httpx`
+            - 📄 `week1\day1\.venv\Lib\site-packages\groq\_exceptions.py` (Python)
+              - *Imports:* `__future__`, `typing_extensions`, `httpx`
+              - *Exports:* `GroqError`, `APIError`, `APIResponseValidationError`, `APIStatusError`, `APIConnectionError`, `APITimeoutError`, `BadRequestError`, `AuthenticationError`, `PermissionDeniedError`, `NotFoundError`, `ConflictError`, `UnprocessableEntityError`, `RateLimitError`, `InternalServerError`
+            - 📄 `week1\day1\.venv\Lib\site-packages\groq\_files.py` (Python)
+              - *Imports:* `__future__`, `io`, `os`, `pathlib`, `typing`, `typing_extensions`, `anyio`, `._types`, `._utils`
+              - *Exports:* `is_base64_file_input`, `is_file_content`, `assert_is_file_content`, `to_httpx_files`, `to_httpx_files`, `to_httpx_files`, `read_file_content`, `deepcopy_with_paths`
+            - 📄 `week1\day1\.venv\Lib\site-packages\groq\_models.py` (Python)
+              - *Imports:* `__future__`, `os`, `inspect`, `weakref`, `typing`, `datetime`, `typing_extensions`, `pydantic`, `pydantic.fields`, `._types`, `._utils`, `._compat`, `._constants`, `pydantic`, `pydantic_core`, `pydantic_core.core_schema`, `pydantic_core`, `pydantic`, `pydantic`
+              - *Exports:* `BaseModel`, `is_basemodel`, `is_basemodel_type`, `build`, `construct_type_unchecked`, `construct_type`, `CachedDiscriminatorType`, `DiscriminatorDetails`, `validate_type`, `set_pydantic_config`, `FinalRequestOptionsInput`, `FinalRequestOptions`
+            - 📄 `week1\day1\.venv\Lib\site-packages\groq\_qs.py` (Python)
+              - *Imports:* `__future__`, `typing`, `urllib.parse`, `typing_extensions`, `._types`, `._utils`
+              - *Exports:* `Querystring`, `Options`
+            - 📄 `week1\day1\.venv\Lib\site-packages\groq\_resource.py` (Python)
+              - *Imports:* `__future__`, `time`, `typing`, `anyio`, `._client`
+              - *Exports:* `SyncAPIResource`, `AsyncAPIResource`
+            - 📄 `week1\day1\.venv\Lib\site-packages\groq\_response.py` (Python)
+              - *Imports:* `__future__`, `os`, `inspect`, `logging`, `datetime`, `functools`, `types`, `typing`, `typing_extensions`, `anyio`, `httpx`, `pydantic`, `._types`, `._utils`, `._models`, `._constants`, `._streaming`, `._exceptions`, `._models`, `._base_client`, `groq`, `groq`
+              - *Exports:* `BaseAPIResponse`, `APIResponse`, `AsyncAPIResponse`, `BinaryAPIResponse`, `AsyncBinaryAPIResponse`, `StreamedBinaryAPIResponse`, `AsyncStreamedBinaryAPIResponse`, `MissingStreamClassError`, `StreamAlreadyConsumed`, `ResponseContextManager`, `AsyncResponseContextManager`, `to_streamed_response_wrapper`, `async_to_streamed_response_wrapper`, `to_custom_streamed_response_wrapper`, `async_to_custom_streamed_response_wrapper`, `to_raw_response_wrapper`, `async_to_raw_response_wrapper`, `to_custom_raw_response_wrapper`, `async_to_custom_raw_response_wrapper`, `extract_response_type`
+            - 📄 `week1\day1\.venv\Lib\site-packages\groq\_streaming.py` (Python)
+              - *Imports:* `__future__`, `json`, `inspect`, `types`, `typing`, `typing_extensions`, `httpx`, `._utils`, `._exceptions`, `._client`, `._models`, `._base_client`
+              - *Exports:* `Stream`, `AsyncStream`, `ServerSentEvent`, `SSEDecoder`, `SSEBytesDecoder`, `is_stream_class_type`, `extract_stream_chunk_type`
+            - 📄 `week1\day1\.venv\Lib\site-packages\groq\_types.py` (Python)
+              - *Imports:* `__future__`, `os`, `typing`, `typing_extensions`, `httpx`, `pydantic`, `httpx`, `._models`, `._response`
+              - *Exports:* `RequestOptions`, `NotGiven`, `Omit`, `ModelBuilderProtocol`, `HeadersLikeProtocol`, `InheritsGeneric`, `HttpxSendArgs`
+            - 📄 `week1\day1\.venv\Lib\site-packages\groq\_version.py` (Python)
+            - 📄 `week1\day1\.venv\Lib\site-packages\groq\py.typed` (Unknown)
+          - 📁 `week1\day1\.venv\Lib\site-packages\groq-1.7.0.dist-info/`
+            - 📁 `week1\day1\.venv\Lib\site-packages\groq-1.7.0.dist-info\licenses/`
+              - 📄 `week1\day1\.venv\Lib\site-packages\groq-1.7.0.dist-info\licenses\LICENSE` (Unknown)
+            - 📄 `week1\day1\.venv\Lib\site-packages\groq-1.7.0.dist-info\INSTALLER` (Unknown)
+            - 📄 `week1\day1\.venv\Lib\site-packages\groq-1.7.0.dist-info\METADATA` (Unknown)
+            - 📄 `week1\day1\.venv\Lib\site-packages\groq-1.7.0.dist-info\RECORD` (Unknown)
+            - 📄 `week1\day1\.venv\Lib\site-packages\groq-1.7.0.dist-info\REQUESTED` (Unknown)
+            - 📄 `week1\day1\.venv\Lib\site-packages\groq-1.7.0.dist-info\WHEEL` (Unknown)
+          - 📁 `week1\day1\.venv\Lib\site-packages\h11/`
+            - 📁 `week1\day1\.venv\Lib\site-packages\h11\__pycache__/`
+              - 📄 `week1\day1\.venv\Lib\site-packages\h11\__pycache__\__init__.cpython-314.pyc` (Unknown)
+              - 📄 `week1\day1\.venv\Lib\site-packages\h11\__pycache__\_abnf.cpython-314.pyc` (Unknown)
+              - 📄 `week1\day1\.venv\Lib\site-packages\h11\__pycache__\_connection.cpython-314.pyc` (Unknown)
+              - 📄 `week1\day1\.venv\Lib\site-packages\h11\__pycache__\_events.cpython-314.pyc` (Unknown)
+              - 📄 `week1\day1\.venv\Lib\site-packages\h11\__pycache__\_headers.cpython-314.pyc` (Unknown)
+              - 📄 `week1\day1\.venv\Lib\site-packages\h11\__pycache__\_readers.cpython-314.pyc` (Unknown)
+              - 📄 `week1\day1\.venv\Lib\site-packages\h11\__pycache__\_receivebuffer.cpython-314.pyc` (Unknown)
+              - 📄 `week1\day1\.venv\Lib\site-packages\h11\__pycache__\_state.cpython-314.pyc` (Unknown)
+              - 📄 `week1\day1\.venv\Lib\site-packages\h11\__pycache__\_util.cpython-314.pyc` (Unknown)
+              - 📄 `week1\day1\.venv\Lib\site-packages\h11\__pycache__\_version.cpython-314.pyc` (Unknown)
+              - 📄 `week1\day1\.venv\Lib\site-packages\h11\__pycache__\_writers.cpython-314.pyc` (Unknown)
+            - 📄 `week1\day1\.venv\Lib\site-packages\h11\__init__.py` (Python)
+              - *Imports:* `h11._connection`, `h11._events`, `h11._state`, `h11._util`, `h11._version`
+            - 📄 `week1\day1\.venv\Lib\site-packages\h11\_abnf.py` (Python)
+            - 📄 `week1\day1\.venv\Lib\site-packages\h11\_connection.py` (Python)
+              - *Imports:* `typing`, `._events`, `._headers`, `._readers`, `._receivebuffer`, `._state`, `._util`, `._writers`
+              - *Exports:* `NEED_DATA`, `PAUSED`, `Connection`
+            - 📄 `week1\day1\.venv\Lib\site-packages\h11\_events.py` (Python)
+              - *Imports:* `re`, `abc`, `dataclasses`, `typing`, `._abnf`, `._headers`, `._util`
+              - *Exports:* `Event`, `Request`, `InformationalResponse`, `Response`, `Data`, `EndOfMessage`, `ConnectionClosed`
+            - 📄 `week1\day1\.venv\Lib\site-packages\h11\_headers.py` (Python)
+              - *Imports:* `re`, `typing`, `._abnf`, `._util`, `._events`, `typing`, `typing_extensions`
+              - *Exports:* `Headers`, `normalize_and_validate`, `normalize_and_validate`, `normalize_and_validate`, `normalize_and_validate`, `get_comma_header`, `set_comma_header`, `has_expect_100_continue`
+            - 📄 `week1\day1\.venv\Lib\site-packages\h11\_readers.py` (Python)
+              - *Imports:* `re`, `typing`, `._abnf`, `._events`, `._receivebuffer`, `._state`, `._util`
+              - *Exports:* `maybe_read_from_IDLE_client`, `maybe_read_from_SEND_RESPONSE_server`, `ContentLengthReader`, `ChunkedReader`, `Http10Reader`, `expect_nothing`
+            - 📄 `week1\day1\.venv\Lib\site-packages\h11\_receivebuffer.py` (Python)
+              - *Imports:* `re`, `sys`, `typing`
+              - *Exports:* `ReceiveBuffer`
+            - 📄 `week1\day1\.venv\Lib\site-packages\h11\_state.py` (Python)
+              - *Imports:* `typing`, `._events`, `._util`
+              - *Exports:* `CLIENT`, `SERVER`, `IDLE`, `SEND_RESPONSE`, `SEND_BODY`, `DONE`, `MUST_CLOSE`, `CLOSED`, `ERROR`, `MIGHT_SWITCH_PROTOCOL`, `SWITCHED_PROTOCOL`, `ConnectionState`
+            - 📄 `week1\day1\.venv\Lib\site-packages\h11\_util.py` (Python)
+              - *Imports:* `typing`
+              - *Exports:* `ProtocolError`, `LocalProtocolError`, `RemoteProtocolError`, `validate`, `Sentinel`, `bytesify`
+            - 📄 `week1\day1\.venv\Lib\site-packages\h11\_version.py` (Python)
+            - 📄 `week1\day1\.venv\Lib\site-packages\h11\_writers.py` (Python)
+              - *Imports:* `typing`, `._events`, `._headers`, `._state`, `._util`
+              - *Exports:* `write_headers`, `write_request`, `write_any_response`, `BodyWriter`, `ContentLengthWriter`, `ChunkedWriter`, `Http10Writer`
+            - 📄 `week1\day1\.venv\Lib\site-packages\h11\py.typed` (Unknown)
+          - 📁 `week1\day1\.venv\Lib\site-packages\h11-0.16.0.dist-info/`
+            - 📁 `week1\day1\.venv\Lib\site-packages\h11-0.16.0.dist-info\licenses/`
+              - 📄 `week1\day1\.venv\Lib\site-packages\h11-0.16.0.dist-info\licenses\LICENSE.txt` (Unknown)
+            - 📄 `week1\day1\.venv\Lib\site-packages\h11-0.16.0.dist-info\INSTALLER` (Unknown)
+            - 📄 `week1\day1\.venv\Lib\site-packages\h11-0.16.0.dist-info\METADATA` (Unknown)
+            - 📄 `week1\day1\.venv\Lib\site-packages\h11-0.16.0.dist-info\RECORD` (Unknown)
+            - 📄 `week1\day1\.venv\Lib\site-packages\h11-0.16.0.dist-info\REQUESTED` (Unknown)
+            - 📄 `week1\day1\.venv\Lib\site-packages\h11-0.16.0.dist-info\top_level.txt` (Unknown)
+            - 📄 `week1\day1\.venv\Lib\site-packages\h11-0.16.0.dist-info\WHEEL` (Unknown)
+          - 📁 `week1\day1\.venv\Lib\site-packages\httpcore/`
+            - 📁 `week1\day1\.venv\Lib\site-packages\httpcore\__pycache__/`
+              - 📄 `week1\day1\.venv\Lib\site-packages\httpcore\__pycache__\__init__.cpython-314.pyc` (Unknown)
+              - 📄 `week1\day1\.venv\Lib\site-packages\httpcore\__pycache__\_api.cpython-314.pyc` (Unknown)
+              - 📄 `week1\day1\.venv\Lib\site-packages\httpcore\__pycache__\_exceptions.cpython-314.pyc` (Unknown)
+              - 📄 `week1\day1\.venv\Lib\site-packages\httpcore\__pycache__\_models.cpython-314.pyc` (Unknown)
+              - 📄 `week1\day1\.venv\Lib\site-packages\httpcore\__pycache__\_ssl.cpython-314.pyc` (Unknown)
+              - 📄 `week1\day1\.venv\Lib\site-packages\httpcore\__pycache__\_synchronization.cpython-314.pyc` (Unknown)
+              - 📄 `week1\day1\.venv\Lib\site-packages\httpcore\__pycache__\_trace.cpython-314.pyc` (Unknown)
+              - 📄 `week1\day1\.venv\Lib\site-packages\httpcore\__pycache__\_utils.cpython-314.pyc` (Unknown)
+            - 📁 `week1\day1\.venv\Lib\site-packages\httpcore\_async/`
+              - 📁 `week1\day1\.venv\Lib\site-packages\httpcore\_async\__pycache__/`
+                - 📄 `week1\day1\.venv\Lib\site-packages\httpcore\_async\__pycache__\__init__.cpython-314.pyc` (Unknown)
+                - 📄 `week1\day1\.venv\Lib\site-packages\httpcore\_async\__pycache__\connection_pool.cpython-314.pyc` (Unknown)
+                - 📄 `week1\day1\.venv\Lib\site-packages\httpcore\_async\__pycache__\connection.cpython-314.pyc` (Unknown)
+                - 📄 `week1\day1\.venv\Lib\site-packages\httpcore\_async\__pycache__\http_proxy.cpython-314.pyc` (Unknown)
+                - 📄 `week1\day1\.venv\Lib\site-packages\httpcore\_async\__pycache__\http11.cpython-314.pyc` (Unknown)
+                - 📄 `week1\day1\.venv\Lib\site-packages\httpcore\_async\__pycache__\http2.cpython-314.pyc` (Unknown)
+                - 📄 `week1\day1\.venv\Lib\site-packages\httpcore\_async\__pycache__\interfaces.cpython-314.pyc` (Unknown)
+                - 📄 `week1\day1\.venv\Lib\site-packages\httpcore\_async\__pycache__\socks_proxy.cpython-314.pyc` (Unknown)
+              - 📄 `week1\day1\.venv\Lib\site-packages\httpcore\_async\__init__.py` (Python)
+                - *Imports:* `.connection`, `.connection_pool`, `.http11`, `.http_proxy`, `.interfaces`, `.http2`, `.socks_proxy`
+              - 📄 `week1\day1\.venv\Lib\site-packages\httpcore\_async\connection_pool.py` (Python)
+                - *Imports:* `__future__`, `ssl`, `sys`, `types`, `typing`, `.._backends.auto`, `.._backends.base`, `.._exceptions`, `.._models`, `.._synchronization`, `.connection`, `.interfaces`, `.socks_proxy`, `.http_proxy`, `.http_proxy`
+                - *Exports:* `AsyncPoolRequest`, `AsyncConnectionPool`, `PoolByteStream`
+              - 📄 `week1\day1\.venv\Lib\site-packages\httpcore\_async\connection.py` (Python)
+                - *Imports:* `__future__`, `itertools`, `logging`, `ssl`, `types`, `typing`, `.._backends.auto`, `.._backends.base`, `.._exceptions`, `.._models`, `.._ssl`, `.._synchronization`, `.._trace`, `.http11`, `.interfaces`, `.http2`
+                - *Exports:* `exponential_backoff`, `AsyncHTTPConnection`
+              - 📄 `week1\day1\.venv\Lib\site-packages\httpcore\_async\http_proxy.py` (Python)
+                - *Imports:* `__future__`, `base64`, `logging`, `ssl`, `typing`, `.._backends.base`, `.._exceptions`, `.._models`, `.._ssl`, `.._synchronization`, `.._trace`, `.connection`, `.connection_pool`, `.http11`, `.interfaces`, `.http2`
+                - *Exports:* `merge_headers`, `AsyncHTTPProxy`, `AsyncForwardHTTPConnection`, `AsyncTunnelHTTPConnection`
+              - 📄 `week1\day1\.venv\Lib\site-packages\httpcore\_async\http11.py` (Python)
+                - *Imports:* `__future__`, `enum`, `logging`, `ssl`, `time`, `types`, `typing`, `h11`, `.._backends.base`, `.._exceptions`, `.._models`, `.._synchronization`, `.._trace`, `.interfaces`
+                - *Exports:* `HTTPConnectionState`, `AsyncHTTP11Connection`, `HTTP11ConnectionByteStream`, `AsyncHTTP11UpgradeStream`
+              - 📄 `week1\day1\.venv\Lib\site-packages\httpcore\_async\http2.py` (Python)
+                - *Imports:* `__future__`, `enum`, `logging`, `time`, `types`, `typing`, `h2.config`, `h2.connection`, `h2.events`, `h2.exceptions`, `h2.settings`, `.._backends.base`, `.._exceptions`, `.._models`, `.._synchronization`, `.._trace`, `.interfaces`
+                - *Exports:* `has_body_headers`, `HTTPConnectionState`, `AsyncHTTP2Connection`, `HTTP2ConnectionByteStream`
+              - 📄 `week1\day1\.venv\Lib\site-packages\httpcore\_async\interfaces.py` (Python)
+                - *Imports:* `__future__`, `contextlib`, `typing`, `.._models`
+                - *Exports:* `AsyncRequestInterface`, `AsyncConnectionInterface`
+              - 📄 `week1\day1\.venv\Lib\site-packages\httpcore\_async\socks_proxy.py` (Python)
+                - *Imports:* `__future__`, `logging`, `ssl`, `socksio`, `.._backends.auto`, `.._backends.base`, `.._exceptions`, `.._models`, `.._ssl`, `.._synchronization`, `.._trace`, `.connection_pool`, `.http11`, `.interfaces`, `.http2`
+                - *Exports:* `AsyncSOCKSProxy`, `AsyncSocks5Connection`
+            - 📁 `week1\day1\.venv\Lib\site-packages\httpcore\_backends/`
+              - 📁 `week1\day1\.venv\Lib\site-packages\httpcore\_backends\__pycache__/`
+                - 📄 `week1\day1\.venv\Lib\site-packages\httpcore\_backends\__pycache__\__init__.cpython-314.pyc` (Unknown)
+                - 📄 `week1\day1\.venv\Lib\site-packages\httpcore\_backends\__pycache__\anyio.cpython-314.pyc` (Unknown)
+                - 📄 `week1\day1\.venv\Lib\site-packages\httpcore\_backends\__pycache__\auto.cpython-314.pyc` (Unknown)
+                - 📄 `week1\day1\.venv\Lib\site-packages\httpcore\_backends\__pycache__\base.cpython-314.pyc` (Unknown)
+                - 📄 `week1\day1\.venv\Lib\site-packages\httpcore\_backends\__pycache__\mock.cpython-314.pyc` (Unknown)
+                - 📄 `week1\day1\.venv\Lib\site-packages\httpcore\_backends\__pycache__\sync.cpython-314.pyc` (Unknown)
+                - 📄 `week1\day1\.venv\Lib\site-packages\httpcore\_backends\__pycache__\trio.cpython-314.pyc` (Unknown)
+              - 📄 `week1\day1\.venv\Lib\site-packages\httpcore\_backends\__init__.py` (Python)
+              - 📄 `week1\day1\.venv\Lib\site-packages\httpcore\_backends\anyio.py` (Python)
+                - *Imports:* `__future__`, `ssl`, `typing`, `anyio`, `.._exceptions`, `.._utils`, `.base`
+                - *Exports:* `AnyIOStream`, `AnyIOBackend`
+              - 📄 `week1\day1\.venv\Lib\site-packages\httpcore\_backends\auto.py` (Python)
+                - *Imports:* `__future__`, `typing`, `.._synchronization`, `.base`, `.trio`, `.anyio`
+                - *Exports:* `AutoBackend`
+              - 📄 `week1\day1\.venv\Lib\site-packages\httpcore\_backends\base.py` (Python)
+                - *Imports:* `__future__`, `ssl`, `time`, `typing`
+                - *Exports:* `NetworkStream`, `NetworkBackend`, `AsyncNetworkStream`, `AsyncNetworkBackend`
+              - 📄 `week1\day1\.venv\Lib\site-packages\httpcore\_backends\mock.py` (Python)
+                - *Imports:* `__future__`, `ssl`, `typing`, `.._exceptions`, `.base`
+                - *Exports:* `MockSSLObject`, `MockStream`, `MockBackend`, `AsyncMockStream`, `AsyncMockBackend`
+              - 📄 `week1\day1\.venv\Lib\site-packages\httpcore\_backends\sync.py` (Python)
+                - *Imports:* `__future__`, `functools`, `socket`, `ssl`, `sys`, `typing`, `.._exceptions`, `.._utils`, `.base`
+                - *Exports:* `TLSinTLSStream`, `SyncStream`, `SyncBackend`
+              - 📄 `week1\day1\.venv\Lib\site-packages\httpcore\_backends\trio.py` (Python)
+                - *Imports:* `__future__`, `ssl`, `typing`, `trio`, `.._exceptions`, `.base`
+                - *Exports:* `TrioStream`, `TrioBackend`
+            - 📁 `week1\day1\.venv\Lib\site-packages\httpcore\_sync/`
+              - 📁 `week1\day1\.venv\Lib\site-packages\httpcore\_sync\__pycache__/`
+                - 📄 `week1\day1\.venv\Lib\site-packages\httpcore\_sync\__pycache__\__init__.cpython-314.pyc` (Unknown)
+                - 📄 `week1\day1\.venv\Lib\site-packages\httpcore\_sync\__pycache__\connection_pool.cpython-314.pyc` (Unknown)
+                - 📄 `week1\day1\.venv\Lib\site-packages\httpcore\_sync\__pycache__\connection.cpython-314.pyc` (Unknown)
+                - 📄 `week1\day1\.venv\Lib\site-packages\httpcore\_sync\__pycache__\http_proxy.cpython-314.pyc` (Unknown)
+                - 📄 `week1\day1\.venv\Lib\site-packages\httpcore\_sync\__pycache__\http11.cpython-314.pyc` (Unknown)
+                - 📄 `week1\day1\.venv\Lib\site-packages\httpcore\_sync\__pycache__\http2.cpython-314.pyc` (Unknown)
+                - 📄 `week1\day1\.venv\Lib\site-packages\httpcore\_sync\__pycache__\interfaces.cpython-314.pyc` (Unknown)
+                - 📄 `week1\day1\.venv\Lib\site-packages\httpcore\_sync\__pycache__\socks_proxy.cpython-314.pyc` (Unknown)
+              - 📄 `week1\day1\.venv\Lib\site-packages\httpcore\_sync\__init__.py` (Python)
+                - *Imports:* `.connection`, `.connection_pool`, `.http11`, `.http_proxy`, `.interfaces`, `.http2`, `.socks_proxy`
+              - 📄 `week1\day1\.venv\Lib\site-packages\httpcore\_sync\connection_pool.py` (Python)
+                - *Imports:* `__future__`, `ssl`, `sys`, `types`, `typing`, `.._backends.sync`, `.._backends.base`, `.._exceptions`, `.._models`, `.._synchronization`, `.connection`, `.interfaces`, `.socks_proxy`, `.http_proxy`, `.http_proxy`
+                - *Exports:* `PoolRequest`, `ConnectionPool`, `PoolByteStream`
+              - 📄 `week1\day1\.venv\Lib\site-packages\httpcore\_sync\connection.py` (Python)
+                - *Imports:* `__future__`, `itertools`, `logging`, `ssl`, `types`, `typing`, `.._backends.sync`, `.._backends.base`, `.._exceptions`, `.._models`, `.._ssl`, `.._synchronization`, `.._trace`, `.http11`, `.interfaces`, `.http2`
+                - *Exports:* `exponential_backoff`, `HTTPConnection`
+              - 📄 `week1\day1\.venv\Lib\site-packages\httpcore\_sync\http_proxy.py` (Python)
+                - *Imports:* `__future__`, `base64`, `logging`, `ssl`, `typing`, `.._backends.base`, `.._exceptions`, `.._models`, `.._ssl`, `.._synchronization`, `.._trace`, `.connection`, `.connection_pool`, `.http11`, `.interfaces`, `.http2`
+                - *Exports:* `merge_headers`, `HTTPProxy`, `ForwardHTTPConnection`, `TunnelHTTPConnection`
+              - 📄 `week1\day1\.venv\Lib\site-packages\httpcore\_sync\http11.py` (Python)
+                - *Imports:* `__future__`, `enum`, `logging`, `ssl`, `time`, `types`, `typing`, `h11`, `.._backends.base`, `.._exceptions`, `.._models`, `.._synchronization`, `.._trace`, `.interfaces`
+                - *Exports:* `HTTPConnectionState`, `HTTP11Connection`, `HTTP11ConnectionByteStream`, `HTTP11UpgradeStream`
+              - 📄 `week1\day1\.venv\Lib\site-packages\httpcore\_sync\http2.py` (Python)
+                - *Imports:* `__future__`, `enum`, `logging`, `time`, `types`, `typing`, `h2.config`, `h2.connection`, `h2.events`, `h2.exceptions`, `h2.settings`, `.._backends.base`, `.._exceptions`, `.._models`, `.._synchronization`, `.._trace`, `.interfaces`
+                - *Exports:* `has_body_headers`, `HTTPConnectionState`, `HTTP2Connection`, `HTTP2ConnectionByteStream`
+              - 📄 `week1\day1\.venv\Lib\site-packages\httpcore\_sync\interfaces.py` (Python)
+                - *Imports:* `__future__`, `contextlib`, `typing`, `.._models`
+                - *Exports:* `RequestInterface`, `ConnectionInterface`
+              - 📄 `week1\day1\.venv\Lib\site-packages\httpcore\_sync\socks_proxy.py` (Python)
+                - *Imports:* `__future__`, `logging`, `ssl`, `socksio`, `.._backends.sync`, `.._backends.base`, `.._exceptions`, `.._models`, `.._ssl`, `.._synchronization`, `.._trace`, `.connection_pool`, `.http11`, `.interfaces`, `.http2`
+                - *Exports:* `SOCKSProxy`, `Socks5Connection`
+            - 📄 `week1\day1\.venv\Lib\site-packages\httpcore\__init__.py` (Python)
+              - *Imports:* `._api`, `._async`, `._backends.base`, `._backends.mock`, `._backends.sync`, `._exceptions`, `._models`, `._ssl`, `._sync`, `._backends.anyio`, `._backends.trio`
+            - 📄 `week1\day1\.venv\Lib\site-packages\httpcore\_api.py` (Python)
+              - *Imports:* `__future__`, `contextlib`, `typing`, `._models`, `._sync.connection_pool`
+              - *Exports:* `request`, `stream`
+            - 📄 `week1\day1\.venv\Lib\site-packages\httpcore\_exceptions.py` (Python)
+              - *Imports:* `contextlib`, `typing`
+              - *Exports:* `map_exceptions`, `ConnectionNotAvailable`, `ProxyError`, `UnsupportedProtocol`, `ProtocolError`, `RemoteProtocolError`, `LocalProtocolError`, `TimeoutException`, `PoolTimeout`, `ConnectTimeout`, `ReadTimeout`, `WriteTimeout`, `NetworkError`, `ConnectError`, `ReadError`, `WriteError`
+            - 📄 `week1\day1\.venv\Lib\site-packages\httpcore\_models.py` (Python)
+              - *Imports:* `__future__`, `base64`, `ssl`, `typing`, `urllib.parse`
+              - *Exports:* `enforce_bytes`, `enforce_url`, `enforce_headers`, `enforce_stream`, `include_request_headers`, `ByteStream`, `Origin`, `URL`, `Request`, `Response`, `Proxy`
+            - 📄 `week1\day1\.venv\Lib\site-packages\httpcore\_ssl.py` (Python)
+              - *Imports:* `ssl`, `certifi`
+              - *Exports:* `default_ssl_context`
+            - 📄 `week1\day1\.venv\Lib\site-packages\httpcore\_synchronization.py` (Python)
+              - *Imports:* `__future__`, `threading`, `types`, `._exceptions`, `trio`, `anyio`, `sniffio`
+              - *Exports:* `current_async_library`, `AsyncLock`, `AsyncThreadLock`, `AsyncEvent`, `AsyncSemaphore`, `AsyncShieldCancellation`, `Lock`, `ThreadLock`, `Event`, `Semaphore`, `ShieldCancellation`
+            - 📄 `week1\day1\.venv\Lib\site-packages\httpcore\_trace.py` (Python)
+              - *Imports:* `__future__`, `inspect`, `logging`, `types`, `typing`, `._models`
+              - *Exports:* `Trace`
+            - 📄 `week1\day1\.venv\Lib\site-packages\httpcore\_utils.py` (Python)
+              - *Imports:* `__future__`, `select`, `socket`, `sys`
+              - *Exports:* `is_socket_readable`
+            - 📄 `week1\day1\.venv\Lib\site-packages\httpcore\py.typed` (Unknown)
+          - 📁 `week1\day1\.venv\Lib\site-packages\httpcore-1.0.9.dist-info/`
+            - 📁 `week1\day1\.venv\Lib\site-packages\httpcore-1.0.9.dist-info\licenses/`
+              - 📄 `week1\day1\.venv\Lib\site-packages\httpcore-1.0.9.dist-info\licenses\LICENSE.md` (Markdown)
+            - 📄 `week1\day1\.venv\Lib\site-packages\httpcore-1.0.9.dist-info\INSTALLER` (Unknown)
+            - 📄 `week1\day1\.venv\Lib\site-packages\httpcore-1.0.9.dist-info\METADATA` (Unknown)
+            - 📄 `week1\day1\.venv\Lib\site-packages\httpcore-1.0.9.dist-info\RECORD` (Unknown)
+            - 📄 `week1\day1\.venv\Lib\site-packages\httpcore-1.0.9.dist-info\REQUESTED` (Unknown)
+            - 📄 `week1\day1\.venv\Lib\site-packages\httpcore-1.0.9.dist-info\WHEEL` (Unknown)
+          - 📁 `week1\day1\.venv\Lib\site-packages\httpx/`
+            - 📁 `week1\day1\.venv\Lib\site-packages\httpx\__pycache__/`
+              - 📄 `week1\day1\.venv\Lib\site-packages\httpx\__pycache__\__init__.cpython-314.pyc` (Unknown)
+              - 📄 `week1\day1\.venv\Lib\site-packages\httpx\__pycache__\__version__.cpython-314.pyc` (Unknown)
+              - 📄 `week1\day1\.venv\Lib\site-packages\httpx\__pycache__\_api.cpython-314.pyc` (Unknown)
+              - 📄 `week1\day1\.venv\Lib\site-packages\httpx\__pycache__\_auth.cpython-314.pyc` (Unknown)
+              - 📄 `week1\day1\.venv\Lib\site-packages\httpx\__pycache__\_client.cpython-314.pyc` (Unknown)
+              - 📄 `week1\day1\.venv\Lib\site-packages\httpx\__pycache__\_config.cpython-314.pyc` (Unknown)
+              - 📄 `week1\day1\.venv\Lib\site-packages\httpx\__pycache__\_content.cpython-314.pyc` (Unknown)
+              - 📄 `week1\day1\.venv\Lib\site-packages\httpx\__pycache__\_decoders.cpython-314.pyc` (Unknown)
+              - 📄 `week1\day1\.venv\Lib\site-packages\httpx\__pycache__\_exceptions.cpython-314.pyc` (Unknown)
+              - 📄 `week1\day1\.venv\Lib\site-packages\httpx\__pycache__\_main.cpython-314.pyc` (Unknown)
+              - 📄 `week1\day1\.venv\Lib\site-packages\httpx\__pycache__\_models.cpython-314.pyc` (Unknown)
+              - 📄 `week1\day1\.venv\Lib\site-packages\httpx\__pycache__\_multipart.cpython-314.pyc` (Unknown)
+              - 📄 `week1\day1\.venv\Lib\site-packages\httpx\__pycache__\_status_codes.cpython-314.pyc` (Unknown)
+              - 📄 `week1\day1\.venv\Lib\site-packages\httpx\__pycache__\_types.cpython-314.pyc` (Unknown)
+              - 📄 `week1\day1\.venv\Lib\site-packages\httpx\__pycache__\_urlparse.cpython-314.pyc` (Unknown)
+              - 📄 `week1\day1\.venv\Lib\site-packages\httpx\__pycache__\_urls.cpython-314.pyc` (Unknown)
+              - 📄 `week1\day1\.venv\Lib\site-packages\httpx\__pycache__\_utils.cpython-314.pyc` (Unknown)
+            - 📁 `week1\day1\.venv\Lib\site-packages\httpx\_transports/`
+              - 📁 `week1\day1\.venv\Lib\site-packages\httpx\_transports\__pycache__/`
+                - 📄 `week1\day1\.venv\Lib\site-packages\httpx\_transports\__pycache__\__init__.cpython-314.pyc` (Unknown)
+                - 📄 `week1\day1\.venv\Lib\site-packages\httpx\_transports\__pycache__\asgi.cpython-314.pyc` (Unknown)
+                - 📄 `week1\day1\.venv\Lib\site-packages\httpx\_transports\__pycache__\base.cpython-314.pyc` (Unknown)
+                - 📄 `week1\day1\.venv\Lib\site-packages\httpx\_transports\__pycache__\default.cpython-314.pyc` (Unknown)
+                - 📄 `week1\day1\.venv\Lib\site-packages\httpx\_transports\__pycache__\mock.cpython-314.pyc` (Unknown)
+                - 📄 `week1\day1\.venv\Lib\site-packages\httpx\_transports\__pycache__\wsgi.cpython-314.pyc` (Unknown)
+              - 📄 `week1\day1\.venv\Lib\site-packages\httpx\_transports\__init__.py` (Python)
+                - *Imports:* `.asgi`, `.base`, `.default`, `.mock`, `.wsgi`
+              - 📄 `week1\day1\.venv\Lib\site-packages\httpx\_transports\asgi.py` (Python)
+                - *Imports:* `__future__`, `typing`, `.._models`, `.._types`, `.base`, `asyncio`, `trio`, `sniffio`, `trio`, `asyncio`
+                - *Exports:* `is_running_trio`, `create_event`, `ASGIResponseStream`, `ASGITransport`
+              - 📄 `week1\day1\.venv\Lib\site-packages\httpx\_transports\base.py` (Python)
+                - *Imports:* `__future__`, `typing`, `types`, `.._models`
+                - *Exports:* `BaseTransport`, `AsyncBaseTransport`
+              - 📄 `week1\day1\.venv\Lib\site-packages\httpx\_transports\default.py` (Python)
+                - *Imports:* `__future__`, `contextlib`, `typing`, `types`, `ssl  # pragma: no cover`, `httpx  # pragma: no cover`, `.._config`, `.._exceptions`, `.._models`, `.._types`, `.._urls`, `.base`, `httpcore`, `httpcore`, `socksio  # noqa`, `httpcore`, `httpcore`, `socksio  # noqa`, `httpcore`
+                - *Exports:* `map_httpcore_exceptions`, `ResponseStream`, `HTTPTransport`, `AsyncResponseStream`, `AsyncHTTPTransport`
+              - 📄 `week1\day1\.venv\Lib\site-packages\httpx\_transports\mock.py` (Python)
+                - *Imports:* `__future__`, `typing`, `.._models`, `.base`
+                - *Exports:* `MockTransport`
+              - 📄 `week1\day1\.venv\Lib\site-packages\httpx\_transports\wsgi.py` (Python)
+                - *Imports:* `__future__`, `io`, `itertools`, `sys`, `typing`, `.._models`, `.._types`, `.base`, `_typeshed`, `_typeshed.wsgi`
+                - *Exports:* `WSGIByteStream`, `WSGITransport`
+            - 📄 `week1\day1\.venv\Lib\site-packages\httpx\__init__.py` (Python)
+              - *Imports:* `.__version__`, `._api`, `._auth`, `._client`, `._config`, `._content`, `._exceptions`, `._models`, `._status_codes`, `._transports`, `._types`, `._urls`, `._main`, `sys`
+            - 📄 `week1\day1\.venv\Lib\site-packages\httpx\__version__.py` (Python)
+            - 📄 `week1\day1\.venv\Lib\site-packages\httpx\_api.py` (Python)
+              - *Imports:* `__future__`, `typing`, `contextlib`, `._client`, `._config`, `._models`, `._types`, `._urls`, `ssl  # pragma: no cover`
+              - *Exports:* `request`, `stream`, `get`, `options`, `head`, `post`, `put`, `patch`, `delete`
+            - 📄 `week1\day1\.venv\Lib\site-packages\httpx\_auth.py` (Python)
+              - *Imports:* `__future__`, `hashlib`, `os`, `re`, `time`, `typing`, `base64`, `urllib.request`, `._exceptions`, `._models`, `._utils`, `hashlib`, `netrc`
+              - *Exports:* `Auth`, `FunctionAuth`, `BasicAuth`, `NetRCAuth`, `DigestAuth`
+            - 📄 `week1\day1\.venv\Lib\site-packages\httpx\_client.py` (Python)
+              - *Imports:* `__future__`, `datetime`, `enum`, `logging`, `time`, `typing`, `warnings`, `contextlib`, `types`, `.__version__`, `._auth`, `._config`, `._decoders`, `._exceptions`, `._models`, `._status_codes`, `._transports.base`, `._transports.default`, `._types`, `._urls`, `._utils`, `ssl  # pragma: no cover`, `h2  # noqa`, `h2  # noqa`
+              - *Exports:* `UseClientDefault`, `ClientState`, `BoundSyncStream`, `BoundAsyncStream`, `BaseClient`, `Client`, `AsyncClient`
+            - 📄 `week1\day1\.venv\Lib\site-packages\httpx\_config.py` (Python)
+              - *Imports:* `__future__`, `os`, `typing`, `._models`, `._types`, `._urls`, `ssl  # pragma: no cover`, `ssl`, `warnings`, `certifi`
+              - *Exports:* `UnsetType`, `create_ssl_context`, `Timeout`, `Limits`, `Proxy`
+            - 📄 `week1\day1\.venv\Lib\site-packages\httpx\_content.py` (Python)
+              - *Imports:* `__future__`, `inspect`, `warnings`, `json`, `typing`, `urllib.parse`, `._exceptions`, `._multipart`, `._types`, `._utils`
+              - *Exports:* `ByteStream`, `IteratorByteStream`, `AsyncIteratorByteStream`, `UnattachedStream`, `encode_content`, `encode_urlencoded_data`, `encode_multipart_data`, `encode_text`, `encode_html`, `encode_json`, `encode_request`, `encode_response`
+            - 📄 `week1\day1\.venv\Lib\site-packages\httpx\_decoders.py` (Python)
+              - *Imports:* `__future__`, `codecs`, `io`, `typing`, `zlib`, `._exceptions`, `brotli`, `brotlicffi`, `zstandard`
+              - *Exports:* `ContentDecoder`, `IdentityDecoder`, `DeflateDecoder`, `GZipDecoder`, `BrotliDecoder`, `ZStandardDecoder`, `MultiDecoder`, `ByteChunker`, `TextChunker`, `TextDecoder`, `LineDecoder`
+            - 📄 `week1\day1\.venv\Lib\site-packages\httpx\_exceptions.py` (Python)
+              - *Imports:* `__future__`, `contextlib`, `typing`, `._models`
+              - *Exports:* `HTTPError`, `RequestError`, `TransportError`, `TimeoutException`, `ConnectTimeout`, `ReadTimeout`, `WriteTimeout`, `PoolTimeout`, `NetworkError`, `ReadError`, `WriteError`, `ConnectError`, `CloseError`, `ProxyError`, `UnsupportedProtocol`, `ProtocolError`, `LocalProtocolError`, `RemoteProtocolError`, `DecodingError`, `TooManyRedirects`, `HTTPStatusError`, `InvalidURL`, `CookieConflict`, `StreamError`, `StreamConsumed`, `StreamClosed`, `ResponseNotRead`, `RequestNotRead`, `request_context`
+            - 📄 `week1\day1\.venv\Lib\site-packages\httpx\_main.py` (Python)
+              - *Imports:* `__future__`, `functools`, `json`, `sys`, `typing`, `click`, `pygments.lexers`, `pygments.util`, `rich.console`, `rich.markup`, `rich.progress`, `rich.syntax`, `rich.table`, `._client`, `._exceptions`, `._models`, `._status_codes`, `httpcore  # pragma: no cover`
+              - *Exports:* `print_help`, `get_lexer_for_response`, `format_request_headers`, `format_response_headers`, `print_request_headers`, `print_response_headers`, `print_response`, `format_certificate`, `trace`, `download_response`, `validate_json`, `validate_auth`, `handle_help`, `main`
+            - 📄 `week1\day1\.venv\Lib\site-packages\httpx\_models.py` (Python)
+              - *Imports:* `__future__`, `codecs`, `datetime`, `email.message`, `json`, `re`, `typing`, `urllib.request`, `collections.abc`, `http.cookiejar`, `._content`, `._decoders`, `._exceptions`, `._multipart`, `._status_codes`, `._types`, `._urls`, `._utils`
+              - *Exports:* `Headers`, `Request`, `Response`, `Cookies`
+            - 📄 `week1\day1\.venv\Lib\site-packages\httpx\_multipart.py` (Python)
+              - *Imports:* `__future__`, `io`, `mimetypes`, `os`, `re`, `typing`, `pathlib`, `._types`, `._utils`
+              - *Exports:* `get_multipart_boundary_from_content_type`, `DataField`, `FileField`, `MultipartStream`
+            - 📄 `week1\day1\.venv\Lib\site-packages\httpx\_status_codes.py` (Python)
+              - *Imports:* `__future__`, `enum`
+              - *Exports:* `codes`
+            - 📄 `week1\day1\.venv\Lib\site-packages\httpx\_types.py` (Python)
+              - *Imports:* `http.cookiejar`, `typing`, `._auth`, `._config`, `._models`, `._urls`
+              - *Exports:* `SyncByteStream`, `AsyncByteStream`
+            - 📄 `week1\day1\.venv\Lib\site-packages\httpx\_urlparse.py` (Python)
+              - *Imports:* `__future__`, `ipaddress`, `re`, `typing`, `idna`, `._exceptions`
+              - *Exports:* `ParseResult`, `urlparse`, `encode_host`, `normalize_port`, `validate_path`, `normalize_path`, `PERCENT`, `percent_encoded`, `quote`
+            - 📄 `week1\day1\.venv\Lib\site-packages\httpx\_urls.py` (Python)
+              - *Imports:* `__future__`, `typing`, `urllib.parse`, `idna`, `._types`, `._urlparse`, `._utils`, `urllib.parse`, `collections`, `warnings`
+              - *Exports:* `URL`, `QueryParams`
+            - 📄 `week1\day1\.venv\Lib\site-packages\httpx\_utils.py` (Python)
+              - *Imports:* `__future__`, `ipaddress`, `os`, `re`, `typing`, `urllib.request`, `._types`, `._urls`, `._urls`
+              - *Exports:* `primitive_value_to_str`, `get_environment_proxies`, `to_bytes`, `to_str`, `to_bytes_or_str`, `unquote`, `peek_filelike_length`, `URLPattern`, `is_ipv4_hostname`, `is_ipv6_hostname`
+            - 📄 `week1\day1\.venv\Lib\site-packages\httpx\py.typed` (Unknown)
+          - 📁 `week1\day1\.venv\Lib\site-packages\httpx-0.29.0.dist-info/`
+            - 📁 `week1\day1\.venv\Lib\site-packages\httpx-0.29.0.dist-info\licenses/`
+              - 📄 `week1\day1\.venv\Lib\site-packages\httpx-0.29.0.dist-info\licenses\LICENSE.md` (Markdown)
+            - 📄 `week1\day1\.venv\Lib\site-packages\httpx-0.29.0.dist-info\entry_points.txt` (Unknown)
+            - 📄 `week1\day1\.venv\Lib\site-packages\httpx-0.29.0.dist-info\INSTALLER` (Unknown)
+            - 📄 `week1\day1\.venv\Lib\site-packages\httpx-0.29.0.dist-info\METADATA` (Unknown)
+            - 📄 `week1\day1\.venv\Lib\site-packages\httpx-0.29.0.dist-info\RECORD` (Unknown)
+            - 📄 `week1\day1\.venv\Lib\site-packages\httpx-0.29.0.dist-info\REQUESTED` (Unknown)
+            - 📄 `week1\day1\.venv\Lib\site-packages\httpx-0.29.0.dist-info\WHEEL` (Unknown)
+          - 📁 `week1\day1\.venv\Lib\site-packages\idna/`
+            - 📁 `week1\day1\.venv\Lib\site-packages\idna\__pycache__/`
+              - 📄 `week1\day1\.venv\Lib\site-packages\idna\__pycache__\__init__.cpython-314.pyc` (Unknown)
+              - 📄 `week1\day1\.venv\Lib\site-packages\idna\__pycache__\core.cpython-314.pyc` (Unknown)
+              - 📄 `week1\day1\.venv\Lib\site-packages\idna\__pycache__\idnadata.cpython-314.pyc` (Unknown)
+              - 📄 `week1\day1\.venv\Lib\site-packages\idna\__pycache__\intranges.cpython-314.pyc` (Unknown)
+              - 📄 `week1\day1\.venv\Lib\site-packages\idna\__pycache__\package_data.cpython-314.pyc` (Unknown)
+            - 📄 `week1\day1\.venv\Lib\site-packages\idna\__init__.py` (Python)
+              - *Imports:* `.core`, `.idnadata`, `.intranges`, `.package_data`
+            - 📄 `week1\day1\.venv\Lib\site-packages\idna\__main__.py` (Python)
+              - *Imports:* `sys`, `.cli`
+            - 📄 `week1\day1\.venv\Lib\site-packages\idna\cli.py` (Python)
+              - *Imports:* `__future__`, `argparse`, `sys`, `itertools`, `typing`, `.`, `.core`, `.package_data`, `collections.abc`
+              - *Exports:* `main`
+            - 📄 `week1\day1\.venv\Lib\site-packages\idna\codec.py` (Python)
+              - *Imports:* `__future__`, `codecs`, `typing`, `.core`
+              - *Exports:* `Codec`, `IncrementalEncoder`, `IncrementalDecoder`, `StreamWriter`, `StreamReader`, `search_function`
+            - 📄 `week1\day1\.venv\Lib\site-packages\idna\compat.py` (Python)
+              - *Imports:* `__future__`, `typing`, `.core`
+              - *Exports:* `ToASCII`, `ToUnicode`, `nameprep`
+            - 📄 `week1\day1\.venv\Lib\site-packages\idna\core.py` (Python)
+              - *Imports:* `__future__`, `bisect`, `re`, `unicodedata`, `warnings`, `typing`, `.`, `.intranges`, `.uts46data`
+              - *Exports:* `IDNAError`, `IDNABidiError`, `InvalidCodepoint`, `InvalidCodepointContext`, `valid_label_length`, `valid_string_length`, `check_bidi`, `check_initial_combiner`, `check_hyphen_ok`, `check_nfc`, `valid_contextj`, `valid_contexto`, `check_label`, `alabel`, `ulabel`, `uts46_remap`, `encode`, `decode`
+            - 📄 `week1\day1\.venv\Lib\site-packages\idna\idnadata.py` (Python)
+            - 📄 `week1\day1\.venv\Lib\site-packages\idna\intranges.py` (Python)
+              - *Imports:* `bisect`
+              - *Exports:* `intranges_from_list`, `intranges_contain`
+            - 📄 `week1\day1\.venv\Lib\site-packages\idna\package_data.py` (Python)
+            - 📄 `week1\day1\.venv\Lib\site-packages\idna\py.typed` (Unknown)
+            - 📄 `week1\day1\.venv\Lib\site-packages\idna\uts46data.py` (Python)
+              - *Imports:* `__future__`, `array`
+          - 📁 `week1\day1\.venv\Lib\site-packages\idna-3.21.dist-info/`
+            - 📁 `week1\day1\.venv\Lib\site-packages\idna-3.21.dist-info\licenses/`
+              - 📄 `week1\day1\.venv\Lib\site-packages\idna-3.21.dist-info\licenses\LICENSE.md` (Markdown)
+            - 📄 `week1\day1\.venv\Lib\site-packages\idna-3.21.dist-info\entry_points.txt` (Unknown)
+            - 📄 `week1\day1\.venv\Lib\site-packages\idna-3.21.dist-info\INSTALLER` (Unknown)
+            - 📄 `week1\day1\.venv\Lib\site-packages\idna-3.21.dist-info\METADATA` (Unknown)
+            - 📄 `week1\day1\.venv\Lib\site-packages\idna-3.21.dist-info\RECORD` (Unknown)
+            - 📄 `week1\day1\.venv\Lib\site-packages\idna-3.21.dist-info\REQUESTED` (Unknown)
+            - 📄 `week1\day1\.venv\Lib\site-packages\idna-3.21.dist-info\WHEEL` (Unknown)
+          - 📁 `week1\day1\.venv\Lib\site-packages\pydantic/`
+            - 📁 `week1\day1\.venv\Lib\site-packages\pydantic\__pycache__/`
+              - 📄 `week1\day1\.venv\Lib\site-packages\pydantic\__pycache__\__init__.cpython-314.pyc` (Unknown)
+              - 📄 `week1\day1\.venv\Lib\site-packages\pydantic\__pycache__\_migration.cpython-314.pyc` (Unknown)
+              - 📄 `week1\day1\.venv\Lib\site-packages\pydantic\__pycache__\aliases.cpython-314.pyc` (Unknown)
+              - 📄 `week1\day1\.venv\Lib\site-packages\pydantic\__pycache__\annotated_handlers.cpython-314.pyc` (Unknown)
+              - 📄 `week1\day1\.venv\Lib\site-packages\pydantic\__pycache__\config.cpython-314.pyc` (Unknown)
+              - 📄 `week1\day1\.venv\Lib\site-packages\pydantic\__pycache__\errors.cpython-314.pyc` (Unknown)
+              - 📄 `week1\day1\.venv\Lib\site-packages\pydantic\__pycache__\fields.cpython-314.pyc` (Unknown)
+              - 📄 `week1\day1\.venv\Lib\site-packages\pydantic\__pycache__\functional_validators.cpython-314.pyc` (Unknown)
+              - 📄 `week1\day1\.venv\Lib\site-packages\pydantic\__pycache__\json_schema.cpython-314.pyc` (Unknown)
+              - 📄 `week1\day1\.venv\Lib\site-packages\pydantic\__pycache__\main.cpython-314.pyc` (Unknown)
+              - 📄 `week1\day1\.venv\Lib\site-packages\pydantic\__pycache__\type_adapter.cpython-314.pyc` (Unknown)
+              - 📄 `week1\day1\.venv\Lib\site-packages\pydantic\__pycache__\types.cpython-314.pyc` (Unknown)
+              - 📄 `week1\day1\.venv\Lib\site-packages\pydantic\__pycache__\version.cpython-314.pyc` (Unknown)
+              - 📄 `week1\day1\.venv\Lib\site-packages\pydantic\__pycache__\warnings.cpython-314.pyc` (Unknown)
+            - 📁 `week1\day1\.venv\Lib\site-packages\pydantic\_internal/`
+              - 📁 `week1\day1\.venv\Lib\site-packages\pydantic\_internal\__pycache__/`
+                - 📄 `week1\day1\.venv\Lib\site-packages\pydantic\_internal\__pycache__\__init__.cpython-314.pyc` (Unknown)
+                - 📄 `week1\day1\.venv\Lib\site-packages\pydantic\_internal\__pycache__\_config.cpython-314.pyc` (Unknown)
+                - 📄 `week1\day1\.venv\Lib\site-packages\pydantic\_internal\__pycache__\_contextlib.cpython-314.pyc` (Unknown)
+                - 📄 `week1\day1\.venv\Lib\site-packages\pydantic\_internal\__pycache__\_core_metadata.cpython-314.pyc` (Unknown)
+                - 📄 `week1\day1\.venv\Lib\site-packages\pydantic\_internal\__pycache__\_core_utils.cpython-314.pyc` (Unknown)
+                - 📄 `week1\day1\.venv\Lib\site-packages\pydantic\_internal\__pycache__\_decorators.cpython-314.pyc` (Unknown)
+                - 📄 `week1\day1\.venv\Lib\site-packages\pydantic\_internal\__pycache__\_discriminated_union.cpython-314.pyc` (Unknown)
+                - 📄 `week1\day1\.venv\Lib\site-packages\pydantic\_internal\__pycache__\_docs_extraction.cpython-314.pyc` (Unknown)
+                - 📄 `week1\day1\.venv\Lib\site-packages\pydantic\_internal\__pycache__\_fields.cpython-314.pyc` (Unknown)
+                - 📄 `week1\day1\.venv\Lib\site-packages\pydantic\_internal\__pycache__\_forward_ref.cpython-314.pyc` (Unknown)
+                - 📄 `week1\day1\.venv\Lib\site-packages\pydantic\_internal\__pycache__\_generate_schema.cpython-314.pyc` (Unknown)
+                - 📄 `week1\day1\.venv\Lib\site-packages\pydantic\_internal\__pycache__\_generics.cpython-314.pyc` (Unknown)
+                - 📄 `week1\day1\.venv\Lib\site-packages\pydantic\_internal\__pycache__\_import_utils.cpython-314.pyc` (Unknown)
+                - 📄 `week1\day1\.venv\Lib\site-packages\pydantic\_internal\__pycache__\_known_annotated_metadata.cpython-314.pyc` (Unknown)
+                - 📄 `week1\day1\.venv\Lib\site-packages\pydantic\_internal\__pycache__\_mock_val_ser.cpython-314.pyc` (Unknown)
+                - 📄 `week1\day1\.venv\Lib\site-packages\pydantic\_internal\__pycache__\_model_construction.cpython-314.pyc` (Unknown)
+                - 📄 `week1\day1\.venv\Lib\site-packages\pydantic\_internal\__pycache__\_namespace_utils.cpython-314.pyc` (Unknown)
+                - 📄 `week1\day1\.venv\Lib\site-packages\pydantic\_internal\__pycache__\_repr.cpython-314.pyc` (Unknown)
+                - 📄 `week1\day1\.venv\Lib\site-packages\pydantic\_internal\__pycache__\_schema_gather.cpython-314.pyc` (Unknown)
+                - 📄 `week1\day1\.venv\Lib\site-packages\pydantic\_internal\__pycache__\_schema_generation_shared.cpython-314.pyc` (Unknown)
+                - 📄 `week1\day1\.venv\Lib\site-packages\pydantic\_internal\__pycache__\_serializers.cpython-314.pyc` (Unknown)
+                - 📄 `week1\day1\.venv\Lib\site-packages\pydantic\_internal\__pycache__\_signature.cpython-314.pyc` (Unknown)
+                - 📄 `week1\day1\.venv\Lib\site-packages\pydantic\_internal\__pycache__\_type_refs.cpython-314.pyc` (Unknown)
+                - 📄 `week1\day1\.venv\Lib\site-packages\pydantic\_internal\__pycache__\_typing_extra.cpython-314.pyc` (Unknown)
+                - 📄 `week1\day1\.venv\Lib\site-packages\pydantic\_internal\__pycache__\_utils.cpython-314.pyc` (Unknown)
+                - 📄 `week1\day1\.venv\Lib\site-packages\pydantic\_internal\__pycache__\_validators.cpython-314.pyc` (Unknown)
+              - 📄 `week1\day1\.venv\Lib\site-packages\pydantic\_internal\__init__.py` (Python)
+              - 📄 `week1\day1\.venv\Lib\site-packages\pydantic\_internal\_config.py` (Python)
+                - *Imports:* `__future__`, `warnings`, `collections.abc`, `re`, `typing`, `pydantic_core`, `typing_extensions`, `..aliases`, `..config`, `..errors`, `..warnings`, `._contextlib`, `.._internal._schema_generation_shared`, `..fields`
+                - *Exports:* `ConfigWrapper`, `ConfigWrapperStack`, `prepare_config`, `check_deprecated`
+              - 📄 `week1\day1\.venv\Lib\site-packages\pydantic\_internal\_contextlib.py` (Python)
+                - *Imports:* `__future__`, `collections.abc`, `functools`, `types`, `typing`
+                - *Exports:* `contextmanager`
+              - 📄 `week1\day1\.venv\Lib\site-packages\pydantic\_internal\_core_metadata.py` (Python)
+                - *Imports:* `__future__`, `typing`, `warnings`, `..config`, `._schema_generation_shared`, `..json_schema`
+                - *Exports:* `CoreMetadata`, `update_core_metadata`
+              - 📄 `week1\day1\.venv\Lib\site-packages\pydantic\_internal\_core_utils.py` (Python)
+                - *Imports:* `__future__`, `inspect`, `collections.abc`, `typing`, `pydantic_core`, `rich.console`, `rich.pretty`, `pydantic`, `pydantic.dataclasses`
+                - *Exports:* `is_core_schema`, `is_core_schema_field`, `is_function_with_inner_schema`, `as_ser_schema`, `is_list_like_schema_with_items_schema`, `get_ref`, `pretty_print_core_schema`
+              - 📄 `week1\day1\.venv\Lib\site-packages\pydantic\_internal\_dataclasses.py` (Python)
+                - *Imports:* `__future__`, `copy`, `dataclasses`, `sys`, `warnings`, `collections.abc`, `functools`, `typing`, `pydantic_core`, `typing_extensions`, `..errors`, `..fields`, `..plugin._schema_validator`, `..warnings`, `.`, `._contextlib`, `._fields`, `._generate_schema`, `._generics`, `._mock_val_ser`, `._namespace_utils`, `._signature`, `._utils`, `_typeshed`, `..config`, `dataclasses`, `pydantic`, `pydantic.dataclasses`
+                - *Exports:* `set_dataclass_fields`, `complete_dataclass`, `is_stdlib_dataclass`, `as_dataclass_field`, `patch_base_fields`
+              - 📄 `week1\day1\.venv\Lib\site-packages\pydantic\_internal\_decorators_v1.py` (Python)
+                - *Imports:* `__future__`, `inspect`, `typing`, `pydantic_core`, `typing_extensions`, `..errors`, `._utils`
+                - *Exports:* `V1OnlyValueValidator`, `V1ValidatorWithValues`, `V1ValidatorWithValuesKwOnly`, `V1ValidatorWithKwargs`, `V1ValidatorWithValuesAndKwargs`, `can_be_keyword`, `make_generic_v1_field_validator`, `V1RootValidatorFunction`, `V2CoreBeforeRootValidator`, `V2CoreAfterRootValidator`, `make_v1_generic_root_validator`
+              - 📄 `week1\day1\.venv\Lib\site-packages\pydantic\_internal\_decorators.py` (Python)
+                - *Imports:* `__future__`, `types`, `collections`, `collections.abc`, `copy`, `dataclasses`, `functools`, `inspect`, `itertools`, `typing`, `pydantic_core`, `typing_extensions`, `..errors`, `.`, `._namespace_utils`, `._typing_extra`, `._utils`, `..fields`, `..functional_validators`, `._config`, `..fields`, `..fields`
+                - *Exports:* `ValidatorDecoratorInfo`, `FieldValidatorDecoratorInfo`, `RootValidatorDecoratorInfo`, `FieldSerializerDecoratorInfo`, `ModelSerializerDecoratorInfo`, `ModelValidatorDecoratorInfo`, `PydanticDescriptorProxy`, `Decorator`, `get_bases`, `mro`, `mro_for_bases`, `get_attribute_from_bases`, `get_attribute_from_base_dicts`, `DecoratorInfos`, `inspect_validator`, `inspect_field_serializer`, `inspect_annotated_serializer`, `inspect_model_serializer`, `is_instance_method_from_sig`, `ensure_classmethod_based_on_signature`, `unwrap_wrapped_function`, `get_callable_return_type`, `count_positional_required_params`, `ensure_property`
+              - 📄 `week1\day1\.venv\Lib\site-packages\pydantic\_internal\_discriminated_union.py` (Python)
+                - *Imports:* `__future__`, `typing`, `pydantic_core`, `..errors`, `.`, `._core_utils`, `..types`, `._core_metadata`, `..types`
+                - *Exports:* `MissingDefinitionForUnionRef`, `set_discriminator_in_metadata`, `apply_discriminator`
+              - 📄 `week1\day1\.venv\Lib\site-packages\pydantic\_internal\_docs_extraction.py` (Python)
+                - *Imports:* `__future__`, `ast`, `inspect`, `sys`, `textwrap`, `typing`
+                - *Exports:* `DocstringVisitor`, `extract_docstrings_from_cls`
+              - 📄 `week1\day1\.venv\Lib\site-packages\pydantic\_internal\_fields.py` (Python)
+                - *Imports:* `__future__`, `dataclasses`, `warnings`, `collections.abc`, `functools`, `inspect`, `re`, `typing`, `pydantic_core`, `typing_extensions`, `typing_inspection`, `typing_inspection.introspection`, `pydantic`, `pydantic.errors`, `..aliases`, `.`, `._config`, `._docs_extraction`, `._import_utils`, `._namespace_utils`, `._repr`, `._utils`, `annotated_types`, `..fields`, `..main`, `._dataclasses`, `._decorators`, `annotated_types`, `..fields`
+                - *Exports:* `PydanticMetadata`, `PydanticExtraInfo`, `ModelNamespaceInfo`, `pydantic_general_metadata`, `update_field_from_config`, `collect_model_fields`, `rebuild_model_fields`, `collect_dataclass_fields`, `rebuild_dataclass_fields`, `is_valid_field_name`, `is_valid_privateattr_name`, `takes_validated_data_argument`, `resolve_default_value`
+              - 📄 `week1\day1\.venv\Lib\site-packages\pydantic\_internal\_forward_ref.py` (Python)
+                - *Imports:* `__future__`, `dataclasses`, `typing`
+                - *Exports:* `PydanticRecursiveRef`
+              - 📄 `week1\day1\.venv\Lib\site-packages\pydantic\_internal\_generate_schema.py` (Python)
+                - *Imports:* `__future__`, `collections.abc`, `dataclasses`, `datetime`, `inspect`, `os`, `pathlib`, `re`, `sys`, `typing`, `warnings`, `collections.abc`, `copy`, `decimal`, `enum`, `fractions`, `functools`, `inspect`, `ipaddress`, `itertools`, `operator`, `types`, `typing`, `uuid`, `zoneinfo`, `typing_extensions`, `pydantic_core`, `typing_extensions`, `typing_inspection`, `typing_inspection.introspection`, `..aliases`, `..annotated_handlers`, `..config`, `..errors`, `..functional_validators`, `..json_schema`, `..version`, `..warnings`, `.`, `._config`, `._contextlib`, `._core_metadata`, `._core_utils`, `._decorators`, `._docs_extraction`, `._fields`, `._forward_ref`, `._generics`, `._import_utils`, `._mock_val_ser`, `._namespace_utils`, `._schema_gather`, `._schema_generation_shared`, `._utils`, `..fields`, `..main`, `..types`, `._dataclasses`, `._schema_generation_shared`, `builtins`, `._validators`, `._validators`, `pydantic.v1`, `._validators`, `._serializers`, `._validators`, `.`, `..dataclasses`
+                - *Exports:* `check_validator_fields_against_field_name`, `check_decorator_fields_exist`, `filter_field_decorator_info_by_field`, `apply_each_item_validators`, `InvalidSchemaError`, `GenerateSchema`, `apply_validators`, `apply_model_validators`, `wrap_default`, `resolve_original_schema`
+              - 📄 `week1\day1\.venv\Lib\site-packages\pydantic\_internal\_generics.py` (Python)
+                - *Imports:* `__future__`, `operator`, `sys`, `types`, `typing`, `collections`, `collections.abc`, `contextvars`, `functools`, `itertools`, `types`, `typing`, `weakref`, `typing_extensions`, `typing_inspection`, `typing_inspection.introspection`, `.`, `._contextlib`, `._forward_ref`, `._utils`, `..main`, `pydantic._internal._generics`
+                - *Exports:* `LimitedDict`, `PydanticGenericMetadata`, `create_generic_submodel`, `iter_contained_typevars`, `get_args`, `get_origin`, `get_standard_typevars_map`, `get_model_typevars_map`, `replace_types`, `map_generic_model_arguments`, `generic_recursion_self_type`, `recursively_defined_type_refs`, `get_cached_generic_type_early`, `get_cached_generic_type_late`, `set_cached_generic_type`
+              - 📄 `week1\day1\.venv\Lib\site-packages\pydantic\_internal\_git.py` (Python)
+                - *Imports:* `__future__`, `subprocess`, `pathlib`
+                - *Exports:* `is_git_repo`, `have_git`, `git_revision`
+              - 📄 `week1\day1\.venv\Lib\site-packages\pydantic\_internal\_import_utils.py` (Python)
+                - *Imports:* `functools`, `typing`, `pydantic`, `pydantic.fields`, `pydantic`, `pydantic.fields`
+                - *Exports:* `import_cached_base_model`, `import_cached_field_info`
+              - 📄 `week1\day1\.venv\Lib\site-packages\pydantic\_internal\_known_annotated_metadata.py` (Python)
+                - *Imports:* `__future__`, `collections`, `collections.abc`, `copy`, `functools`, `typing`, `pydantic_core`, `pydantic_core`, `._fields`, `._import_utils`, `annotated_types`, `pydantic._internal._known_annotated_metadata`, `annotated_types`, `annotated_types`, `._validators`, `annotated_types`, `pydantic._internal._known_annotated_metadata`
+                - *Exports:* `as_jsonable_value`, `expand_grouped_metadata`, `apply_known_metadata`, `collect_known_metadata`, `check_metadata`
+              - 📄 `week1\day1\.venv\Lib\site-packages\pydantic\_internal\_mock_val_ser.py` (Python)
+                - *Imports:* `__future__`, `collections.abc`, `typing`, `pydantic_core`, `..errors`, `..plugin._schema_validator`, `..dataclasses`, `..main`, `..type_adapter`, `..dataclasses`
+                - *Exports:* `AttemptRebuild`, `MockCoreSchema`, `MockValSer`, `set_type_adapter_mocks`, `set_model_mocks`, `set_dataclass_mocks`
+              - 📄 `week1\day1\.venv\Lib\site-packages\pydantic\_internal\_model_construction.py` (Python)
+                - *Imports:* `__future__`, `operator`, `sys`, `typing`, `warnings`, `weakref`, `abc`, `collections.abc`, `functools`, `types`, `typing`, `pydantic_core`, `typing_extensions`, `..errors`, `..plugin._schema_validator`, `..warnings`, `._config`, `._decorators`, `._fields`, `._generate_schema`, `._generics`, `._import_utils`, `._mock_val_ser`, `._namespace_utils`, `._signature`, `._typing_extra`, `._utils`, `..fields`, `..fields`, `..fields`, `..main`, `._fields`, `..root_model`, `..fields`, `..fields`
+                - *Exports:* `NoInitField`, `ModelMetaclass`, `init_private_attributes`, `get_model_post_init`, `inspect_namespace`, `set_default_hash_func`, `make_hash_func`, `set_model_fields`, `complete_model_class`, `set_deprecated_descriptors`, `build_lenient_weakvaluedict`, `unpack_lenient_weakvaluedict`, `default_ignored_types`
+              - 📄 `week1\day1\.venv\Lib\site-packages\pydantic\_internal\_namespace_utils.py` (Python)
+                - *Imports:* `__future__`, `sys`, `collections.abc`, `functools`, `types`, `typing`, `typing_extensions`, `._contextlib`, `pydantic`
+                - *Exports:* `NamespacesTuple`, `get_module_ns_of`, `LazyLocalNamespace`, `ns_for_function`, `NsResolver`
+              - 📄 `week1\day1\.venv\Lib\site-packages\pydantic\_internal\_repr.py` (Python)
+                - *Imports:* `__future__`, `types`, `collections.abc`, `typing`, `typing_extensions`, `typing_inspection`, `typing_inspection.introspection`, `.`
+                - *Exports:* `PlainRepr`, `Representation`, `display_as_type`
+              - 📄 `week1\day1\.venv\Lib\site-packages\pydantic\_internal\_schema_gather.py` (Python)
+                - *Imports:* `__future__`, `typing`, `pydantic_core._pydantic_core`, `pydantic_core.core_schema`
+                - *Exports:* `GatherResult`, `gather_schemas_for_cleaning`
+              - 📄 `week1\day1\.venv\Lib\site-packages\pydantic\_internal\_schema_generation_shared.py` (Python)
+                - *Imports:* `__future__`, `collections.abc`, `typing`, `pydantic_core`, `..annotated_handlers`, `..json_schema`, `._core_utils`, `._generate_schema`, `._namespace_utils`
+                - *Exports:* `GenerateJsonSchemaHandler`, `CallbackGetCoreSchemaHandler`
+              - 📄 `week1\day1\.venv\Lib\site-packages\pydantic\_internal\_serializers.py` (Python)
+                - *Imports:* `__future__`, `collections`, `collections.abc`, `typing`, `typing`, `pydantic_core`, `._typing_extra`
+                - *Exports:* `serialize_sequence_via_list`
+              - 📄 `week1\day1\.venv\Lib\site-packages\pydantic\_internal\_signature.py` (Python)
+                - *Imports:* `__future__`, `dataclasses`, `collections.abc`, `inspect`, `typing`, `pydantic_core`, `._typing_extra`, `._utils`, `..config`, `..fields`, `..fields`, `itertools`
+                - *Exports:* `generate_pydantic_signature`
+              - 📄 `week1\day1\.venv\Lib\site-packages\pydantic\_internal\_type_refs.py` (Python)
+                - *Imports:* `__future__`, `sys`, `enum`, `typing`, `typing_extensions`, `.`, `._import_utils`, `._utils`, `pydantic`
+                - *Exports:* `model_type_ref`, `class_type_ref`, `any_class_type_ref`, `any_type_ref`, `enum_type_ref`, `type_alias_type_ref`
+              - 📄 `week1\day1\.venv\Lib\site-packages\pydantic\_internal\_typing_extra.py` (Python)
+                - *Imports:* `__future__`, `re`, `sys`, `types`, `typing`, `collections.abc`, `functools`, `inspect`, `types`, `typing`, `typing_extensions`, `typing_extensions`, `typing_inspection`, `typing_inspection.introspection`, `pydantic.version`, `._namespace_utils`, `annotationlib`, `pydantic`, `pydantic.fields`, `._utils`, `typing`, `annotationlib`
+                - *Exports:* `is_annotated`, `annotated_type`, `unpack_type`, `is_classvar_annotation`, `is_namedtuple`, `is_generic_alias`, `parent_frame_namespace`, `safe_get_annotations`, `get_model_type_hints`, `get_cls_type_hints`, `try_eval_type`, `eval_type`, `eval_type_lenient`, `signature_no_eval`, `get_function_type_hints`
+              - 📄 `week1\day1\.venv\Lib\site-packages\pydantic\_internal\_utils.py` (Python)
+                - *Imports:* `__future__`, `dataclasses`, `keyword`, `warnings`, `weakref`, `collections`, `collections.abc`, `collections.abc`, `copy`, `functools`, `inspect`, `itertools`, `types`, `typing`, `pydantic_core`, `typing_extensions`, `pydantic`, `.`, `._import_utils`, `..main`
+                - *Exports:* `can_be_positional`, `sequence_like`, `lenient_isinstance`, `lenient_issubclass`, `is_model_class`, `is_valid_identifier`, `deep_update`, `update_not_none`, `unique_list`, `ValueItems`, `smart_deepcopy`, `all_identical`, `get_first_not_none`, `SafeGetItemProxy`, `deprecated_instance_property`
+              - 📄 `week1\day1\.venv\Lib\site-packages\pydantic\_internal\_validate_call.py` (Python)
+                - *Imports:* `__future__`, `functools`, `inspect`, `collections.abc`, `functools`, `typing`, `pydantic_core`, `..config`, `..plugin._schema_validator`, `._config`, `._generate_schema`, `._namespace_utils`, `._typing_extra`
+                - *Exports:* `extract_function_name`, `extract_function_qualname`, `update_wrapper_attributes`, `ValidateCallWrapper`
+              - 📄 `week1\day1\.venv\Lib\site-packages\pydantic\_internal\_validators.py` (Python)
+                - *Imports:* `__future__`, `collections.abc`, `math`, `re`, `sys`, `typing`, `collections.abc`, `decimal`, `ipaddress`, `typing`, `zoneinfo`, `pydantic_core`, `typing_extensions`, `typing_inspection`, `pydantic._internal._import_utils`, `pydantic._internal._typing_extra`, `pydantic.errors`, `importlib`
+                - *Exports:* `sequence_validator`, `import_string`, `pattern_either_validator`, `pattern_str_validator`, `pattern_bytes_validator`, `compile_pattern`, `ip_v4_address_validator`, `ip_v6_address_validator`, `ip_v4_network_validator`, `ip_v6_network_validator`, `ip_v4_interface_validator`, `ip_v6_interface_validator`, `forbid_inf_nan_check`, `greater_than_validator`, `greater_than_or_equal_validator`, `less_than_validator`, `less_than_or_equal_validator`, `multiple_of_validator`, `min_length_validator`, `max_length_validator`, `max_digits_validator`, `decimal_places_validator`, `defaultdict_validator`, `get_defaultdict_default_default_factory`, `validate_str_is_valid_iana_tz`
+            - 📁 `week1\day1\.venv\Lib\site-packages\pydantic\deprecated/`
+              - 📄 `week1\day1\.venv\Lib\site-packages\pydantic\deprecated\__init__.py` (Python)
+              - 📄 `week1\day1\.venv\Lib\site-packages\pydantic\deprecated\class_validators.py` (Python)
+                - *Imports:* `__future__`, `collections.abc`, `functools`, `types`, `typing`, `warnings`, `typing_extensions`, `.._internal`, `..errors`, `..warnings`
+                - *Exports:* `validator`, `root_validator`, `root_validator`, `root_validator`, `root_validator`
+              - 📄 `week1\day1\.venv\Lib\site-packages\pydantic\deprecated\config.py` (Python)
+                - *Imports:* `__future__`, `warnings`, `typing`, `typing_extensions`, `.._internal`, `..warnings`
+                - *Exports:* `BaseConfig`, `Extra`
+              - 📄 `week1\day1\.venv\Lib\site-packages\pydantic\deprecated\copy_internals.py` (Python)
+                - *Imports:* `__future__`, `typing`, `copy`, `enum`, `typing`, `typing_extensions`, `.._internal`, `..`, `.._internal._utils`, `..`
+              - 📄 `week1\day1\.venv\Lib\site-packages\pydantic\deprecated\decorator.py` (Python)
+                - *Imports:* `warnings`, `collections.abc`, `functools`, `typing`, `typing_extensions`, `.._internal`, `..alias_generators`, `..errors`, `..functional_validators`, `..main`, `..warnings`, `inspect`
+                - *Exports:* `validate_arguments`, `validate_arguments`, `validate_arguments`, `ValidatedFunction`
+              - 📄 `week1\day1\.venv\Lib\site-packages\pydantic\deprecated\json.py` (Python)
+                - *Imports:* `datetime`, `warnings`, `collections`, `collections.abc`, `decimal`, `enum`, `ipaddress`, `pathlib`, `re`, `types`, `typing`, `uuid`, `typing_extensions`, `.._internal._import_utils`, `..color`, `..networks`, `..types`, `..warnings`, `dataclasses`
+                - *Exports:* `isoformat`, `decimal_encoder`, `pydantic_encoder`, `custom_pydantic_encoder`, `timedelta_isoformat`
+              - 📄 `week1\day1\.venv\Lib\site-packages\pydantic\deprecated\parse.py` (Python)
+                - *Imports:* `__future__`, `json`, `pickle`, `warnings`, `collections.abc`, `enum`, `pathlib`, `typing`, `typing_extensions`, `..warnings`
+                - *Exports:* `Protocol`, `load_str_bytes`, `load_file`
+              - 📄 `week1\day1\.venv\Lib\site-packages\pydantic\deprecated\tools.py` (Python)
+                - *Imports:* `__future__`, `json`, `warnings`, `collections.abc`, `typing`, `typing_extensions`, `..json_schema`, `..type_adapter`, `..warnings`
+                - *Exports:* `parse_obj_as`, `schema_of`, `schema_json_of`
+            - 📁 `week1\day1\.venv\Lib\site-packages\pydantic\experimental/`
+              - 📄 `week1\day1\.venv\Lib\site-packages\pydantic\experimental\__init__.py` (Python)
+              - 📄 `week1\day1\.venv\Lib\site-packages\pydantic\experimental\arguments_schema.py` (Python)
+                - *Imports:* `__future__`, `collections.abc`, `typing`, `pydantic_core`, `pydantic`, `pydantic._internal`
+                - *Exports:* `generate_arguments_schema`
+              - 📄 `week1\day1\.venv\Lib\site-packages\pydantic\experimental\missing_sentinel.py` (Python)
+                - *Imports:* `warnings`, `typing`, `..warnings`, `pydantic_core`, `pydantic_core`
+              - 📄 `week1\day1\.venv\Lib\site-packages\pydantic\experimental\pipeline.py` (Python)
+                - *Imports:* `__future__`, `datetime`, `operator`, `re`, `collections`, `collections.abc`, `dataclasses`, `functools`, `re`, `types`, `typing`, `annotated_types`, `typing_extensions`, `pydantic`, `pydantic_core`, `pydantic_core`, `pydantic`
+            - 📁 `week1\day1\.venv\Lib\site-packages\pydantic\plugin/`
+              - 📁 `week1\day1\.venv\Lib\site-packages\pydantic\plugin\__pycache__/`
+                - 📄 `week1\day1\.venv\Lib\site-packages\pydantic\plugin\__pycache__\__init__.cpython-314.pyc` (Unknown)
+                - 📄 `week1\day1\.venv\Lib\site-packages\pydantic\plugin\__pycache__\_loader.cpython-314.pyc` (Unknown)
+                - 📄 `week1\day1\.venv\Lib\site-packages\pydantic\plugin\__pycache__\_schema_validator.cpython-314.pyc` (Unknown)
+              - 📄 `week1\day1\.venv\Lib\site-packages\pydantic\plugin\__init__.py` (Python)
+                - *Imports:* `__future__`, `collections.abc`, `typing`, `pydantic_core`, `typing_extensions`, `pydantic.config`
+                - *Exports:* `SchemaTypePath`, `PydanticPluginProtocol`, `BaseValidateHandlerProtocol`, `ValidatePythonHandlerProtocol`, `ValidateJsonHandlerProtocol`, `ValidateStringsHandlerProtocol`
+              - 📄 `week1\day1\.venv\Lib\site-packages\pydantic\plugin\_loader.py` (Python)
+                - *Imports:* `__future__`, `os`, `warnings`, `collections.abc`, `importlib.metadata`, `typing`, `.`
+                - *Exports:* `get_plugins`
+              - 📄 `week1\day1\.venv\Lib\site-packages\pydantic\plugin\_schema_validator.py` (Python)
+                - *Imports:* `__future__`, `functools`, `collections.abc`, `typing`, `pydantic_core`, `typing_extensions`, `.`, `.`, `._loader`
+                - *Exports:* `create_schema_validator`, `PluggableSchemaValidator`, `build_wrapper`, `filter_handlers`
+            - 📁 `week1\day1\.venv\Lib\site-packages\pydantic\v1/`
+              - 📄 `week1\day1\.venv\Lib\site-packages\pydantic\v1\__init__.py` (Python)
+                - *Imports:* `pydantic.v1`, `pydantic.v1.annotated_types`, `pydantic.v1.class_validators`, `pydantic.v1.config`, `pydantic.v1.decorator`, `pydantic.v1.env_settings`, `pydantic.v1.error_wrappers`, `pydantic.v1.errors`, `pydantic.v1.fields`, `pydantic.v1.main`, `pydantic.v1.networks`, `pydantic.v1.parse`, `pydantic.v1.tools`, `pydantic.v1.types`, `pydantic.v1.version`
+              - 📄 `week1\day1\.venv\Lib\site-packages\pydantic\v1\_hypothesis_plugin.py` (Python)
+                - *Imports:* `contextlib`, `datetime`, `ipaddress`, `json`, `math`, `fractions`, `typing`, `hypothesis.strategies`, `pydantic`, `pydantic.color`, `pydantic.types`, `pydantic.v1.utils`, `email_validator`
+                - *Exports:* `add_luhn_digit`, `resolves`, `resolve_json`, `resolve_conbytes`, `resolve_condecimal`, `resolve_confloat`, `resolve_conint`, `resolve_condate`, `resolve_constr`
+              - 📄 `week1\day1\.venv\Lib\site-packages\pydantic\v1\annotated_types.py` (Python)
+                - *Imports:* `sys`, `typing`, `pydantic.v1.fields`, `pydantic.v1.main`, `pydantic.v1.typing`, `typing_extensions`
+                - *Exports:* `create_model_from_typeddict`, `create_model_from_namedtuple`
+              - 📄 `week1\day1\.venv\Lib\site-packages\pydantic\v1\class_validators.py` (Python)
+                - *Imports:* `warnings`, `collections`, `functools`, `itertools`, `types`, `typing`, `pydantic.v1.errors`, `pydantic.v1.typing`, `pydantic.v1.utils`, `pydantic.v1.typing`, `inspect`, `pydantic.v1.config`, `pydantic.v1.fields`, `pydantic.v1.types`, `inspect`, `inspect`
+                - *Exports:* `Validator`, `validator`, `root_validator`, `root_validator`, `root_validator`, `ValidatorGroup`, `extract_validators`, `extract_root_validators`, `inherit_validators`, `make_generic_validator`, `prep_validators`, `gather_all_validators`
+              - 📄 `week1\day1\.venv\Lib\site-packages\pydantic\v1\color.py` (Python)
+                - *Imports:* `math`, `re`, `colorsys`, `typing`, `pydantic.v1.errors`, `pydantic.v1.utils`, `pydantic.v1.typing`
+                - *Exports:* `RGBA`, `Color`, `parse_tuple`, `parse_str`, `ints_to_rgba`, `parse_color_value`, `parse_float_alpha`, `parse_hsl`, `float_to_255`
+              - 📄 `week1\day1\.venv\Lib\site-packages\pydantic\v1\config.py` (Python)
+                - *Imports:* `json`, `enum`, `typing`, `typing_extensions`, `pydantic.v1.typing`, `pydantic.v1.utils`, `pydantic.v1.version`, `typing`, `pydantic.v1.fields`, `pydantic.v1.main`, `typing_extensions`
+                - *Exports:* `Extra`, `BaseConfig`, `get_config`, `inherit_config`, `prepare_config`
+              - 📄 `week1\day1\.venv\Lib\site-packages\pydantic\v1\dataclasses.py` (Python)
+                - *Imports:* `copy`, `dataclasses`, `sys`, `contextlib`, `functools`, `functools`, `typing`, `typing_extensions`, `pydantic.v1.class_validators`, `pydantic.v1.config`, `pydantic.v1.error_wrappers`, `pydantic.v1.errors`, `pydantic.v1.fields`, `pydantic.v1.main`, `pydantic.v1.utils`, `pydantic.v1.main`, `pydantic.v1.typing`
+                - *Exports:* `M`, `dataclass`, `set_validation`, `DataclassProxy`, `create_pydantic_model_from_dataclass`, `is_builtin_dataclass`, `make_dataclass_validator`
+              - 📄 `week1\day1\.venv\Lib\site-packages\pydantic\v1\datetime_parse.py` (Python)
+                - *Imports:* `re`, `datetime`, `typing`, `pydantic.v1`
+                - *Exports:* `get_numeric`, `from_unix_seconds`, `parse_date`, `parse_time`, `parse_datetime`, `parse_duration`
+              - 📄 `week1\day1\.venv\Lib\site-packages\pydantic\v1\decorator.py` (Python)
+                - *Imports:* `functools`, `typing`, `pydantic.v1`, `pydantic.v1.config`, `pydantic.v1.errors`, `pydantic.v1.main`, `pydantic.v1.typing`, `pydantic.v1.utils`, `pydantic.v1.typing`, `inspect`
+                - *Exports:* `validate_arguments`, `validate_arguments`, `validate_arguments`, `ValidatedFunction`
+              - 📄 `week1\day1\.venv\Lib\site-packages\pydantic\v1\env_settings.py` (Python)
+                - *Imports:* `os`, `warnings`, `pathlib`, `typing`, `pydantic.v1.config`, `pydantic.v1.fields`, `pydantic.v1.main`, `pydantic.v1.types`, `pydantic.v1.typing`, `pydantic.v1.utils`, `dotenv`
+                - *Exports:* `SettingsError`, `BaseSettings`, `InitSettingsSource`, `EnvSettingsSource`, `SecretsSettingsSource`, `read_env_file`, `find_case_path`
+              - 📄 `week1\day1\.venv\Lib\site-packages\pydantic\v1\error_wrappers.py` (Python)
+                - *Imports:* `json`, `typing`, `pydantic.v1.json`, `pydantic.v1.utils`, `typing_extensions`, `pydantic.v1.config`, `pydantic.v1.types`, `pydantic.v1.typing`
+                - *Exports:* `ErrorWrapper`, `ValidationError`, `display_errors`, `flatten_errors`, `error_dict`, `get_exc_type`
+              - 📄 `week1\day1\.venv\Lib\site-packages\pydantic\v1\errors.py` (Python)
+                - *Imports:* `decimal`, `pathlib`, `typing`, `pydantic.v1.typing`, `pydantic.v1.typing`
+                - *Exports:* `cls_kwargs`, `PydanticErrorMixin`, `PydanticTypeError`, `PydanticValueError`, `ConfigError`, `MissingError`, `ExtraError`, `NoneIsNotAllowedError`, `NoneIsAllowedError`, `WrongConstantError`, `NotNoneError`, `BoolError`, `BytesError`, `DictError`, `EmailError`, `UrlError`, `UrlSchemeError`, `UrlSchemePermittedError`, `UrlUserInfoError`, `UrlHostError`, `UrlHostTldError`, `UrlPortError`, `UrlExtraError`, `EnumMemberError`, `IntegerError`, `FloatError`, `PathError`, `PathNotExistsError`, `PathNotAFileError`, `PathNotADirectoryError`, `PyObjectError`, `SequenceError`, `IterableError`, `ListError`, `SetError`, `FrozenSetError`, `DequeError`, `TupleError`, `TupleLengthError`, `ListMinLengthError`, `ListMaxLengthError`, `ListUniqueItemsError`, `SetMinLengthError`, `SetMaxLengthError`, `FrozenSetMinLengthError`, `FrozenSetMaxLengthError`, `AnyStrMinLengthError`, `AnyStrMaxLengthError`, `StrError`, `StrRegexError`, `NumberNotGtError`, `NumberNotGeError`, `NumberNotLtError`, `NumberNotLeError`, `NumberNotFiniteError`, `NumberNotMultipleError`, `DecimalError`, `DecimalIsNotFiniteError`, `DecimalMaxDigitsError`, `DecimalMaxPlacesError`, `DecimalWholeDigitsError`, `DateTimeError`, `DateError`, `DateNotInThePastError`, `DateNotInTheFutureError`, `TimeError`, `DurationError`, `HashableError`, `UUIDError`, `UUIDVersionError`, `ArbitraryTypeError`, `ClassError`, `SubclassError`, `JsonError`, `JsonTypeError`, `PatternError`, `DataclassTypeError`, `CallableError`, `EnumError`, `IntEnumError`, `IPvAnyAddressError`, `IPvAnyInterfaceError`, `IPvAnyNetworkError`, `IPv4AddressError`, `IPv6AddressError`, `IPv4NetworkError`, `IPv6NetworkError`, `IPv4InterfaceError`, `IPv6InterfaceError`, `ColorError`, `StrictBoolError`, `NotDigitError`, `LuhnValidationError`, `InvalidLengthForBrand`, `InvalidByteSize`, `InvalidByteSizeUnit`, `MissingDiscriminator`, `InvalidDiscriminator`
+              - 📄 `week1\day1\.venv\Lib\site-packages\pydantic\v1\fields.py` (Python)
+                - *Imports:* `copy`, `re`, `collections`, `collections.abc`, `typing`, `typing_extensions`, `pydantic.v1`, `pydantic.v1.class_validators`, `pydantic.v1.error_wrappers`, `pydantic.v1.errors`, `pydantic.v1.types`, `pydantic.v1.typing`, `pydantic.v1.utils`, `pydantic.v1.validators`, `pydantic.v1.class_validators`, `pydantic.v1.config`, `pydantic.v1.error_wrappers`, `pydantic.v1.types`, `pydantic.v1.typing`, `pydantic.v1.schema`, `pydantic.v1.main`
+                - *Exports:* `UndefinedType`, `FieldInfo`, `Field`, `ModelField`, `ModelPrivateAttr`, `PrivateAttr`, `DeferredType`, `is_finalvar_with_default_val`
+              - 📄 `week1\day1\.venv\Lib\site-packages\pydantic\v1\generics.py` (Python)
+                - *Imports:* `functools`, `operator`, `sys`, `types`, `typing`, `typing`, `weakref`, `typing_extensions`, `pydantic.v1.class_validators`, `pydantic.v1.fields`, `pydantic.v1.main`, `pydantic.v1.types`, `pydantic.v1.typing`, `pydantic.v1.utils`, `typing`
+                - *Exports:* `GenericModel`, `replace_types`, `check_parameters_count`, `iter_contained_typevars`, `get_caller_frame_info`
+              - 📄 `week1\day1\.venv\Lib\site-packages\pydantic\v1\json.py` (Python)
+                - *Imports:* `datetime`, `collections`, `decimal`, `enum`, `ipaddress`, `pathlib`, `re`, `types`, `typing`, `uuid`, `pydantic.v1.color`, `pydantic.v1.networks`, `pydantic.v1.types`, `dataclasses`, `pydantic.v1.main`
+                - *Exports:* `isoformat`, `decimal_encoder`, `pydantic_encoder`, `custom_pydantic_encoder`, `timedelta_isoformat`
+              - 📄 `week1\day1\.venv\Lib\site-packages\pydantic\v1\main.py` (Python)
+                - *Imports:* `sys`, `warnings`, `abc`, `copy`, `enum`, `functools`, `pathlib`, `types`, `typing`, `typing_extensions`, `pydantic.v1.class_validators`, `pydantic.v1.config`, `pydantic.v1.error_wrappers`, `pydantic.v1.errors`, `pydantic.v1.fields`, `pydantic.v1.json`, `pydantic.v1.parse`, `pydantic.v1.schema`, `pydantic.v1.types`, `pydantic.v1.typing`, `pydantic.v1.utils`, `inspect`, `pydantic.v1.class_validators`, `pydantic.v1.types`, `pydantic.v1.typing`, `annotationlib`, `pydantic.v1.json`
+                - *Exports:* `validate_custom_root_type`, `generate_hash_function`, `ModelMetaclass`, `BaseModel`, `create_model`, `create_model`, `create_model`, `validate_model`
+              - 📄 `week1\day1\.venv\Lib\site-packages\pydantic\v1\mypy.py` (Python)
+                - *Imports:* `sys`, `configparser`, `typing`, `mypy.errorcodes`, `mypy.nodes`, `mypy.options`, `mypy.plugin`, `mypy.plugins`, `mypy.semanal`, `mypy.server.trigger`, `mypy.types`, `mypy.typevars`, `mypy.util`, `mypy.version`, `pydantic.v1.utils`, `mypy.types`, `mypy.types`, `tomllib`, `tomli`, `toml  # type: ignore[no-redef]`, `warnings`
+                - *Exports:* `parse_mypy_version`, `plugin`, `PydanticPlugin`, `PydanticPluginConfig`, `from_orm_callback`, `PydanticModelTransformer`, `PydanticModelField`, `ModelConfigData`, `error_from_orm`, `error_invalid_config_value`, `error_required_dynamic_aliases`, `error_unexpected_behavior`, `error_untyped_fields`, `error_default_and_default_factory_specified`, `add_method`, `get_fullname`, `get_name`, `parse_toml`
+              - 📄 `week1\day1\.venv\Lib\site-packages\pydantic\v1\networks.py` (Python)
+                - *Imports:* `re`, `ipaddress`, `typing`, `pydantic.v1`, `pydantic.v1.utils`, `pydantic.v1.validators`, `email_validator`, `typing_extensions`, `pydantic.v1.config`, `pydantic.v1.fields`, `pydantic.v1.typing`, `email_validator`
+                - *Exports:* `url_regex`, `multi_host_url_regex`, `ascii_domain_regex`, `int_domain_regex`, `host_regex`, `AnyUrl`, `AnyHttpUrl`, `HttpUrl`, `FileUrl`, `MultiHostDsn`, `PostgresDsn`, `CockroachDsn`, `AmqpDsn`, `RedisDsn`, `MongoDsn`, `KafkaDsn`, `stricturl`, `import_email_validator`, `EmailStr`, `NameEmail`, `IPvAnyAddress`, `IPvAnyInterface`, `IPvAnyNetwork`, `validate_email`
+              - 📄 `week1\day1\.venv\Lib\site-packages\pydantic\v1\parse.py` (Python)
+                - *Imports:* `json`, `pickle`, `enum`, `pathlib`, `typing`, `pydantic.v1.types`
+                - *Exports:* `Protocol`, `load_str_bytes`, `load_file`
+              - 📄 `week1\day1\.venv\Lib\site-packages\pydantic\v1\py.typed` (Unknown)
+              - 📄 `week1\day1\.venv\Lib\site-packages\pydantic\v1\schema.py` (Python)
+                - *Imports:* `re`, `warnings`, `collections`, `dataclasses`, `datetime`, `decimal`, `enum`, `ipaddress`, `pathlib`, `typing`, `uuid`, `typing_extensions`, `pydantic.v1.fields`, `pydantic.v1.json`, `pydantic.v1.networks`, `pydantic.v1.types`, `pydantic.v1.typing`, `pydantic.v1.utils`, `pydantic.v1.dataclasses`, `pydantic.v1.main`, `inspect`, `pydantic.v1.main`, `pydantic.v1.main`, `inspect`, `inspect`, `pydantic.v1.main`, `pydantic.v1.main`
+                - *Exports:* `schema`, `model_schema`, `get_field_info_schema`, `field_schema`, `get_field_schema_validations`, `get_model_name_map`, `get_flat_models_from_model`, `get_flat_models_from_field`, `get_flat_models_from_fields`, `get_flat_models_from_models`, `get_long_model_name`, `field_type_schema`, `model_process_schema`, `model_type_schema`, `enum_process_schema`, `field_singleton_sub_fields_schema`, `add_field_type_to_schema`, `get_schema_ref`, `field_singleton_schema`, `multitypes_literal_field_for_schema`, `encode_default`, `get_annotation_from_field_info`, `get_annotation_with_constraints`, `normalize_name`, `SkipField`
+              - 📄 `week1\day1\.venv\Lib\site-packages\pydantic\v1\tools.py` (Python)
+                - *Imports:* `json`, `functools`, `pathlib`, `typing`, `pydantic.v1.parse`, `pydantic.v1.types`, `pydantic.v1.typing`, `pydantic.v1.typing`, `pydantic.v1.main`
+                - *Exports:* `parse_obj_as`, `parse_file_as`, `parse_raw_as`, `schema_of`, `schema_json_of`
+              - 📄 `week1\day1\.venv\Lib\site-packages\pydantic\v1\types.py` (Python)
+                - *Imports:* `abc`, `math`, `re`, `warnings`, `datetime`, `decimal`, `enum`, `pathlib`, `types`, `typing`, `uuid`, `weakref`, `pydantic.v1`, `pydantic.v1.datetime_parse`, `pydantic.v1.utils`, `pydantic.v1.validators`, `typing_extensions`, `pydantic.v1.dataclasses`, `pydantic.v1.main`, `pydantic.v1.typing`
+                - *Exports:* `ConstrainedNumberMeta`, `ConstrainedInt`, `conint`, `ConstrainedFloat`, `confloat`, `ConstrainedBytes`, `conbytes`, `ConstrainedStr`, `constr`, `ConstrainedSet`, `conset`, `ConstrainedFrozenSet`, `confrozenset`, `ConstrainedList`, `conlist`, `ConstrainedDecimal`, `condecimal`, `JsonWrapper`, `JsonMeta`, `SecretField`, `SecretStr`, `SecretBytes`, `PaymentCardBrand`, `PaymentCardNumber`, `ByteSize`, `ConstrainedDate`, `condate`
+              - 📄 `week1\day1\.venv\Lib\site-packages\pydantic\v1\typing.py` (Python)
+                - *Imports:* `functools`, `operator`, `sys`, `typing`, `collections.abc`, `os`, `typing`, `typing_extensions`, `typing`, `typing`, `typing`, `types`, `typing`, `typing`, `typing`, `types`, `typing`, `pydantic.v1.fields`, `pydantic.v1.utils`, `pydantic.v1.utils`
+                - *Exports:* `display_as_type`, `resolve_annotations`, `is_callable_type`, `is_literal_type`, `literal_values`, `all_literal_values`, `is_namedtuple`, `is_typeddict`, `is_typeddict_special`, `is_new_type`, `new_type_supertype`, `is_classvar`, `is_finalvar`, `update_field_forward_refs`, `update_model_forward_refs`, `get_class`, `get_sub_types`
+              - 📄 `week1\day1\.venv\Lib\site-packages\pydantic\v1\utils.py` (Python)
+                - *Imports:* `keyword`, `warnings`, `weakref`, `collections`, `copy`, `itertools`, `types`, `typing`, `typing_extensions`, `pydantic.v1.errors`, `pydantic.v1.typing`, `pydantic.v1.version`, `inspect`, `pathlib`, `pydantic.v1.config`, `pydantic.v1.dataclasses`, `pydantic.v1.fields`, `pydantic.v1.main`, `pydantic.v1.typing`, `importlib`, `inspect`, `pydantic.v1.config`, `pydantic.v1.main`
+                - *Exports:* `import_string`, `truncate`, `sequence_like`, `validate_field_name`, `lenient_isinstance`, `lenient_issubclass`, `in_ipython`, `is_valid_identifier`, `deep_update`, `update_not_none`, `almost_equal_floats`, `generate_model_signature`, `get_model`, `to_camel`, `to_lower_camel`, `unique_list`, `PyObjectStr`, `Representation`, `GetterDict`, `ValueItems`, `ClassAttribute`, `path_type`, `smart_deepcopy`, `is_valid_field`, `is_valid_private_name`, `all_identical`, `assert_never`, `get_unique_discriminator_alias`, `get_discriminator_alias_and_values`
+              - 📄 `week1\day1\.venv\Lib\site-packages\pydantic\v1\validators.py` (Python)
+                - *Imports:* `math`, `re`, `collections`, `collections.abc`, `datetime`, `decimal`, `enum`, `ipaddress`, `pathlib`, `typing`, `uuid`, `warnings`, `pydantic.v1`, `pydantic.v1.datetime_parse`, `pydantic.v1.typing`, `pydantic.v1.utils`, `typing_extensions`, `pydantic.v1.config`, `pydantic.v1.fields`, `pydantic.v1.types`, `pydantic.v1.annotated_types`, `pydantic.v1.annotated_types`, `pydantic.v1.dataclasses`
+                - *Exports:* `str_validator`, `strict_str_validator`, `bytes_validator`, `strict_bytes_validator`, `bool_validator`, `int_validator`, `strict_int_validator`, `float_validator`, `strict_float_validator`, `float_finite_validator`, `number_multiple_validator`, `number_size_validator`, `constant_validator`, `anystr_length_validator`, `anystr_strip_whitespace`, `anystr_upper`, `anystr_lower`, `ordered_dict_validator`, `dict_validator`, `list_validator`, `tuple_validator`, `set_validator`, `frozenset_validator`, `deque_validator`, `enum_member_validator`, `uuid_validator`, `decimal_validator`, `hashable_validator`, `ip_v4_address_validator`, `ip_v6_address_validator`, `ip_v4_network_validator`, `ip_v6_network_validator`, `ip_v4_interface_validator`, `ip_v6_interface_validator`, `path_validator`, `path_exists_validator`, `callable_validator`, `enum_validator`, `int_enum_validator`, `make_literal_validator`, `constr_length_validator`, `constr_strip_whitespace`, `constr_upper`, `constr_lower`, `validate_json`, `make_arbitrary_type_validator`, `make_class_validator`, `any_class_validator`, `none_validator`, `pattern_validator`, `make_namedtuple_validator`, `make_typeddict_validator`, `IfConfig`, `find_validators`
+              - 📄 `week1\day1\.venv\Lib\site-packages\pydantic\v1\version.py` (Python)
+                - *Imports:* `cython  # type: ignore`, `platform`, `sys`, `importlib`, `pathlib`
+                - *Exports:* `version_info`
+            - 📄 `week1\day1\.venv\Lib\site-packages\pydantic\__init__.py` (Python)
+              - *Imports:* `importlib`, `typing`, `warnings`, `._migration`, `.version`, `pydantic_core`, `pydantic_core.core_schema`, `.`, `.aliases`, `.annotated_handlers`, `.config`, `.errors`, `.fields`, `.functional_serializers`, `.functional_validators`, `.json_schema`, `.main`, `.networks`, `.type_adapter`, `.types`, `.validate_call_decorator`, `.warnings`, `.deprecated.class_validators`, `.deprecated.config`, `.deprecated.tools`, `.root_model`, `pydantic.warnings`
+            - 📄 `week1\day1\.venv\Lib\site-packages\pydantic\_migration.py` (Python)
+              - *Imports:* `sys`, `collections.abc`, `typing`, `pydantic.warnings`, `.version`, `.errors`, `warnings`, `._internal._validators`
+              - *Exports:* `getattr_migration`
+            - 📄 `week1\day1\.venv\Lib\site-packages\pydantic\alias_generators.py` (Python)
+              - *Imports:* `re`
+              - *Exports:* `to_pascal`, `to_camel`, `to_snake`
+            - 📄 `week1\day1\.venv\Lib\site-packages\pydantic\aliases.py` (Python)
+              - *Imports:* `__future__`, `dataclasses`, `collections.abc`, `typing`, `pydantic_core`
+              - *Exports:* `AliasPath`, `AliasChoices`, `AliasGenerator`
+            - 📄 `week1\day1\.venv\Lib\site-packages\pydantic\annotated_handlers.py` (Python)
+              - *Imports:* `__future__`, `typing`, `pydantic_core`, `._internal._namespace_utils`, `.json_schema`
+              - *Exports:* `GetJsonSchemaHandler`, `GetCoreSchemaHandler`
+            - 📄 `week1\day1\.venv\Lib\site-packages\pydantic\class_validators.py` (Python)
+              - *Imports:* `._migration`
+            - 📄 `week1\day1\.venv\Lib\site-packages\pydantic\color.py` (Python)
+              - *Imports:* `math`, `re`, `collections.abc`, `colorsys`, `typing`, `pydantic_core`, `typing_extensions`, `._internal`, `._internal._schema_generation_shared`, `.json_schema`, `.warnings`
+              - *Exports:* `RGBA`, `Color`, `parse_tuple`, `parse_str`, `ints_to_rgba`, `parse_color_value`, `parse_float_alpha`, `parse_hsl`, `float_to_255`
+            - 📄 `week1\day1\.venv\Lib\site-packages\pydantic\config.py` (Python)
+              - *Imports:* `__future__`, `warnings`, `collections.abc`, `re`, `typing`, `typing_extensions`, `._migration`, `.aliases`, `.errors`, `.warnings`, `._internal._generate_schema`, `.fields`, `pydantic`, `pydantic`, `pydantic`, `pydantic`, `pydantic`, `pydantic`, `enum`, `pydantic`, `pydantic`, `pydantic`, `pydantic`, `pydantic`, `pydantic.alias_generators`, `pydantic`, `pydantic.alias_generators`, `pydantic`, `pydantic`, `pydantic`, `warnings`, `pydantic`, `re`, `warnings`, `pydantic`, `pydantic`, `pydantic`, `pydantic`, `pydantic`, `pydantic`, `decimal`, `pydantic`, `pydantic`, `pydantic`, `pydantic`, `pydantic`, `pydantic`, `pydantic`, `typing_extensions`, `pydantic`, `._internal._utils`
+              - *Exports:* `ConfigDict`, `with_config`, `with_config`, `with_config`, `with_config`
+            - 📄 `week1\day1\.venv\Lib\site-packages\pydantic\dataclasses.py` (Python)
+              - *Imports:* `__future__`, `dataclasses`, `functools`, `sys`, `types`, `collections.abc`, `typing`, `warnings`, `typing_extensions`, `._internal`, `._internal`, `._migration`, `.config`, `.errors`, `.fields`, `._internal._dataclasses`, `._internal._namespace_utils`, `._internal._utils`
+              - *Exports:* `dataclass`, `dataclass`, `dataclass`, `rebuild_dataclass`, `is_pydantic_dataclass`
+            - 📄 `week1\day1\.venv\Lib\site-packages\pydantic\datetime_parse.py` (Python)
+              - *Imports:* `._migration`
+            - 📄 `week1\day1\.venv\Lib\site-packages\pydantic\decorator.py` (Python)
+              - *Imports:* `._migration`
+            - 📄 `week1\day1\.venv\Lib\site-packages\pydantic\env_settings.py` (Python)
+              - *Imports:* `._migration`
+            - 📄 `week1\day1\.venv\Lib\site-packages\pydantic\error_wrappers.py` (Python)
+              - *Imports:* `._migration`
+            - 📄 `week1\day1\.venv\Lib\site-packages\pydantic\errors.py` (Python)
+              - *Imports:* `__future__`, `typing`, `typing_extensions`, `typing_inspection.introspection`, `pydantic._internal`, `._migration`, `.version`
+              - *Exports:* `PydanticErrorMixin`, `PydanticUserError`, `PydanticUndefinedAnnotation`, `PydanticImportError`, `PydanticSchemaGenerationError`, `PydanticInvalidForJsonSchema`, `PydanticForbiddenQualifier`
+            - 📄 `week1\day1\.venv\Lib\site-packages\pydantic\fields.py` (Python)
+              - *Imports:* `__future__`, `dataclasses`, `inspect`, `re`, `sys`, `collections.abc`, `copy`, `dataclasses`, `functools`, `types`, `typing`, `warnings`, `annotated_types`, `typing_extensions`, `pydantic_core`, `typing_extensions`, `typing_inspection`, `typing_inspection.introspection`, `.`, `._internal`, `._internal._namespace_utils`, `.aliases`, `.config`, `.errors`, `.json_schema`, `.warnings`, `._internal._config`, `._internal._repr`, `warnings`, `pydantic`, `pydantic`, `typing`, `annotated_types`, `pydantic`, `typing`, `annotated_types`, `pydantic`, `pydantic`, `random`, `pydantic`, `pydantic`, `functools`, `pydantic`
+              - *Exports:* `FieldInfo`, `Field`, `Field`, `Field`, `Field`, `Field`, `Field`, `Field`, `ModelPrivateAttr`, `PrivateAttr`, `PrivateAttr`, `PrivateAttr`, `PrivateAttr`, `ComputedFieldInfo`, `computed_field`, `computed_field`, `computed_field`
+            - 📄 `week1\day1\.venv\Lib\site-packages\pydantic\functional_serializers.py` (Python)
+              - *Imports:* `__future__`, `dataclasses`, `collections.abc`, `functools`, `typing`, `pydantic_core`, `pydantic_core.core_schema`, `typing_extensions`, `.`, `._internal`, `.annotated_handlers`, `.errors`, `typing`, `pydantic`, `datetime`, `typing`, `pydantic`, `pydantic`, `typing`, `pydantic`
+              - *Exports:* `PlainSerializer`, `WrapSerializer`, `field_serializer`, `field_serializer`, `field_serializer`, `model_serializer`, `model_serializer`, `model_serializer`, `model_serializer`
+            - 📄 `week1\day1\.venv\Lib\site-packages\pydantic\functional_validators.py` (Python)
+              - *Imports:* `__future__`, `dataclasses`, `sys`, `warnings`, `collections.abc`, `functools`, `typing`, `pydantic_core`, `typing_extensions`, `._internal`, `.annotated_handlers`, `.errors`, `.version`, `.warnings`, `typing_extensions`, `typing`, `typing`, `pydantic`, `typing`, `pydantic`, `typing`, `pydantic`, `pydantic`, `datetime`, `typing`, `pydantic`, `typing`, `pydantic`, `typing_extensions`, `pydantic`, `pydantic`, `pydantic._internal._generate_schema`, `typing`, `pydantic`, `pydantic._internal._generate_schema`
+              - *Exports:* `AfterValidator`, `BeforeValidator`, `PlainValidator`, `WrapValidator`, `field_validator`, `field_validator`, `field_validator`, `field_validator`, `ModelWrapValidatorHandler`, `ModelWrapValidatorWithoutInfo`, `ModelWrapValidator`, `FreeModelBeforeValidatorWithoutInfo`, `ModelBeforeValidatorWithoutInfo`, `FreeModelBeforeValidator`, `ModelBeforeValidator`, `model_validator`, `model_validator`, `model_validator`, `model_validator`, `ValidateAs`
+            - 📄 `week1\day1\.venv\Lib\site-packages\pydantic\generics.py` (Python)
+              - *Imports:* `._migration`
+            - 📄 `week1\day1\.venv\Lib\site-packages\pydantic\json_schema.py` (Python)
+              - *Imports:* `__future__`, `collections.abc`, `dataclasses`, `inspect`, `math`, `os`, `re`, `warnings`, `collections`, `collections.abc`, `copy`, `enum`, `re`, `typing`, `pydantic_core`, `pydantic_core`, `pydantic_core.core_schema`, `typing_extensions`, `typing_inspection.introspection`, `pydantic.warnings`, `._internal`, `.annotated_handlers`, `.config`, `.errors`, `.`, `._internal._core_utils`, `._internal._dataclasses`, `._internal._schema_generation_shared`, `.main`, `pydantic.json_schema`, `._internal._dataclasses`, `.main`, `.type_adapter`, `.main`, `typing`, `pydantic`, `typing`, `pydantic`, `pprint`, `pydantic`, `pydantic.json_schema`
+              - *Exports:* `PydanticJsonSchemaWarning`, `GenerateJsonSchema`, `model_json_schema`, `models_json_schema`, `WithJsonSchema`, `Examples`
+            - 📄 `week1\day1\.venv\Lib\site-packages\pydantic\json.py` (Python)
+              - *Imports:* `._migration`
+            - 📄 `week1\day1\.venv\Lib\site-packages\pydantic\main.py` (Python)
+              - *Imports:* `__future__`, `operator`, `sys`, `threading`, `types`, `warnings`, `collections.abc`, `copy`, `functools`, `typing`, `pydantic_core`, `typing_extensions`, `pydantic_core`, `typing_extensions`, `.`, `._internal`, `._migration`, `.aliases`, `.annotated_handlers`, `.config`, `.errors`, `.json_schema`, `.plugin._schema_validator`, `.version`, `inspect`, `pathlib`, `pydantic_core`, `._internal._fields`, `._internal._namespace_utils`, `._internal._utils`, `.deprecated.parse`, `.fields`, `pydantic`, `.deprecated`, `json`, `.deprecated`, `.deprecated`, `json`, `.deprecated.json`, `.deprecated`, `.deprecated`, `.deprecated`, `.deprecated`
+              - *Exports:* `BaseModel`, `create_model`, `create_model`, `create_model`
+            - 📄 `week1\day1\.venv\Lib\site-packages\pydantic\mypy.py` (Python)
+              - *Imports:* `__future__`, `sys`, `collections.abc`, `configparser`, `typing`, `mypy.types  # noqa: F401`, `mypy.errorcodes`, `mypy.expandtype`, `mypy.nodes`, `mypy.options`, `mypy.plugin`, `mypy.plugins.common`, `mypy.semanal`, `mypy.semanal_shared`, `mypy.server.trigger`, `mypy.state`, `mypy.type_visitor`, `mypy.typeops`, `mypy.types`, `mypy.typevars`, `mypy.util`, `mypy.version`, `pydantic._internal`, `pydantic.version`, `tomllib`, `tomli`, `warnings`
+              - *Exports:* `plugin`, `PydanticPlugin`, `PydanticPluginConfig`, `from_attributes_callback`, `PydanticModelField`, `PydanticModelClassVar`, `PydanticModelTransformer`, `ChangeExplicitTypeOfAny`, `ModelConfigData`, `is_root_model`, `error_from_attributes`, `error_invalid_config_value`, `error_required_dynamic_aliases`, `error_unexpected_behavior`, `error_untyped_fields`, `error_extra_fields_on_root_model`, `add_method`, `parse_toml`
+            - 📄 `week1\day1\.venv\Lib\site-packages\pydantic\networks.py` (Python)
+              - *Imports:* `pydantic`, `pydantic`, `__future__`, `dataclasses`, `re`, `dataclasses`, `functools`, `importlib.metadata`, `ipaddress`, `typing`, `pydantic_core`, `pydantic_core`, `pydantic_core`, `typing_extensions`, `pydantic.errors`, `._internal`, `._migration`, `.annotated_handlers`, `.json_schema`, `.type_adapter`, `email_validator`, `pydantic_core`, `pydantic`, `pydantic`, `pydantic`, `typing`, `pydantic_core`, `pydantic`, `email_validator`, `pydantic`, `pydantic`, `pydantic`, `pydantic.networks`
+              - *Exports:* `Model`, `Model`, `UrlConstraints`, `AnyUrl`, `AnyHttpUrl`, `HttpUrl`, `AnyWebsocketUrl`, `WebsocketUrl`, `FileUrl`, `FtpUrl`, `PostgresDsn`, `CockroachDsn`, `AmqpDsn`, `RedisDsn`, `MongoDsn`, `KafkaDsn`, `NatsDsn`, `MySQLDsn`, `MariaDBDsn`, `ClickHouseDsn`, `SnowflakeDsn`, `import_email_validator`, `NameEmail`, `validate_email`
+            - 📄 `week1\day1\.venv\Lib\site-packages\pydantic\parse.py` (Python)
+              - *Imports:* `._migration`
+            - 📄 `week1\day1\.venv\Lib\site-packages\pydantic\py.typed` (Unknown)
+            - 📄 `week1\day1\.venv\Lib\site-packages\pydantic\root_model.py` (Python)
+              - *Imports:* `__future__`, `collections.abc`, `copy`, `typing`, `pydantic_core`, `typing_extensions`, `.`, `._internal`, `.main`, `.fields`, `.fields`, `.main`
+              - *Exports:* `RootModel`
+            - 📄 `week1\day1\.venv\Lib\site-packages\pydantic\schema.py` (Python)
+              - *Imports:* `._migration`
+            - 📄 `week1\day1\.venv\Lib\site-packages\pydantic\tools.py` (Python)
+              - *Imports:* `._migration`
+            - 📄 `week1\day1\.venv\Lib\site-packages\pydantic\type_adapter.py` (Python)
+              - *Imports:* `__future__`, `sys`, `types`, `collections.abc`, `dataclasses`, `types`, `typing`, `pydantic_core`, `typing_extensions`, `pydantic.errors`, `pydantic.main`, `._internal`, `.config`, `.errors`, `.json_schema`, `.plugin._schema_validator`, `a`, `pydantic`
+              - *Exports:* `TypeAdapter`
+            - 📄 `week1\day1\.venv\Lib\site-packages\pydantic\types.py` (Python)
+              - *Imports:* `__future__`, `base64`, `dataclasses`, `re`, `secrets`, `sys`, `collections.abc`, `datetime`, `decimal`, `enum`, `pathlib`, `re`, `types`, `typing`, `uuid`, `annotated_types`, `annotated_types`, `pydantic_core`, `typing_extensions`, `._internal`, `._migration`, `.annotated_handlers`, `.errors`, `.json_schema`, `.warnings`, `._internal._core_metadata`, `typing`, `pydantic.types`, `pydantic`, `typing`, `pydantic`, `pydantic`, `pydantic`, `pydantic`, `pydantic`, `pydantic`, `pydantic`, `typing`, `pydantic.types`, `pydantic`, `typing`, `pydantic`, `pydantic`, `pydantic`, `pydantic`, `pydantic`, `pydantic`, `pydantic`, `pydantic`, `typing`, `pydantic.types`, `pydantic`, `typing`, `pydantic`, `pydantic`, `math`, `pydantic`, `pydantic`, `pydantic`, `decimal`, `typing`, `pydantic`, `decimal`, `pydantic`, `typing`, `uuid`, `pydantic.types`, `uuid`, `pydantic`, `uuid`, `pydantic`, `uuid`, `pydantic`, `uuid`, `pydantic`, `uuid`, `pydantic`, `uuid`, `pydantic`, `uuid`, `pydantic`, `pathlib`, `pydantic`, `pathlib`, `pydantic`, `typing`, `pydantic`, `pydantic`, `pydantic`, `datetime`, `pydantic`, `typing`, `pydantic`, `pydantic`, `pydantic`, `pydantic`, `pydantic`, `typing`, `pydantic`, `typing`, `pydantic`, `base64`, `typing`, `pydantic_core`, `pydantic`, `pydantic`, `pydantic`, `pydantic`, `pydantic`, `typing`, `pydantic`, `typing`, `pydantic`, `typing`, `pydantic`, `pydantic`, `pydantic._internal._discriminated_union`, `json`, `pydantic`, `typing_extensions`, `pydantic`, `typing`, `pydantic`
+              - *Exports:* `Strict`, `conint`, `Model`, `Model`, `Model`, `Model`, `StrictIntModel`, `AllowInfNan`, `confloat`, `Model`, `Model`, `Model`, `Model`, `StrictFloatModel`, `Model`, `conbytes`, `StringConstraints`, `constr`, `conset`, `confrozenset`, `conlist`, `condecimal`, `UuidVersion`, `Model`, `Model`, `Model`, `Model`, `Model`, `Model`, `Model`, `PathType`, `Model`, `Model`, `Secret`, `SecretStr`, `SecretBytes`, `PaymentCardBrand`, `PaymentCardNumber`, `ByteSize`, `condate`, `EncoderProtocol`, `Base64Encoder`, `Base64UrlEncoder`, `EncodedBytes`, `EncodedStr`, `LegacyBase64Encoder`, `Model`, `Model`, `Model`, `Model`, `GetPydanticSchema`, `Tag`, `Discriminator`, `Settings`, `Model`, `FailFast`
+            - 📄 `week1\day1\.venv\Lib\site-packages\pydantic\typing.py` (Python)
+              - *Imports:* `._migration`
+            - 📄 `week1\day1\.venv\Lib\site-packages\pydantic\utils.py` (Python)
+              - *Imports:* `._migration`
+            - 📄 `week1\day1\.venv\Lib\site-packages\pydantic\validate_call_decorator.py` (Python)
+              - *Imports:* `__future__`, `inspect`, `collections.abc`, `functools`, `types`, `typing`, `._internal`, `.errors`, `.config`
+              - *Exports:* `validate_call`, `validate_call`, `validate_call`
+            - 📄 `week1\day1\.venv\Lib\site-packages\pydantic\validators.py` (Python)
+              - *Imports:* `._migration`
+            - 📄 `week1\day1\.venv\Lib\site-packages\pydantic\version.py` (Python)
+              - *Imports:* `__future__`, `sys`, `pydantic_core`, `importlib.metadata`, `platform`, `pathlib`, `pydantic_core._pydantic_core`, `._internal`, `importlib.metadata`
+              - *Exports:* `version_short`, `version_info`, `check_pydantic_core_version`, `parse_mypy_version`
+            - 📄 `week1\day1\.venv\Lib\site-packages\pydantic\warnings.py` (Python)
+              - *Imports:* `__future__`, `.version`
+              - *Exports:* `PydanticDeprecationWarning`, `PydanticDeprecatedSince20`, `PydanticDeprecatedSince26`, `PydanticDeprecatedSince29`, `PydanticDeprecatedSince210`, `PydanticDeprecatedSince211`, `PydanticDeprecatedSince212`, `PydanticDeprecatedSince214`, `GenericBeforeBaseModelWarning`, `PydanticExperimentalWarning`, `CoreSchemaGenerationWarning`, `ArbitraryTypeWarning`, `UnsupportedFieldAttributeWarning`, `TypedDictExtraConfigWarning`
+          - 📁 `week1\day1\.venv\Lib\site-packages\pydantic_core/`
+            - 📁 `week1\day1\.venv\Lib\site-packages\pydantic_core\__pycache__/`
+              - 📄 `week1\day1\.venv\Lib\site-packages\pydantic_core\__pycache__\__init__.cpython-314.pyc` (Unknown)
+              - 📄 `week1\day1\.venv\Lib\site-packages\pydantic_core\__pycache__\core_schema.cpython-314.pyc` (Unknown)
+            - 📁 `week1\day1\.venv\Lib\site-packages\pydantic_core\_pydantic_core/`
+              - 📄 `week1\day1\.venv\Lib\site-packages\pydantic_core\_pydantic_core\__init__.pyi` (Unknown)
+              - 📄 `week1\day1\.venv\Lib\site-packages\pydantic_core\_pydantic_core\_schema_gather.pyi` (Unknown)
+            - 📄 `week1\day1\.venv\Lib\site-packages\pydantic_core\__init__.py` (Python)
+              - *Imports:* `__future__`, `sys`, `typing`, `typing_extensions`, `._pydantic_core`, `.core_schema`, `typing_extensions`, `typing`, `typing_extensions`, `typing`, `pydantic`
+              - *Exports:* `ErrorDetails`, `InitErrorDetails`, `ErrorTypeInfo`, `MultiHostHost`, `Configuration`
+            - 📄 `week1\day1\.venv\Lib\site-packages\pydantic_core\_pydantic_core.cp314-win_amd64.pyd` (Unknown)
+            - 📄 `week1\day1\.venv\Lib\site-packages\pydantic_core\core_schema.py` (Python)
+              - *Imports:* `__future__`, `sys`, `warnings`, `collections.abc`, `datetime`, `decimal`, `fractions`, `re`, `typing`, `typing_extensions`, `typing_extensions`, `typing`, `typing`, `typing_extensions`, `typing`, `pydantic_core`, `pydantic_core`, `pydantic_core`, `pydantic_core`, `pydantic_core`, `pydantic_core`, `pydantic_core`, `decimal`, `pydantic_core`, `fractions`, `pydantic_core`, `pydantic_core`, `pydantic_core`, `pydantic_core`, `datetime`, `pydantic_core`, `datetime`, `pydantic_core`, `datetime`, `pydantic_core`, `datetime`, `pydantic_core`, `pydantic_core`, `enum`, `pydantic_core`, `pydantic_core`, `pydantic_core`, `pydantic_core`, `pydantic_core`, `pydantic_core`, `collections`, `pydantic_core`, `pydantic_core`, `pydantic_core`, `pydantic_core`, `pydantic_core`, `pydantic_core`, `typing`, `pydantic_core`, `pydantic_core`, `pydantic_core`, `collections`, `pydantic_core`, `collections`, `pydantic_core`, `pydantic_core`, `pydantic_core`, `pydantic_core`, `pydantic_core`, `pydantic_core`, `pydantic_core`, `pydantic_core`, `pydantic_core`, `pydantic_core`, `pydantic_core`, `pydantic_core`, `pydantic_core`, `pydantic_core`, `pydantic_core`, `pydantic_core`, `pydantic_core`, `typing_extensions`, `pydantic_core`, `pydantic_core`, `pydantic_core`, `pydantic_core`, `pydantic_core`, `pydantic_core`, `pydantic_core`, `typing`, `pydantic_core`, `pydantic_core`, `pydantic_core`, `pydantic_core`, `pydantic_core`, `pydantic_core`, `pydantic_core`, `pydantic_core`, `pydantic_core`, `pydantic_core`, `pydantic_core`, `pydantic_core`, `warnings`
+              - *Exports:* `CoreConfig`, `SerializationInfo`, `FieldSerializationInfo`, `ValidationInfo`, `SimpleSerSchema`, `simple_ser_schema`, `PlainSerializerFunctionSerSchema`, `plain_serializer_function_ser_schema`, `SerializerFunctionWrapHandler`, `WrapSerializerFunctionSerSchema`, `wrap_serializer_function_ser_schema`, `FormatSerSchema`, `format_ser_schema`, `ToStringSerSchema`, `to_string_ser_schema`, `ModelSerSchema`, `model_ser_schema`, `InvalidSchema`, `invalid_schema`, `ComputedField`, `computed_field`, `AnySchema`, `any_schema`, `NoneSchema`, `none_schema`, `BoolSchema`, `bool_schema`, `IntSchema`, `int_schema`, `FloatSchema`, `float_schema`, `DecimalSchema`, `decimal_schema`, `FractionSchema`, `fraction_schema`, `ComplexSchema`, `complex_schema`, `StringSchema`, `str_schema`, `BytesSchema`, `bytes_schema`, `DateSchema`, `date_schema`, `TimeSchema`, `time_schema`, `DatetimeSchema`, `datetime_schema`, `TimedeltaSchema`, `timedelta_schema`, `LiteralSchema`, `literal_schema`, `EnumSchema`, `enum_schema`, `enum_schema`, `enum_schema`, `MissingSentinelSchema`, `missing_sentinel_schema`, `EllipsisSchema`, `ellipsis_schema`, `IsInstanceSchema`, `is_instance_schema`, `IsSubclassSchema`, `is_subclass_schema`, `CallableSchema`, `callable_schema`, `UuidSchema`, `uuid_schema`, `IncExSeqSerSchema`, `filter_seq_schema`, `ListSchema`, `list_schema`, `DequeSchema`, `deque_schema`, `tuple_positional_schema`, `tuple_variable_schema`, `TupleSchema`, `tuple_schema`, `SetSchema`, `set_schema`, `FrozenSetSchema`, `frozenset_schema`, `GeneratorSchema`, `generator_schema`, `IncExDictSerSchema`, `filter_dict_schema`, `DictSchema`, `dict_schema`, `FrozenDictSchema`, `frozendict_schema`, `OrderedDictSchema`, `ordered_dict_schema`, `CounterSchema`, `counter_schema`, `NoInfoValidatorFunctionSchema`, `WithInfoValidatorFunctionSchema`, `BeforeValidatorFunctionSchema`, `no_info_before_validator_function`, `with_info_before_validator_function`, `with_info_before_validator_function`, `with_info_before_validator_function`, `AfterValidatorFunctionSchema`, `no_info_after_validator_function`, `with_info_after_validator_function`, `with_info_after_validator_function`, `with_info_after_validator_function`, `ValidatorFunctionWrapHandler`, `NoInfoWrapValidatorFunctionSchema`, `WithInfoWrapValidatorFunctionSchema`, `WrapValidatorFunctionSchema`, `no_info_wrap_validator_function`, `with_info_wrap_validator_function`, `with_info_wrap_validator_function`, `with_info_wrap_validator_function`, `PlainValidatorFunctionSchema`, `no_info_plain_validator_function`, `with_info_plain_validator_function`, `with_info_plain_validator_function`, `with_info_plain_validator_function`, `WithDefaultSchema`, `with_default_schema`, `NullableSchema`, `nullable_schema`, `UnionSchema`, `union_schema`, `TaggedUnionSchema`, `tagged_union_schema`, `ChainSchema`, `chain_schema`, `LaxOrStrictSchema`, `lax_or_strict_schema`, `JsonOrPythonSchema`, `json_or_python_schema`, `TypedDictField`, `typed_dict_field`, `TypedDictSchema`, `typed_dict_schema`, `ModelField`, `model_field`, `ModelFieldsSchema`, `model_fields_schema`, `ModelSchema`, `model_schema`, `DataclassField`, `dataclass_field`, `DataclassArgsSchema`, `dataclass_args_schema`, `DataclassSchema`, `dataclass_schema`, `NamedTupleField`, `named_tuple_field`, `NamedTupleSchema`, `named_tuple_schema`, `ArgumentsParameter`, `arguments_parameter`, `ArgumentsSchema`, `arguments_schema`, `ArgumentsV3Parameter`, `arguments_v3_parameter`, `ArgumentsV3Schema`, `arguments_v3_schema`, `CallSchema`, `call_schema`, `CustomErrorSchema`, `custom_error_schema`, `JsonSchema`, `json_schema`, `UrlSchema`, `url_schema`, `MultiHostUrlSchema`, `multi_host_url_schema`, `DefinitionsSchema`, `definitions_schema`, `DefinitionReferenceSchema`, `definition_reference_schema`, `iter_union_choices`, `field_before_validator_function`, `general_before_validator_function`, `field_after_validator_function`, `general_after_validator_function`, `field_wrap_validator_function`, `general_wrap_validator_function`, `field_plain_validator_function`, `general_plain_validator_function`
+            - 📄 `week1\day1\.venv\Lib\site-packages\pydantic_core\py.typed` (Unknown)
+          - 📁 `week1\day1\.venv\Lib\site-packages\pydantic_core-2.50.5.dist-info/`
+            - 📁 `week1\day1\.venv\Lib\site-packages\pydantic_core-2.50.5.dist-info\licenses/`
+              - 📄 `week1\day1\.venv\Lib\site-packages\pydantic_core-2.50.5.dist-info\licenses\LICENSE` (Unknown)
+            - 📁 `week1\day1\.venv\Lib\site-packages\pydantic_core-2.50.5.dist-info\sboms/`
+              - 📄 `week1\day1\.venv\Lib\site-packages\pydantic_core-2.50.5.dist-info\sboms\pydantic-core.cyclonedx.json` (JSON)
+            - 📄 `week1\day1\.venv\Lib\site-packages\pydantic_core-2.50.5.dist-info\INSTALLER` (Unknown)
+            - 📄 `week1\day1\.venv\Lib\site-packages\pydantic_core-2.50.5.dist-info\METADATA` (Unknown)
+            - 📄 `week1\day1\.venv\Lib\site-packages\pydantic_core-2.50.5.dist-info\RECORD` (Unknown)
+            - 📄 `week1\day1\.venv\Lib\site-packages\pydantic_core-2.50.5.dist-info\REQUESTED` (Unknown)
+            - 📄 `week1\day1\.venv\Lib\site-packages\pydantic_core-2.50.5.dist-info\WHEEL` (Unknown)
+          - 📁 `week1\day1\.venv\Lib\site-packages\pydantic-2.14.4.dist-info/`
+            - 📁 `week1\day1\.venv\Lib\site-packages\pydantic-2.14.4.dist-info\licenses/`
+              - 📄 `week1\day1\.venv\Lib\site-packages\pydantic-2.14.4.dist-info\licenses\LICENSE` (Unknown)
+            - 📄 `week1\day1\.venv\Lib\site-packages\pydantic-2.14.4.dist-info\INSTALLER` (Unknown)
+            - 📄 `week1\day1\.venv\Lib\site-packages\pydantic-2.14.4.dist-info\METADATA` (Unknown)
+            - 📄 `week1\day1\.venv\Lib\site-packages\pydantic-2.14.4.dist-info\RECORD` (Unknown)
+            - 📄 `week1\day1\.venv\Lib\site-packages\pydantic-2.14.4.dist-info\REQUESTED` (Unknown)
+            - 📄 `week1\day1\.venv\Lib\site-packages\pydantic-2.14.4.dist-info\WHEEL` (Unknown)
+          - 📁 `week1\day1\.venv\Lib\site-packages\python_dotenv-1.2.4.dist-info/`
+            - 📁 `week1\day1\.venv\Lib\site-packages\python_dotenv-1.2.4.dist-info\licenses/`
+              - 📄 `week1\day1\.venv\Lib\site-packages\python_dotenv-1.2.4.dist-info\licenses\LICENSE` (Unknown)
+            - 📄 `week1\day1\.venv\Lib\site-packages\python_dotenv-1.2.4.dist-info\entry_points.txt` (Unknown)
+            - 📄 `week1\day1\.venv\Lib\site-packages\python_dotenv-1.2.4.dist-info\INSTALLER` (Unknown)
+            - 📄 `week1\day1\.venv\Lib\site-packages\python_dotenv-1.2.4.dist-info\METADATA` (Unknown)
+            - 📄 `week1\day1\.venv\Lib\site-packages\python_dotenv-1.2.4.dist-info\RECORD` (Unknown)
+            - 📄 `week1\day1\.venv\Lib\site-packages\python_dotenv-1.2.4.dist-info\REQUESTED` (Unknown)
+            - 📄 `week1\day1\.venv\Lib\site-packages\python_dotenv-1.2.4.dist-info\top_level.txt` (Unknown)
+            - 📄 `week1\day1\.venv\Lib\site-packages\python_dotenv-1.2.4.dist-info\WHEEL` (Unknown)
+          - 📁 `week1\day1\.venv\Lib\site-packages\sniffio/`
+            - 📁 `week1\day1\.venv\Lib\site-packages\sniffio\__pycache__/`
+              - 📄 `week1\day1\.venv\Lib\site-packages\sniffio\__pycache__\__init__.cpython-314.pyc` (Unknown)
+              - 📄 `week1\day1\.venv\Lib\site-packages\sniffio\__pycache__\_impl.cpython-314.pyc` (Unknown)
+              - 📄 `week1\day1\.venv\Lib\site-packages\sniffio\__pycache__\_version.cpython-314.pyc` (Unknown)
+            - 📁 `week1\day1\.venv\Lib\site-packages\sniffio\_tests/`
+              - 📄 `week1\day1\.venv\Lib\site-packages\sniffio\_tests\__init__.py` (Python)
+              - 📄 `week1\day1\.venv\Lib\site-packages\sniffio\_tests\test_sniffio.py` (Python)
+                - *Imports:* `os`, `sys`, `pytest`, `..`, `asyncio`, `curio`
+                - *Exports:* `test_basics_cvar`, `test_basics_tlocal`, `test_asyncio`, `test_curio`
+            - 📄 `week1\day1\.venv\Lib\site-packages\sniffio\__init__.py` (Python)
+              - *Imports:* `._version`, `._impl`
+            - 📄 `week1\day1\.venv\Lib\site-packages\sniffio\_impl.py` (Python)
+              - *Imports:* `contextvars`, `typing`, `sys`, `threading`, `sniffio`, `trio`, `asyncio`, `asyncio`, `curio.meta`
+              - *Exports:* `AsyncLibraryNotFoundError`, `current_async_library`
+            - 📄 `week1\day1\.venv\Lib\site-packages\sniffio\_version.py` (Python)
+            - 📄 `week1\day1\.venv\Lib\site-packages\sniffio\py.typed` (Unknown)
+          - 📁 `week1\day1\.venv\Lib\site-packages\sniffio-1.3.1.dist-info/`
+            - 📄 `week1\day1\.venv\Lib\site-packages\sniffio-1.3.1.dist-info\INSTALLER` (Unknown)
+            - 📄 `week1\day1\.venv\Lib\site-packages\sniffio-1.3.1.dist-info\LICENSE` (Unknown)
+            - 📄 `week1\day1\.venv\Lib\site-packages\sniffio-1.3.1.dist-info\LICENSE.APACHE2` (Unknown)
+            - 📄 `week1\day1\.venv\Lib\site-packages\sniffio-1.3.1.dist-info\LICENSE.MIT` (Unknown)
+            - 📄 `week1\day1\.venv\Lib\site-packages\sniffio-1.3.1.dist-info\METADATA` (Unknown)
+            - 📄 `week1\day1\.venv\Lib\site-packages\sniffio-1.3.1.dist-info\RECORD` (Unknown)
+            - 📄 `week1\day1\.venv\Lib\site-packages\sniffio-1.3.1.dist-info\REQUESTED` (Unknown)
+            - 📄 `week1\day1\.venv\Lib\site-packages\sniffio-1.3.1.dist-info\top_level.txt` (Unknown)
+            - 📄 `week1\day1\.venv\Lib\site-packages\sniffio-1.3.1.dist-info\WHEEL` (Unknown)
+          - 📁 `week1\day1\.venv\Lib\site-packages\typing_extensions-4.16.0.dist-info/`
+            - 📁 `week1\day1\.venv\Lib\site-packages\typing_extensions-4.16.0.dist-info\licenses/`
+              - 📄 `week1\day1\.venv\Lib\site-packages\typing_extensions-4.16.0.dist-info\licenses\LICENSE` (Unknown)
+            - 📄 `week1\day1\.venv\Lib\site-packages\typing_extensions-4.16.0.dist-info\INSTALLER` (Unknown)
+            - 📄 `week1\day1\.venv\Lib\site-packages\typing_extensions-4.16.0.dist-info\METADATA` (Unknown)
+            - 📄 `week1\day1\.venv\Lib\site-packages\typing_extensions-4.16.0.dist-info\RECORD` (Unknown)
+            - 📄 `week1\day1\.venv\Lib\site-packages\typing_extensions-4.16.0.dist-info\REQUESTED` (Unknown)
+            - 📄 `week1\day1\.venv\Lib\site-packages\typing_extensions-4.16.0.dist-info\WHEEL` (Unknown)
+          - 📁 `week1\day1\.venv\Lib\site-packages\typing_inspection/`
+            - 📁 `week1\day1\.venv\Lib\site-packages\typing_inspection\__pycache__/`
+              - 📄 `week1\day1\.venv\Lib\site-packages\typing_inspection\__pycache__\__init__.cpython-314.pyc` (Unknown)
+              - 📄 `week1\day1\.venv\Lib\site-packages\typing_inspection\__pycache__\introspection.cpython-314.pyc` (Unknown)
+              - 📄 `week1\day1\.venv\Lib\site-packages\typing_inspection\__pycache__\typing_objects.cpython-314.pyc` (Unknown)
+            - 📄 `week1\day1\.venv\Lib\site-packages\typing_inspection\__init__.py` (Python)
+            - 📄 `week1\day1\.venv\Lib\site-packages\typing_inspection\introspection.py` (Python)
+              - *Imports:* `__future__`, `sys`, `types`, `collections.abc`, `dataclasses`, `enum`, `typing`, `typing_extensions`, `.`, `typing`, `typing_inspection`, `typing`, `typing_inspection`
+              - *Exports:* `get_literal_values`, `AnnotationSource`, `ForbiddenQualifier`, `InspectedAnnotation`, `inspect_annotation`
+            - 📄 `week1\day1\.venv\Lib\site-packages\typing_inspection\py.typed` (Unknown)
+            - 📄 `week1\day1\.venv\Lib\site-packages\typing_inspection\typing_objects.py` (Python)
+              - *Imports:* `collections.abc`, `contextlib`, `re`, `sys`, `typing`, `warnings`, `textwrap`, `types`, `typing`, `typing_extensions`, `typing_extensions`
+              - *Exports:* `is_namedtuple`
+            - 📄 `week1\day1\.venv\Lib\site-packages\typing_inspection\typing_objects.pyi` (Unknown)
+          - 📁 `week1\day1\.venv\Lib\site-packages\typing_inspection-0.4.5.dist-info/`
+            - 📁 `week1\day1\.venv\Lib\site-packages\typing_inspection-0.4.5.dist-info\licenses/`
+              - 📄 `week1\day1\.venv\Lib\site-packages\typing_inspection-0.4.5.dist-info\licenses\LICENSE` (Unknown)
+            - 📄 `week1\day1\.venv\Lib\site-packages\typing_inspection-0.4.5.dist-info\INSTALLER` (Unknown)
+            - 📄 `week1\day1\.venv\Lib\site-packages\typing_inspection-0.4.5.dist-info\METADATA` (Unknown)
+            - 📄 `week1\day1\.venv\Lib\site-packages\typing_inspection-0.4.5.dist-info\RECORD` (Unknown)
+            - 📄 `week1\day1\.venv\Lib\site-packages\typing_inspection-0.4.5.dist-info\REQUESTED` (Unknown)
+            - 📄 `week1\day1\.venv\Lib\site-packages\typing_inspection-0.4.5.dist-info\WHEEL` (Unknown)
+          - 📄 `week1\day1\.venv\Lib\site-packages\day1.pth` (Unknown)
+          - 📄 `week1\day1\.venv\Lib\site-packages\typing_extensions.py` (Python)
+            - *Imports:* `abc`, `builtins`, `collections`, `collections.abc`, `contextlib`, `enum`, `functools`, `inspect`, `io`, `keyword`, `operator`, `sys`, `types`, `typing`, `warnings`, `annotationlib`, `typing`, `typing`, `typing`, `typing`, `typing_extensions`, `typing`, `typing_extensions`, `typing`, `typing_extensions`, `functools`, `types`, `functools`, `inspect`, `asyncio.coroutines`, `typing`, `typing_extensions`, `_socket`, `annotationlib`
+            - *Exports:* `IntVar`
+      - 📁 `week1\day1\.venv\Scripts/`
+        - 📄 `week1\day1\.venv\Scripts\activate` (Unknown)
+        - 📄 `week1\day1\.venv\Scripts\activate_this.py` (Python)
+          - *Imports:* `runpy`, `__future__`, `os`, `site`, `sys`
+        - 📄 `week1\day1\.venv\Scripts\activate.bat` (Unknown)
+        - 📄 `week1\day1\.venv\Scripts\activate.csh` (Unknown)
+        - 📄 `week1\day1\.venv\Scripts\activate.fish` (Unknown)
+        - 📄 `week1\day1\.venv\Scripts\activate.nu` (Unknown)
+        - 📄 `week1\day1\.venv\Scripts\activate.ps1` (Unknown)
+        - 📄 `week1\day1\.venv\Scripts\activate.xsh` (Unknown)
+        - 📄 `week1\day1\.venv\Scripts\day1.exe` (Unknown)
+        - 📄 `week1\day1\.venv\Scripts\deactivate.bat` (Unknown)
+        - 📄 `week1\day1\.venv\Scripts\distro.exe` (Unknown)
+        - 📄 `week1\day1\.venv\Scripts\dotenv.exe` (Unknown)
+        - 📄 `week1\day1\.venv\Scripts\httpx.exe` (Unknown)
+        - 📄 `week1\day1\.venv\Scripts\idna.exe` (Unknown)
+        - 📄 `week1\day1\.venv\Scripts\pydoc.bat` (Unknown)
+        - 📄 `week1\day1\.venv\Scripts\python.exe` (Unknown)
+        - 📄 `week1\day1\.venv\Scripts\pythonw.exe` (Unknown)
+      - 📄 `week1\day1\.venv\.gitignore` (Unknown)
+      - 📄 `week1\day1\.venv\.lock` (Unknown)
+      - 📄 `week1\day1\.venv\CACHEDIR.TAG` (Unknown)
+      - 📄 `week1\day1\.venv\pyvenv.cfg` (Unknown)
+    - 📁 `week1\day1\src/`
+      - 📁 `week1\day1\src\day1/`
+        - 📄 `week1\day1\src\day1\__init__.py` (Python)
+          - *Exports:* `main`
+    - 📄 `week1\day1\.gitignore` (Unknown)
+    - 📄 `week1\day1\.python-version` (Unknown)
+    - 📄 `week1\day1\hello_llm.py` (Python)
+      - *Imports:* `os`, `pathlib`, `dotenv`, `groq`
+    - 📄 `week1\day1\pyproject.toml` (Unknown)
+    - 📄 `week1\day1\README.md` (Markdown)
+    - 📄 `week1\day1\uv.lock` (Unknown)
 - 📁 `week2/`
 - 📁 `week3/`
 - 📁 `week4/`
@@ -14,6 +1518,9 @@ This file maintains an up-to-date list of project files and structure.
 - 📁 `week7/`
 - 📁 `week8/`
 - 📄 `.env` (Unknown)
+- 📄 `.gitignore` (Unknown)
+- 📄 `README.md` (Markdown)
+- 📄 `SYLLABUS.md` (Markdown)
 
 ---
-Last updated: 2026-12-08T06:57:33.399Z
+Last updated: 2026-12-10T06:07:08.365Z
